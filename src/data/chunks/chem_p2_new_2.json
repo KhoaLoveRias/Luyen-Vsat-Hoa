@@ -1,0 +1,509 @@
+[
+  {
+    "id": "p2_new_11",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Tổng hợp aspirin (acetylsalicylic acid)",
+    "context": "Aspirin (acetylsalicylic acid, M = 180) là thuốc giảm đau, hạ sốt, chống viêm phổ biến, được điều chế bằng phản ứng ester hóa nhóm –OH phenol của salicylic acid (o-HO–C₆H₄–COOH, M = 138) với acetic anhydride ((CH₃CO)₂O, M = 102) có xúc tác H₂SO₄ đặc:\no-HO–C₆H₄–COOH + (CH₃CO)₂O → o-CH₃COO–C₆H₄–COOH + CH₃COOH",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Trong cấu tạo của phân tử aspirin (o-CH₃COO–C₆H₄–COOH) có chứa đồng thời hai loại nhóm chức nào?",
+        "options": {
+          "A": "Alcohol và ketone.",
+          "B": "Ester và carboxylic acid.",
+          "C": "Phenol và aldehyde.",
+          "D": "Amide và ester."
+        },
+        "answer": "B",
+        "hint": "Quan sát hai nhóm gắn trên vòng benzene: –OCOCH₃ và –COOH.",
+        "explanation": "Phân tử aspirin gồm một nhóm chức ester của phenol (–OCOCH₃) và một nhóm chức carboxylic acid (–COOH)."
+      },
+      {
+        "id": 2,
+        "question": "Khi đun nóng 1 mol aspirin tác dụng hoàn toàn với dung dịch NaOH dư, số mol NaOH tối đa tham gia phản ứng bằng",
+        "options": {
+          "A": "1 mol.",
+          "B": "2 mol.",
+          "C": "3 mol.",
+          "D": "4 mol."
+        },
+        "answer": "C",
+        "hint": "Nhóm –COOH cần 1 NaOH; nhóm ester của phenol –OCOCH₃ thủy phân tạo thêm phenol –OH nên cần 2 NaOH.",
+        "explanation": "1 mol aspirin cần 1 mol NaOH trung hòa –COOH và 2 mol NaOH để thủy phân hoàn toàn ester của phenol (tạo CH₃COONa và muối phenolate o-NaO–C₆H₄–COONa). Tổng cộng cần 3 mol NaOH."
+      },
+      {
+        "id": 3,
+        "question": "Từ 13,8 gam salicylic acid phản ứng với lượng dư acetic anhydride (hiệu suất phản ứng đạt 80%), khối lượng aspirin tinh khiết thu được là",
+        "options": {
+          "A": "12,6 gam.",
+          "B": "14,4 gam.",
+          "C": "16,2 gam.",
+          "D": "18,0 gam."
+        },
+        "answer": "B",
+        "hint": "n(salicylic acid) = 13,8 / 138 = 0,10 mol; nhân với M(aspirin) = 180 và hiệu suất 80%.",
+        "explanation": "n(salicylic acid) = 13,8 / 138 = 0,10 mol → m(aspirin lí thuyết) = 0,10 × 180 = 18,0 gam. Với H = 80%, khối lượng aspirin thực tế = 18,0 × 0,80 = 14,4 gam."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_12",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Chỉ số iodine và chuyển hóa dầu thực vật thành bơ thực vật",
+    "context": "Trong công nghiệp thực phẩm, người ta chuyển hóa một phần dầu thực vật (chứa chất béo không no) thành bơ thực vật (margarine, dạng rắn mềm) bằng phản ứng hydrogen hóa có xúc tác Ni, nhiệt độ cao và áp suất. Mức độ không no của một loại chất béo được đánh giá qua chỉ số iodine (số gam I₂ có thể cộng vào 100 gam chất béo).",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Trong phản ứng cộng H₂ hoàn toàn vào triolein ((C₁₇H₃₃COO)₃C₃H₅, M = 884) để tạo thành tristearin ((C₁₇H₃₅COO)₃C₃H₅, M = 890), tỉ lệ mol giữa triolein và H₂ là",
+        "options": {
+          "A": "1 : 1.",
+          "B": "1 : 2.",
+          "C": "1 : 3.",
+          "D": "1 : 6."
+        },
+        "answer": "C",
+        "hint": "Mỗi gốc oleate C₁₇H₃₃COO– có 1 liên kết đôi C=C.",
+        "explanation": "Phân tử triolein có 3 gốc oleate (mỗi gốc có 1 nối đôi C=C), nên 1 mol triolein cộng tối đa 3 mol H₂."
+      },
+      {
+        "id": 2,
+        "question": "Sắp xếp các triglyceride tinh khiết sau theo thứ tự chỉ số iodine tăng dần: tristearin, triolein, trilinolein.",
+        "options": {
+          "A": "trilinolein < triolein < tristearin.",
+          "B": "tristearin < triolein < trilinolein.",
+          "C": "triolein < tristearin < trilinolein.",
+          "D": "tristearin < trilinolein < triolein."
+        },
+        "answer": "B",
+        "hint": "Chất béo càng chứa nhiều liên kết đôi C=C thì cộng càng nhiều I₂ (chỉ số iodine càng lớn).",
+        "explanation": "Tristearin no hoàn toàn (0 C=C, chỉ số iodine = 0) < triolein (3 C=C) < trilinolein (6 C=C)."
+      },
+      {
+        "id": 3,
+        "question": "Chỉ số iodine của mẫu triolein tinh khiết (M = 884, biết M(I₂) = 254) gần nhất với giá trị nào sau đây?",
+        "options": {
+          "A": "28,7.",
+          "B": "57,5.",
+          "C": "86,2.",
+          "D": "172,4."
+        },
+        "answer": "C",
+        "hint": "100 gam triolein có 100/884 mol; mỗi mol triolein cộng 3 mol I₂.",
+        "explanation": "n(triolein) trong 100 g = 100 / 884 ≈ 0,11312 mol → n(I₂) = 3 × 0,11312 = 0,33937 mol → m(I₂) = 0,33937 × 254 ≈ 86,2 gam."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_13",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Sản xuất bioethanol từ nguyên liệu chứa tinh bột",
+    "context": "Ethanol sinh học (bioethanol) dùng để pha xăng E5 thường được sản xuất từ sắn lát khô hoặc ngô giàu tinh bột theo hai giai đoạn liên tiếp:\n• Giai đoạn 1: Thủy phân tinh bột (C₆H₁₀O₅)ₙ thành glucose dưới tác dụng của enzyme amylase.\n• Giai đoạn 2: Lên men kị khí glucose thành ethanol và khí CO₂ nhờ nấm men Saccharomyces cerevisiae.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Phương trình hóa học biểu diễn đúng Giai đoạn 2 (lên men glucose thành ethanol) là",
+        "options": {
+          "A": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O.",
+          "B": "C₆H₁₂O₆ —(enzyme)→ 2C₂H₅OH + 2CO₂.",
+          "C": "C₆H₁₂O₆ + H₂ —(Ni, t°)→ C₆H₁₄O₆.",
+          "D": "C₆H₁₂O₆ —(men giấm)→ 3CH₃COOH."
+        },
+        "answer": "B",
+        "hint": "1 phân tử glucose (6 C) tạo 2 phân tử ethanol (2 × 2 C) và 2 phân tử CO₂.",
+        "explanation": "Quá trình lên men rượu chuyển hóa 1 mol glucose thành 2 mol C₂H₅OH và 2 mol CO₂."
+      },
+      {
+        "id": 2,
+        "question": "Trong công nghiệp sản xuất ethanol từ 1 tấn sắn khô chứa 81% tinh bột, giả sử hiệu suất thủy phân đạt 80% và hiệu suất lên men đạt 75%. Khối lượng ethanol thu được bằng bao nhiêu kg?",
+        "options": {
+          "A": "276 kg.",
+          "B": "345 kg.",
+          "C": "460 kg.",
+          "D": "552 kg."
+        },
+        "answer": "A",
+        "hint": "n(mắt xích C₆H₁₀O₅) = 810 / 162 = 5 kmol; nhân tỉ lệ 2 ethanol/1 mắt xích và tích hai hiệu suất 0,80 × 0,75.",
+        "explanation": "m(tinh bột) = 1000 × 81% = 810 kg → n(mắt xích) = 810 / 162 = 5 kmol.\nSố mol ethanol thu được = 2 × 5 × 0,80 × 0,75 = 6,0 kmol.\nKhối lượng ethanol = 6,0 × 46 = 276 kg."
+      },
+      {
+        "id": 3,
+        "question": "Biết khối lượng riêng của ethanol nguyên chất là D = 0,80 g/mL. Từ 276 kg ethanol thu được ở câu 2, có thể pha chế được bao nhiêu lít xăng E5 (chứa 5% thể tích ethanol)?",
+        "options": {
+          "A": "345 lít.",
+          "B": "3450 lít.",
+          "C": "6900 lít.",
+          "D": "13800 lít."
+        },
+        "answer": "C",
+        "hint": "Tính V(ethanol nguyên chất) = m / D (theo lít), sau đó V(E5) = V(ethanol) / 0,05.",
+        "explanation": "V(ethanol) = 276 kg / (0,80 kg/L) = 345 lít.\nVì xăng E5 chứa 5% thể tích ethanol nên V(xăng E5) = 345 / 5% = 6900 lít."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_14",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Chế biến cellulose thành tơ visco và nitrocellulose",
+    "context": "Cellulose chiếm phần lớn trong gỗ và sợi bông (khoảng 95–98% cellulose trong bông sạch). Nhờ có 3 nhóm –OH tự do trong mỗi mắt xích C₆H₇O₂(OH)₃, cellulose có thể tham gia phản ứng tạo sợi bán tổng hợp tơ visco hoặc thuốc súng không khói.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Hóa chất nào sau đây hòa tan được cellulose nguyên chất ở nhiệt độ thường tạo dung dịch màu xanh lam?",
+        "options": {
+          "A": "Nước cất tinh khiết.",
+          "B": "Dung dịch NaCl bão hòa.",
+          "C": "Dung dịch nước Schweizer [Cu(NH₃)₄](OH)₂.",
+          "D": "Dung dịch ethanol 96°."
+        },
+        "answer": "C",
+        "hint": "Đây là tính chất riêng biệt của cellulose với phức đồng(II) ammonia.",
+        "explanation": "Cellulose không tan trong nước và các dung môi hữu cơ thông thường, nhưng tan tốt trong nước Schweizer [Cu(NH₃)₄](OH)₂ tạo dung dịch nhớt."
+      },
+      {
+        "id": 2,
+        "question": "Trong quy trình sản xuất tơ visco, cellulose từ bột gỗ được xử lí kiềm hóa bằng NaOH rồi phản ứng với chất nào sau đây để tạo dung dịch keo nhớt (cellulose xanthate) trước khi ép qua lỗ kéo sợi vào bể acid?",
+        "options": {
+          "A": "CS₂ (carbon disulfide).",
+          "B": "CH₃COOH (acetic acid).",
+          "C": "HNO₃ đặc.",
+          "D": "C₂H₅OH."
+        },
+        "answer": "A",
+        "hint": "Sản phẩm trung gian là muối xanthate (–O–C(=S)–SNa).",
+        "explanation": "Cellulose kiềm hóa tác dụng với carbon disulfide (CS₂) tạo dung dịch cellulose xanthate rất nhớt (visco), rồi được bơm qua khuôn sợi vào bể H₂SO₄ tái sinh sợi cellulose."
+      },
+      {
+        "id": 3,
+        "question": "Để điều chế 59,4 kg cellulose trinitrate ([C₆H₇O₂(ONO₂)₃]ₙ, M mắt xích = 297) với hiệu suất phản ứng đạt 80%, khối lượng dung dịch HNO₃ 63% tối thiểu cần dùng bằng bao nhiêu kg?",
+        "options": {
+          "A": "47,25 kg.",
+          "B": "60,00 kg.",
+          "C": "75,00 kg.",
+          "D": "94,50 kg."
+        },
+        "answer": "C",
+        "hint": "n(mắt xích sản phẩm) = 59,4 / 297 = 0,20 kmol; mỗi mắt xích cần 3 mol HNO₃; đừng quên chia cho hiệu suất 0,80 và nồng độ 0,63.",
+        "explanation": "n(sản phẩm) = 59,4 / 297 = 0,20 kmol → theo tỉ lệ 1 mắt xích : 3HNO₃ và H = 80%, n(HNO₃ cần) = (3 × 0,20) / 0,80 = 0,75 kmol.\nm(HNO₃ nguyên chất) = 0,75 × 63 = 47,25 kg.\nKhối lượng dung dịch HNO₃ 63% = 47,25 / 0,63 = 75,00 kg."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_15",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Phân tích hỗn hợp amino acid bằng phương pháp điện di",
+    "context": "Điện di là kĩ thuật tách các amino acid hoặc protein dựa trên sự khác nhau về tốc độ và chiều dịch chuyển của chúng trong điện trường ở một giá trị pH đệm xác định. Cho bảng giá trị điểm đẳng điện (pI – giá trị pH mà tại đó tổng điện tích phân tử amino acid bằng 0) của 3 amino acid sau:",
+    "table": {
+      "caption": "Điểm đẳng điện pI của ba α-amino acid ở 25 °C",
+      "headers": ["Amino acid", "Công thức thu gọn", "pI"],
+      "rows": [
+        ["Glutamic acid (Glu)", "HOOC–CH₂–CH₂–CH(NH₂)–COOH", "3,22"],
+        ["Alanine (Ala)", "CH₃–CH(NH₂)–COOH", "6,00"],
+        ["Lysine (Lys)", "H₂N–[CH₂]₄–CH(NH₂)–COOH", "9,74"]
+      ]
+    },
+    "questions": [
+      {
+        "id": 1,
+        "question": "Khi thực hiện điện di hỗn hợp gồm Glu, Ala và Lys trong dung dịch đệm có pH = 6,00, chiều dịch chuyển của ba chất lần lượt là",
+        "options": {
+          "A": "Glu về cực âm (−), Lys về cực dương (+), Ala đứng yên.",
+          "B": "Glu về cực dương (+), Lys về cực âm (−), Ala hầu như đứng yên.",
+          "C": "Cả ba chất đều di chuyển về cực âm (−).",
+          "D": "Cả ba chất đều đứng yên tại vạch xuất phát."
+        },
+        "answer": "B",
+        "hint": "Nếu pH > pI thì amino acid mất H⁺ mang điện tích âm (đi về cực dương); nếu pH < pI thì nhận H⁺ mang điện tích dương (đi về cực âm).",
+        "explanation": "Ở pH = 6,00:\n• Với Glu (pI = 3,22 < 6,00): tồn tại dạng anion nên di chuyển về cực dương (+).\n• Với Lys (pI = 9,74 > 6,00): tồn tại dạng cation nên di chuyển về cực âm (−).\n• Với Ala (pI = 6,00): trung hòa điện nên hầu như không dịch chuyển."
+      },
+      {
+        "id": 2,
+        "question": "Trong môi trường dung dịch có pH = 1,0 (môi trường acid rất mạnh), dạng tồn tại chủ yếu của Alanine là",
+        "options": {
+          "A": "CH₃–CH(NH₂)–COO⁻.",
+          "B": "CH₃–CH(NH₃⁺)–COO⁻.",
+          "C": "CH₃–CH(NH₃⁺)–COOH.",
+          "D": "CH₃–CH(NH₂)–COOH."
+        },
+        "answer": "C",
+        "hint": "Ở pH rất thấp (dư nhiều H⁺), cả nhóm –NH₂ và nhóm –COO⁻ đều bị proton hóa.",
+        "explanation": "Trong môi trường acid mạnh (pH = 1,0 ≪ pI), nhóm –NH₂ nhận H⁺ thành –NH₃⁺ và nhóm –COOH không phân li nên Ala tồn tại dạng cation CH₃–CH(NH₃⁺)–COOH."
+      },
+      {
+        "id": 3,
+        "question": "Ở dung dịch đệm nào sau đây thì cả ba amino acid Glu, Ala và Lys đều mang điện tích âm và cùng di chuyển về cực dương (+)?",
+        "options": {
+          "A": "pH = 2,0.",
+          "B": "pH = 5,0.",
+          "C": "pH = 8,0.",
+          "D": "pH = 12,0."
+        },
+        "answer": "D",
+        "hint": "Để cả 3 chất đều mang điện tích âm, pH dung dịch phải lớn hơn giá trị pI lớn nhất trong bảng.",
+        "explanation": "Tại pH = 12,0 > 9,74 (lớn hơn pI của cả Glu, Ala và Lys), cả 3 amino acid đều nhường H⁺ tạo dạng anion và di chuyển về cực dương (+)."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_16",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Thủy phân không hoàn toàn xác định trình tự tetrapeptide",
+    "context": "Một nhà hóa sinh phân lập được một tetrapeptide mạch hở P. Khi thủy phân hoàn toàn P chỉ thu được 4 α-amino acid khác nhau gồm: Gly, Ala, Val và Phe (theo tỉ lệ mol 1 : 1 : 1 : 1).\nKhi thủy phân không hoàn toàn P trong điều kiện nhẹ, người ta tách được hỗn hợp các đoạn peptide ngắn hơn gồm: Ala–Val, Gly–Ala và Val–Phe.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Trình tự chính xác của tetrapeptide P (từ đầu N chứa nhóm –NH₂ tự do đến đầu C chứa nhóm –COOH tự do) là",
+        "options": {
+          "A": "Val–Phe–Gly–Ala.",
+          "B": "Gly–Ala–Val–Phe.",
+          "C": "Phe–Val–Ala–Gly.",
+          "D": "Ala–Gly–Val–Phe."
+        },
+        "answer": "B",
+        "hint": "Ghép nối các đoạn dipeptide có phần gối đầu trùng nhau: Gly–Ala, Ala–Val, Val–Phe.",
+        "explanation": "Nối theo thứ tự N → C từ các mảnh gối đầu: Gly–Ala nối với Ala–Val được Gly–Ala–Val, nối tiếp với Val–Phe thu được Gly–Ala–Val–Phe."
+      },
+      {
+        "id": 2,
+        "question": "Đoạn tripeptide nào sau đây CŨNG có thể xuất hiện trong sản phẩm thủy phân không hoàn toàn của tetrapeptide P?",
+        "options": {
+          "A": "Gly–Val–Phe.",
+          "B": "Ala–Gly–Val.",
+          "C": "Gly–Ala–Val.",
+          "D": "Phe–Val–Ala."
+        },
+        "answer": "C",
+        "hint": "Cắt 1 mắt xích ở đầu N hoặc đầu C của chuỗi Gly–Ala–Val–Phe.",
+        "explanation": "Từ Gly–Ala–Val–Phe, nếu cắt 1 gốc đầu hoặc cuối chỉ thu được hai tripeptide là Gly–Ala–Val hoặc Ala–Val–Phe."
+      },
+      {
+        "id": 3,
+        "question": "Thủy phân hoàn toàn 0,05 mol tetrapeptide P cần tối thiểu bao nhiêu gam dung dịch NaOH 10% (biết 4 gốc Gly, Ala, Val, Phe đều chỉ có 1 nhóm –NH₂ và 1 nhóm –COOH)?",
+        "options": {
+          "A": "60 gam.",
+          "B": "80 gam.",
+          "C": "100 gam.",
+          "D": "120 gam."
+        },
+        "answer": "B",
+        "hint": "1 mol tetrapeptide tạo từ các amino acid trung tính (1 NH₂, 1 COOH) phản ứng vừa đủ với 4 mol NaOH.",
+        "explanation": "n(NaOH) = 4 × n(P) = 4 × 0,05 = 0,20 mol → m(NaOH) = 0,20 × 40 = 8,0 gam.\nKhối lượng dung dịch NaOH 10% = 8,0 / 10% = 80 gam."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_17",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Điều chế aniline và phản ứng tạo phẩm nhuộm azo",
+    "context": "Trong công nghiệp hóa chất hữu cơ, aniline (C₆H₅NH₂) được sản xuất từ benzene qua hai giai đoạn:\n• Giai đoạn 1: Nitro hóa benzene bằng hỗn hợp HNO₃ đặc / H₂SO₄ đặc thu được nitrobenzene (C₆H₅NO₂).\n• Giai đoạn 2: Khử nitrobenzene bằng Fe trong dung dịch HCl dư rồi trung hòa bằng kiềm (hoặc khử bằng H₂ có xúc tác Ni/Cu) để thu được aniline.\nTừ aniline, khi cho tác dụng với HNO₂ (NaNO₂ + HCl) ở 0 – 5 °C thu được muối diazonium [C₆H₅N₂]⁺Cl⁻ dùng để ghép đôi với phenol hoặc naphthol tạo phẩm nhuộm azo.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Khi tiến hành Giai đoạn 2 bằng cách đun hồi lưu nitrobenzene với Fe và HCl dư, sau khi kết thúc phản ứng phải nhỏ thêm dung dịch NaOH dư vào bình phản ứng nhằm mục đích nào?",
+        "options": {
+          "A": "Để hòa tan hết sắt kim loại còn dư.",
+          "B": "Để chuyển muối phenylammonium chloride (C₆H₅NH₃Cl) thành aniline tự do tách lớp.",
+          "C": "Để oxi hóa aniline thành phẩm nhuộm.",
+          "D": "Để kết tủa khí H₂ sinh ra."
+        },
+        "answer": "B",
+        "hint": "Trong môi trường HCl dư, aniline mới sinh ra nằm dưới dạng muối tan C₆H₅NH₃Cl.",
+        "explanation": "Do dùng HCl dư nên aniline tạo muối C₆H₅NH₃Cl tan trong nước. Thêm NaOH vào để giải phóng aniline: C₆H₅NH₃Cl + NaOH → C₆H₅NH₂ + NaCl + H₂O."
+      },
+      {
+        "id": 2,
+        "question": "Nhận định nào sau đây đúng về sản phẩm muối diazonium [C₆H₅N₂]⁺Cl⁻ tạo thành khi cho aniline tác dụng với NaNO₂ + HCl ở 0 – 5 °C?",
+        "options": {
+          "A": "Bền vững ở nhiệt độ sôi 100 °C như muối NaCl.",
+          "B": "Chỉ bền ở nhiệt độ thấp (0 – 5 °C); nếu đun nóng sẽ bị phân hủy giải phóng khí N₂ và tạo phenol.",
+          "C": "Không tan trong nước và kết tủa màu vàng.",
+          "D": "Được tạo thành tương tự khi thay aniline bằng ethylamine ở cùng điều kiện."
+        },
+        "answer": "B",
+        "hint": "Diazonium thơm phải giữ lạnh bằng nước đá trong suốt quá trình phản ứng.",
+        "explanation": "Muối arenediazonium chỉ bền ở 0–5 °C; khi đun ấm trong nước sẽ thủy phân giải phóng khí N₂ và sinh ra phenol (C₆H₅OH)."
+      },
+      {
+        "id": 3,
+        "question": "Thực hiện phản ứng tổng hợp aniline từ 15,6 kg benzene qua 2 giai đoạn trên với hiệu suất mỗi giai đoạn lần lượt là 80% và 75%. Khối lượng aniline thu được bằng bao nhiêu kg?",
+        "options": {
+          "A": "11,16 kg.",
+          "B": "13,95 kg.",
+          "C": "14,88 kg.",
+          "D": "18,60 kg."
+        },
+        "answer": "A",
+        "hint": "n(C₆H₆) = 15,6 / 78 = 0,20 kmol; M(C₆H₅NH₂) = 93; H_tổng = 0,80 × 0,75.",
+        "explanation": "n(benzene) = 15,6 / 78 = 0,20 kmol.\nSố mol aniline thu được = 0,20 × 0,80 × 0,75 = 0,12 kmol.\nKhối lượng aniline = 0,12 × 93 = 11,16 kg."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_18",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Cao su thiên nhiên, cao su lưu hóa và cao su tổng hợp",
+    "context": "Cao su thiên nhiên lấy từ mủ cây cao su có thành phần chính là polyisoprene với cấu hình cis-1,4, rất mềm dẻo nhưng dễ bị chảy nhão khi nóng và giòn khi lạnh. Năm 1839, Charles Goodyear phát minh ra phương pháp lưu hóa bằng cách đun nóng cao su thô với khoảng 2–3% lưu huỳnh ở 140–150 °C để tạo cao su lưu hóa có độ bền cơ học và độ đàn hồi vượt trội.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Monomer cấu tạo nên cao su thiên nhiên có tên gọi danh pháp thay thế là",
+        "options": {
+          "A": "buta-1,3-diene.",
+          "B": "2-methylbuta-1,3-diene (isoprene).",
+          "C": "2-chlorobuta-1,3-diene (chloroprene).",
+          "D": "2-methylpropene."
+        },
+        "answer": "B",
+        "hint": "Mắt xích của cao su thiên nhiên là –CH₂–C(CH₃)=CH–CH₂–.",
+        "explanation": "Cao su thiên nhiên là polymer của isoprene (2-methylbuta-1,3-diene, CH₂=C(CH₃)–CH=CH₂)."
+      },
+      {
+        "id": 2,
+        "question": "Cấu trúc mạch polymer của cao su sau khi lưu hóa thay đổi như thế nào so với cao su thô ban đầu?",
+        "options": {
+          "A": "Từ mạch phân nhánh chuyển thành mạch không phân nhánh.",
+          "B": "Từ mạch không phân nhánh chuyển thành cấu trúc mạng không gian nhờ các cầu nối –S–S–.",
+          "C": "Bị cắt ngắn thành các phân tử oligomer nhỏ hơn.",
+          "D": "Tất cả các liên kết đôi C=C bị chuyển hết thành liên kết ba C≡C."
+        },
+        "answer": "B",
+        "hint": "Các nguyên tử lưu huỳnh tạo cầu nối ngang gắn kết các sợi mạch polyisoprene với nhau.",
+        "explanation": "Lưu hóa tạo các cầu nối disulfide (–S–S–) liên kết các mạch polyisoprene tạo thành mạng lưới không gian 3 chiều bền chắc."
+      },
+      {
+        "id": 3,
+        "question": "Một loại cao su buna-S được điều chế bằng cách đồng trùng hợp buta-1,3-diene và styrene. Cứ 3 mắt xích buta-1,3-diene kết hợp với 1 mắt xích styrene. Phần trăm khối lượng của carbon trong loại cao su buna-S này gần nhất với",
+        "options": {
+          "A": "88,9%.",
+          "B": "89,5%.",
+          "C": "90,2%.",
+          "D": "92,3%."
+        },
+        "answer": "C",
+        "hint": "Viết công thức một đoạn gồm 3(C₄H₆) + 1(C₈H₈) = C₂₀H₂₆ rồi tính %m(C).",
+        "explanation": "Đoạn mạch đại diện có công thức 3(C₄H₆)·C₈H₈ = C₂₀H₂₆ (M = 20 × 12 + 26 = 266).\n%m(C) = (240 / 266) × 100% ≈ 90,23%."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_19",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Tổng hợp tơ nylon-6,6 và tái chế nhựa PET",
+    "context": "Nylon-6,6 và nhựa PET đều là những polymer trùng ngưng quan trọng hàng đầu.\n• Nylon-6,6 được tổng hợp từ phản ứng đồng trùng ngưng giữa hexamethylenediamine (H₂N–[CH₂]₆–NH₂, M = 116) và adipic acid (HOOC–[CH₂]₄–COOH, M = 146).\n• Nhựa PET được tổng hợp từ ethylene glycol và terephthalic acid, dùng nhiều làm chai nước đóng chai và có thể tái chế hóa học bằng phản ứng thủy phân hoặc alcohol hóa.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Con số '6,6' trong tên gọi tơ nylon-6,6 có ý nghĩa là gì?",
+        "options": {
+          "A": "Khối lượng phân tử của polymer bằng 66000 amu.",
+          "B": "Mỗi phân tử hai monomer đều chứa 6 nguyên tử carbon.",
+          "C": "Phản ứng tổng hợp được thực hiện ở 66 °C.",
+          "D": "Mỗi mắt xích chứa 6 nguyên tử nitrogen và 6 nguyên tử oxygen."
+        },
+        "answer": "B",
+        "hint": "Đếm số nguyên tử C trong H₂N–[CH₂]₆–NH₂ và HOOC–[CH₂]₄–COOH.",
+        "explanation": "Hexamethylenediamine có 6 nguyên tử C và adipic acid (4 nhóm CH₂ + 2 nhóm COOH) cũng có 6 nguyên tử C nên polymer tạo thành được đặt tên là nylon-6,6."
+      },
+      {
+        "id": 2,
+        "question": "Khi trùng ngưng 1 mol hexamethylenediamine và 1 mol adipic acid tạo đoạn mạch dài (bỏ qua hai đầu mạch), khối lượng phân tử trung bình của một mắt xích –NH–[CH₂]₆–NH–CO–[CH₂]₄–CO– là",
+        "options": {
+          "A": "226.",
+          "B": "244.",
+          "C": "262.",
+          "D": "113."
+        },
+        "answer": "A",
+        "hint": "Cứ tạo 1 mắt xích kép (gồm 1 gốc diamine và 1 gốc diacid) thì tách ra 2 phân tử H₂O.",
+        "explanation": "M(mắt xích) = 116 + 146 − 2 × 18 = 262 − 36 = 226."
+      },
+      {
+        "id": 3,
+        "question": "Một chai nhựa làm từ vật liệu PET nguyên chất có khối lượng 19,2 gam (coi như cấu tạo hoàn toàn từ các mắt xích –O–CH₂–CH₂–O–CO–C₆H₄–CO–, M = 192). Số mol mắt xích PET và tổng số phân tử mắt xích có trong chai nhựa trên lần lượt là (cho N_A = 6,022·10²³)",
+        "options": {
+          "A": "0,10 mol và 6,022·10²².",
+          "B": "0,20 mol và 1,204·10²³.",
+          "C": "0,10 mol và 6,022·10²³.",
+          "D": "1,00 mol và 6,022·10²³."
+        },
+        "answer": "A",
+        "hint": "Tính n = m / M_mắt_xích, sau đó nhân với hằng số Avogadro.",
+        "explanation": "n(mắt xích PET) = 19,2 / 192 = 0,10 mol → số mắt xích = 0,10 × 6,022·10²³ = 6,022·10²²."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_20",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Ảnh hưởng của nhiệt độ và pH đến hoạt tính enzyme amylase",
+    "context": "Amylase là enzyme có trong nước bọt người, xúc tác phản ứng thủy phân tinh bột thành maltose. Để kiểm tra ảnh hưởng của nhiệt độ và pH đến hoạt tính xúc tác của amylase, một học sinh chuẩn bị 4 ống nghiệm đều chứa 2 mL hồ tinh bột loãng 1% và xử lí như bảng sau, sau 10 phút nhỏ vào mỗi ống 2 giọt dung dịch iodine (I₂/KI):",
+    "table": {
+      "caption": "Thí nghiệm khảo sát hoạt tính enzyme amylase trong nước bọt",
+      "headers": ["Ống nghiệm", "Điều kiện xử lí thêm vào hồ tinh bột", "Nhiệt độ ủ (10 phút)"],
+      "rows": [
+        ["1", "1 mL nước cất (đối chứng)", "37 °C"],
+        ["2", "1 mL nước bọt pha loãng (pH ≈ 7)", "37 °C"],
+        ["3", "1 mL nước bọt đã đun sôi 5 phút rồi để nguội", "37 °C"],
+        ["4", "1 mL nước bọt + 1 mL dung dịch HCl 1 M", "37 °C"]
+      ]
+    },
+    "questions": [
+      {
+        "id": 1,
+        "question": "Sau 10 phút, khi nhỏ dung dịch iodine vào 4 ống nghiệm, ống nào KHÔNG xuất hiện màu xanh tím (vẫn giữ màu vàng nâu của iodine)?",
+        "options": {
+          "A": "Ống 1.",
+          "B": "Ống 2.",
+          "C": "Ống 3.",
+          "D": "Ống 4."
+        },
+        "answer": "B",
+        "hint": "Ở điều kiện sinh lí tối ưu (37 °C, pH ≈ 7), amylase hoạt động mạnh và thủy phân hết tinh bột.",
+        "explanation": "Ở ống 2 (37 °C, pH trung tính), enzyme amylase xúc tác thủy phân hết tinh bột thành maltose nên khi nhỏ iodine vào không còn tinh bột để tạo màu xanh tím."
+      },
+      {
+        "id": 2,
+        "question": "Ống nghiệm 3 và ống nghiệm 4 đều xuất hiện màu xanh tím khi nhỏ iodine là vì",
+        "options": {
+          "A": "iodine phản ứng với nước bọt tạo màu xanh tím.",
+          "B": "nhiệt độ đun sôi (ống 3) và môi trường acid mạnh HCl (ống 4) đã làm biến tính enzyme amylase nên tinh bột chưa bị thủy phân.",
+          "C": "tinh bột bị chuyển hóa thành cellulose không tan.",
+          "D": "ở 37 °C phản ứng thủy phân tinh bột dừng lại hoàn toàn."
+        },
+        "answer": "B",
+        "hint": "Protein enzyme rất nhạy cảm với nhiệt độ cao và môi trường pH khắc nghiệt.",
+        "explanation": "Đun sôi làm biến tính không thuận nghịch protein enzyme, còn HCl 1 M (pH ≈ 0) phá hủy cấu trúc không gian của amylase; cả hai làm mất hoạt tính xúc tác nên tinh bột vẫn còn nguyên."
+      },
+      {
+        "id": 3,
+        "question": "Nếu sau khi kết thúc ủ ở 37 °C, lấy dung dịch trong ống nghiệm 2 đem đun nóng với thuốc thử Cu(OH)₂ trong môi trường NaOH dư thì hiện tượng quan sát được là",
+        "options": {
+          "A": "không có hiện tượng gì xảy ra.",
+          "B": "xuất hiện kết tủa đỏ gạch Cu₂O.",
+          "C": "xuất hiện khí không màu thoát ra.",
+          "D": "dung dịch chuyển sang màu tím."
+        },
+        "answer": "B",
+        "hint": "Sản phẩm thủy phân tinh bột bởi amylase là maltose — một đường khử có nhóm –OH hemiacetal mở vòng thành –CHO.",
+        "explanation": "Maltose thu được trong ống 2 là disaccharide có tính khử, khi đun nóng với Cu(OH)₂/OH⁻ sẽ khử Cu²⁺ tạo kết tủa đỏ gạch Cu₂O."
+      }
+    ]
+  }
+]

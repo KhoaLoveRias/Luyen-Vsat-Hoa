@@ -1,0 +1,472 @@
+[
+  {
+    "id": "p3_new_21",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Tên gọi, mùi hương và ứng dụng của Ester",
+    "instruction": "Ghép mỗi ester ở Cột A (1–4) với mùi hương hoặc ứng dụng đặc trưng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Isoamyl acetate (CH₃COOCH₂CH₂CH(CH₃)₂) — mùi chuối chín.",
+      "B": "Ethyl butyrate (CH₃CH₂CH₂COOC₂H₅) — mùi dứa chín.",
+      "C": "Benzyl acetate (CH₃COOCH₂C₆H₅) — mùi hoa nhài.",
+      "D": "Methyl methacrylate (CH₂=C(CH₃)COOCH₃) — monomer sản xuất thủy tinh hữu cơ.",
+      "E": "Sodium stearate — thành phần chính của xà phòng.",
+      "F": "Glycerol — chất giữ ẩm trong mỹ phẩm."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Ester được tổng hợp từ acetic acid và isoamyl alcohol",
+        "answer": "A",
+        "hint": "Dầu chuối thực phẩm.",
+        "explanation": "Isoamyl acetate có mùi thơm đặc trưng của chuối chín, thường dùng làm hương liệu thực phẩm."
+      },
+      {
+        "id": 2,
+        "text": "Ester được tổng hợp từ butyric acid và ethanol",
+        "answer": "B",
+        "hint": "Hương liệu mùi dứa (thơm).",
+        "explanation": "Ethyl butyrate (hoặc ethyl butanoate) có mùi thơm đặc trưng của quả dứa chín."
+      },
+      {
+        "id": 3,
+        "text": "Ester được tổng hợp từ acetic acid và benzyl alcohol",
+        "answer": "C",
+        "hint": "Thành phần tạo hương thơm hoa nhài.",
+        "explanation": "Benzyl acetate mang hương hoa nhài tự nhiên, dùng nhiều trong nước hoa và mỹ phẩm."
+      },
+      {
+        "id": 4,
+        "text": "Ester được tổng hợp từ methacrylic acid và methanol",
+        "answer": "D",
+        "hint": "Trùng hợp tạo PMMA (thủy tinh hữu cơ plexiglas).",
+        "explanation": "Methyl methacrylate trùng hợp tạo poly(methyl methacrylate) trong suốt thay thế thủy tinh."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (muối của acid béo) và F (polyalcohol) không phải là ester."
+  },
+  {
+    "id": "p3_new_22",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Phản ứng thủy phân Ester và Chất béo",
+    "instruction": "Ghép mỗi phản ứng thủy phân ở Cột A (1–4) với sản phẩm thu được ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "CH₃COONa và C₂H₅OH.",
+      "B": "HCOONa và CH₃CHO (ethanal).",
+      "C": "C₆H₅ONa, CH₃COONa và H₂O (tỉ lệ phản ứng 1 ester : 2 NaOH).",
+      "D": "C₁₇H₃₅COONa (sodium stearate) và C₃H₅(OH)₃ (glycerol).",
+      "E": "CH₃COOH và CH₃OH.",
+      "F": "C₆H₅OH và CH₃COOH khi đun với NaOH dư."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Thủy phân hoàn toàn ethyl acetate (CH₃COOC₂H₅) trong dung dịch NaOH đun nóng",
+        "answer": "A",
+        "hint": "Tạo muối sodium acetate và ethanol.",
+        "explanation": "CH₃COOC₂H₅ + NaOH —(t°)→ CH₃COONa + C₂H₅OH."
+      },
+      {
+        "id": 2,
+        "text": "Thủy phân vinyl formate (HCOOCH=CH₂) trong dung dịch NaOH đun nóng",
+        "answer": "B",
+        "hint": "Gốc vinyl –CH=CH₂ chuyển thành aldehyde CH₃CHO.",
+        "explanation": "HCOOCH=CH₂ + NaOH —(t°)→ HCOONa + CH₃CHO."
+      },
+      {
+        "id": 3,
+        "text": "Thủy phân hoàn toàn phenyl acetate (CH₃COOC₆H₅) trong dung dịch NaOH dư đun nóng",
+        "answer": "C",
+        "hint": "Ester của phenol tạo hai muối và nước.",
+        "explanation": "CH₃COOC₆H₅ + 2NaOH —(t°)→ CH₃COONa + C₆H₅ONa + H₂O."
+      },
+      {
+        "id": 4,
+        "text": "Xà phòng hóa hoàn toàn tristearin ((C₁₇H₃₅COO)₃C₃H₅) bằng dung dịch NaOH đun nóng",
+        "answer": "D",
+        "hint": "Phản ứng tạo 3 mol muối stearate và 1 mol glycerol.",
+        "explanation": "(C₁₇H₃₅COO)₃C₃H₅ + 3NaOH —(t°)→ 3C₁₇H₃₅COONa + C₃H₅(OH)₃."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (sản phẩm của methyl acetate trong môi trường acid) và F (trong NaOH dư không tồn tại acid/phenol tự do mà tạo muối)."
+  },
+  {
+    "id": "p3_new_23",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Xà phòng và Chất giặt rửa tổng hợp",
+    "instruction": "Ghép mỗi khái niệm/công thức ở Cột A (1–4) với mô tả chính xác ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Muối sodium hoặc potassium của các acid béo (ví dụ C₁₅H₃₁COONa).",
+      "B": "Muối sodium của alkyl sulfate hoặc alkylbenzenesulfonate.",
+      "C": "Mất tác dụng giặt rửa và tạo cặn kết tủa với ion Ca²⁺, Mg²⁺.",
+      "D": "Vẫn hoạt động tốt trong nước cứng vì muối Ca²⁺, Mg²⁺ của nó tan trong nước.",
+      "E": "Là phản ứng ester hóa ngược tạo chất béo rắn.",
+      "F": "Không chứa phần kị nước trong phân tử."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Thành phần hóa học chính của xà phòng truyền thống",
+        "answer": "A",
+        "hint": "Sản phẩm thu được sau khi xà phòng hóa chất béo bằng NaOH hoặc KOH.",
+        "explanation": "Xà phòng là hỗn hợp muối sodium hoặc potassium của acid béo (palmitic, stearic, oleic acid…)."
+      },
+      {
+        "id": 2,
+        "text": "Thành phần hóa học chính của chất giặt rửa tổng hợp (bột giặt tổng hợp)",
+        "answer": "B",
+        "hint": "Được tổng hợp từ sản phẩm dầu mỏ có chứa gốc –OSO₃Na hoặc –C₆H₄SO₃Na.",
+        "explanation": "Chất giặt rửa tổng hợp thường là muối sodium alkyl sulfate (R–OSO₃Na) hoặc sodium alkylbenzenesulfonate."
+      },
+      {
+        "id": 3,
+        "text": "Nhược điểm của xà phòng khi sử dụng trong nước cứng",
+        "answer": "C",
+        "hint": "2RCOO⁻ + Ca²⁺ → (RCOO)₂Ca↓.",
+        "explanation": "Xà phòng tạo kết tủa muối calcium, magnesium của acid béo làm giảm bọt và bám bẩn lên vải."
+      },
+      {
+        "id": 4,
+        "text": "Ưu điểm của chất giặt rửa tổng hợp so với xà phòng khi giặt trong nước cứng",
+        "answer": "D",
+        "hint": "Muối calcium và magnesium của gốc sulfonate dễ tan.",
+        "explanation": "Chất giặt rửa tổng hợp không bị kết tủa bởi Ca²⁺, Mg²⁺ nên vẫn giữ nguyên hiệu quả làm sạch trong nước cứng."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E và F hoàn toàn sai về bản chất cấu tạo chất hoạt động bề mặt."
+  },
+  {
+    "id": "p3_new_24",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Phân biệt Monosaccharide và Disaccharide",
+    "instruction": "Ghép mỗi carbohydrate ở Cột A (1–4) với nhận định đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Monosaccharide có nhóm –CHO, làm mất màu nước bromine và tráng bạc.",
+      "B": "Monosaccharide có nhóm ketone C=O, ngọt hơn đường mía, không làm mất màu nước bromine.",
+      "C": "Disaccharide không có tính khử, không tham gia phản ứng tráng bạc.",
+      "D": "Disaccharide được tạo từ hai gốc α-glucose, vẫn còn nhóm –OH hemiacetal tự do nên tráng bạc được.",
+      "E": "Polysaccharide không tan trong nước lạnh, phản ứng với I₂ tạo màu xanh tím.",
+      "F": "Không tan trong nước và không phản ứng với Cu(OH)₂."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Glucose (C₆H₁₂O₆)",
+        "answer": "A",
+        "hint": "Glucose là polyhydroxy aldehyde (aldose).",
+        "explanation": "Glucose phản ứng với nước bromine (oxi hóa –CHO thành –COOH) và phản ứng tráng bạc với [Ag(NH₃)₂]OH."
+      },
+      {
+        "id": 2,
+        "text": "Fructose (C₆H₁₂O₆)",
+        "answer": "B",
+        "hint": "Fructose là ketohexose có nhiều trong mật ong.",
+        "explanation": "Fructose rất ngọt và không làm mất màu nước Br₂ (chỉ tráng bạc trong môi trường kiềm do chuyển hóa sang glucose)."
+      },
+      {
+        "id": 3,
+        "text": "Saccharose (C₁₂H₂₂O₁₁)",
+        "answer": "C",
+        "hint": "Liên kết α-1,2-glycoside khóa cả hai nhóm chức anomeric nên không mở vòng.",
+        "explanation": "Saccharose không có nhóm –CHO tự do nên không tráng bạc và không làm mất màu nước Br₂."
+      },
+      {
+        "id": 4,
+        "text": "Maltose (C₁₂H₂₂O₁₁)",
+        "answer": "D",
+        "hint": "Đường mạch nha gồm 2 đơn vị α-glucose liên kết α-1,4-glycoside.",
+        "explanation": "Maltose còn một vòng glucose có thể mở vòng tạo nhóm –CHO nên tham gia phản ứng tráng bạc."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (mô tả tinh bột) và F (cả 4 đường trên đều tan tốt và hòa tan Cu(OH)₂ tạo phức xanh lam)."
+  },
+  {
+    "id": "p3_new_25",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Cấu trúc và tính chất của Tinh bột và Cellulose",
+    "instruction": "Ghép mỗi đối tượng ở Cột A (1–4) với đặc điểm cấu trúc hoặc tính chất đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Polysaccharide có mạch không phân nhánh xoắn lò xo gồm các gốc α-glucose.",
+      "B": "Polysaccharide có mạch phân nhánh nhờ các liên kết α-1,6-glycoside.",
+      "C": "Polysaccharide mạch thẳng tạo từ các gốc β-glucose liên kết β-1,4-glycoside.",
+      "D": "Dung dịch màu xanh tím đặc trưng biến mất khi đun nóng và xuất hiện lại khi để nguội.",
+      "E": "Hòa tan hoàn toàn trong nước lạnh tạo dung dịch trong suốt.",
+      "F": "Có phản ứng tráng bạc trực tiếp với thuốc thử Tollens."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Amylose (thành phần của tinh bột)",
+        "answer": "A",
+        "hint": "Mạch thẳng xoắn giúp hấp phụ phân tử I₂.",
+        "explanation": "Amylose gồm các gốc α-glucose nối qua liên kết α-1,4-glycoside tạo cấu trúc xoắn lò xo."
+      },
+      {
+        "id": 2,
+        "text": "Amylopectin (thành phần chính của gạo nếp)",
+        "answer": "B",
+        "hint": "Chiếm 70–80% tinh bột, tạo độ dẻo cao cho gạo nếp.",
+        "explanation": "Amylopectin có cấu trúc phân nhánh phức tạp nhờ có thêm liên kết α-1,6-glycoside tại các điểm rẽ nhánh."
+      },
+      {
+        "id": 3,
+        "text": "Cellulose (thành phần chính của bông, gỗ)",
+        "answer": "C",
+        "hint": "Đơn vị cấu tạo là β-glucose.",
+        "explanation": "Cellulose được tạo thành từ các đơn vị β-glucose nối với nhau qua liên kết β-1,4-glycoside thành sợi dài."
+      },
+      {
+        "id": 4,
+        "text": "Hiện tượng khi nhỏ vài giọt dung dịch iodine vào hồ tinh bột",
+        "answer": "D",
+        "hint": "Khi đun nóng mạch xoắn amylose duỗi ra giải phóng I₂.",
+        "explanation": "Amylose tạo phức chất hấp phụ với I₂ có màu xanh tím; khi đun nóng cấu trúc xoắn giãn ra làm mất màu, để nguội lại xoắn trở lại."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (tinh bột và cellulose đều không tan trong nước lạnh) và F (không có phản ứng tráng bạc)."
+  },
+  {
+    "id": "p3_new_26",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Tính base và phản ứng đặc trưng của Amine",
+    "instruction": "Ghép mỗi amine hoặc thí nghiệm ở Cột A (1–4) với kết luận đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Làm giấy quỳ tím chuyển sang màu xanh (tính base mạnh hơn NH₃).",
+      "B": "Không làm đổi màu quỳ tím nhưng tạo kết tủa trắng với nước Br₂.",
+      "C": "Dung dịch HCl đặc (hoặc xà phòng, nước chanh ít hiệu quả bằng giấm/acid loãng) để khử mùi tanh của cá.",
+      "D": "Tạo khí N₂ và alcohol khi phản ứng với HNO₂ ở nhiệt độ thường.",
+      "E": "Là chất rắn có mùi hoa hồng.",
+      "F": "Không phản ứng với dung dịch HCl."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Dung dịch Methylamine (CH₃NH₂) hoặc Ethylamine (C₂H₅NH₂)",
+        "answer": "A",
+        "hint": "Gốc alkyl đẩy electron làm tăng mật độ e trên N nên tính base mạnh hơn NH₃.",
+        "explanation": "Các alkylamine tan trong nước tạo môi trường kiềm rõ rệt, làm xanh quỳ tím và hóa hồng phenolphthalein."
+      },
+      {
+        "id": 2,
+        "text": "Aniline (C₆H₅NH₂)",
+        "answer": "B",
+        "hint": "Vòng thơm hút e làm giảm tính base nhưng nhóm –NH₂ hoạt hóa vòng thơm thế Br₂.",
+        "explanation": "Aniline không làm đổi màu quỳ tím nhưng phản ứng ngay với nước bromine tạo kết tủa trắng 2,4,6-tribromoaniline."
+      },
+      {
+        "id": 3,
+        "text": "Ứng dụng dùng giấm ăn (CH₃COOH) hoặc nước cốt chanh (citric acid) khi chế biến cá",
+        "answer": "C",
+        "hint": "Mùi tanh của cá do hỗn hợp amine (chủ yếu trimethylamine) có tính base gây ra.",
+        "explanation": "Các acid hữu cơ trong giấm, chanh trung hòa các amine gây mùi tanh thành muối ammonium không bay hơi, dễ rửa trôi."
+      },
+      {
+        "id": 4,
+        "text": "Phản ứng nhận biết amine bậc I mạch hở (R–NH₂) bằng hỗn hợp NaNO₂ + HCl",
+        "answer": "D",
+        "hint": "R–NH₂ + HONO → R–OH + N₂↑ + H₂O.",
+        "explanation": "Amine bậc I mạch hở tác dụng với HNO₂ giải phóng bọt khí N₂ không màu."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (amine nhẹ có mùi khai/tanh khó chịu) và F (mọi amine kể cả aniline đều tác dụng với HCl tạo muối tan)."
+  },
+  {
+    "id": "p3_new_27",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Cấu tạo, danh pháp và tính chất Amino acid",
+    "instruction": "Ghép mỗi α-amino acid ở Cột A (1–4) với thông tin chính xác ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Glycine (H₂N–CH₂–COOH, M = 75) — dung dịch không làm đổi màu quỳ tím.",
+      "B": "Alanine (CH₃–CH(NH₂)–COOH, M = 89) — có 3 nguyên tử carbon.",
+      "C": "Glutamic acid (M = 147) — muối monosodium được dùng làm bột ngọt (mì chính).",
+      "D": "Lysine (M = 146) — phân tử có 2 nhóm –NH₂ và 1 nhóm –COOH, làm quỳ tím hóa xanh.",
+      "E": "Valine — chứa vòng benzene trong gốc hydrocarbon.",
+      "F": "Không phản ứng với dung dịch NaOH."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Aminoacetic acid (amino acid đơn giản nhất)",
+        "answer": "A",
+        "hint": "Công thức H₂N–CH₂–COOH có số nhóm –NH₂ bằng số nhóm –COOH.",
+        "explanation": "Glycine có 1 nhóm –NH₂ và 1 nhóm –COOH nên môi trường gần trung tính, không làm đổi màu quỳ tím."
+      },
+      {
+        "id": 2,
+        "text": "2-aminopropanoic acid",
+        "answer": "B",
+        "hint": "Mạch chính 3 carbon (propanoic) có nhóm –NH₂ ở C số 2.",
+        "explanation": "Alanine có công thức CH₃–CH(NH₂)–COOH, phân tử khối 89."
+      },
+      {
+        "id": 3,
+        "text": "2-aminopentane-1,5-dioic acid",
+        "answer": "C",
+        "hint": "Chứa 2 nhóm –COOH; dùng làm thuốc hỗ trợ thần kinh và gia vị mì chính.",
+        "explanation": "Glutamic acid (HOOC–CH₂–CH₂–CH(NH₂)–COOH) tạo muối monosodium glutamate (MSG) là thành phần chính của mì chính."
+      },
+      {
+        "id": 4,
+        "text": "2,6-diaminohexanoic acid",
+        "answer": "D",
+        "hint": "Có 2 nhóm amino (–NH₂) và 1 nhóm carboxyl (–COOH).",
+        "explanation": "Lysine có số nhóm –NH₂ nhiều hơn nhóm –COOH nên dung dịch có tính kiềm nhẹ, làm quỳ tím hóa xanh."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (Valine mạch nhánh không chứa vòng thơm; Phenylalanine mới có vòng thơm) và F (mọi amino acid đều phản ứng với NaOH)."
+  },
+  {
+    "id": "p3_new_28",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Peptide, Protein và phản ứng màu đặc trưng",
+    "instruction": "Ghép mỗi chất/hiện tượng ở Cột A (1–4) với giải thích đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Không cho phản ứng màu biuret vì chỉ có 1 liên kết peptide.",
+      "B": "Hòa tan Cu(OH)₂/OH⁻ tạo dung dịch màu tím đặc trưng.",
+      "C": "Hiện tượng đông tụ protein dưới tác dụng của nhiệt độ hoặc acid.",
+      "D": "Xuất hiện kết tủa màu vàng do phản ứng với HNO₃ đặc.",
+      "E": "Thủy phân hoàn toàn tạo hỗn hợp các β-amino acid.",
+      "F": "Không bị thủy phân trong môi trường acid hoặc kiềm."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Cho dipeptide Gly–Ala tác dụng với Cu(OH)₂ trong môi trường NaOH",
+        "answer": "A",
+        "hint": "Phản ứng màu biuret đòi hỏi phân tử có từ 2 liên kết peptide trở lên (tripeptide trở lên).",
+        "explanation": "Dipeptide Gly–Ala chỉ chứa 1 liên kết peptide nên không cho phức màu tím biuret."
+      },
+      {
+        "id": 2,
+        "text": "Cho tripeptide Ala–Gly–Val hoặc lòng trắng trứng tác dụng với Cu(OH)₂ trong môi trường kiềm",
+        "answer": "B",
+        "hint": "Tripeptide và protein có từ 2 liên kết peptide trở lên.",
+        "explanation": "Phản ứng màu biuret tạo dung dịch phức đồng(II) màu tím đặc trưng."
+      },
+      {
+        "id": 3,
+        "text": "Luộc chín trứng gà hoặc vắt chanh vào sữa tươi thấy xuất hiện vón cục",
+        "answer": "C",
+        "hint": "Cấu trúc không gian của protein hình cầu bị phá hủy làm các phân tử kết tụ lại.",
+        "explanation": "Nhiệt độ cao và acid làm protein bị biến tính và đông tụ."
+      },
+      {
+        "id": 4,
+        "text": "Nhỏ vài giọt dung dịch HNO₃ đặc vào ống nghiệm chứa dung dịch lòng trắng trứng",
+        "answer": "D",
+        "hint": "Phản ứng xanthoproteic với các gốc amino acid chứa vòng thơm.",
+        "explanation": "Lòng trắng trứng đông tụ và chuyển thành kết tủa màu vàng khi gặp HNO₃ đặc."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (protein tự nhiên cấu tạo từ các α-amino acid) và F (peptide và protein đều bị thủy phân hoàn toàn bởi acid, base hoặc enzyme)."
+  },
+  {
+    "id": "p3_new_29",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Chất dẻo và Cao su tổng hợp",
+    "instruction": "Ghép mỗi vật liệu polymer ở Cột A (1–4) với monomer và đặc điểm điều chế đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Trùng hợp ethylene (CH₂=CH₂) — dùng làm màng bọc thực phẩm, túi nilon.",
+      "B": "Trùng hợp styrene (C₆H₅–CH=CH₂) — dùng làm hộp xốp, vỏ thiết bị điện.",
+      "C": "Trùng hợp vinyl chloride (CH₂=CHCl) — dùng làm ống dẫn nước, vỏ dây điện.",
+      "D": "Đồng trùng hợp buta-1,3-diene và acrylonitrile — cao su chịu dầu tốt.",
+      "E": "Trùng ngưng phenol và ethylene — làm cao su tự nhiên.",
+      "F": "Thủy phân tinh bột trong môi trường kiềm."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Polyethylene (PE)",
+        "answer": "A",
+        "hint": "Polymer từ monomer alkene đơn giản nhất.",
+        "explanation": "PE điều chế bằng phản ứng trùng hợp ethylene, mềm dẻo, không độc, dùng làm bao bì, màng bọc."
+      },
+      {
+        "id": 2,
+        "text": "Poly(vinyl chloride) (PVC)",
+        "answer": "C",
+        "hint": "Mắt xích –CH₂–CHCl–.",
+        "explanation": "PVC trùng hợp từ vinyl chloride, cách điện tốt, bền cơ học, dùng làm ống nhựa và vỏ bọc dây điện."
+      },
+      {
+        "id": 3,
+        "text": "Polystyrene (PS)",
+        "answer": "B",
+        "hint": "Mắt xích –CH₂–CH(C₆H₅)–.",
+        "explanation": "PS trùng hợp từ styrene, cứng, nhẹ khi tạo xốp nên dùng làm hộp đựng đồ ăn dùng một lần, vật liệu cách nhiệt."
+      },
+      {
+        "id": 4,
+        "text": "Cao su buna-N",
+        "answer": "D",
+        "hint": "Chữ 'N' viết tắt từ acrylonitrile (CH₂=CH–CN).",
+        "explanation": "Cao su buna-N được điều chế bằng đồng trùng hợp buta-1,3-diene với acrylonitrile, có tính chống dầu mỡ rất cao."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E và F đều sai hoàn toàn về phản ứng tổng hợp chất dẻo và cao su."
+  },
+  {
+    "id": "p3_new_30",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Phân loại các loại Tơ dệt may thông dụng",
+    "instruction": "Ghép mỗi loại tơ ở Cột A (1–4) với phân loại và nguồn gốc tương ứng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Tơ thiên nhiên có bản chất polysaccharide (từ quả bông).",
+      "B": "Tơ thiên nhiên có bản chất protein (từ kén tằm).",
+      "C": "Tơ bán tổng hợp (chế biến hóa học từ cellulose tự nhiên).",
+      "D": "Tơ tổng hợp thuộc loại polyamide (điều chế bằng phản ứng trùng ngưng).",
+      "E": "Tơ tổng hợp thuộc loại polyester (trùng hợp styrene).",
+      "F": "Polymer vô cơ chịu nhiệt 2000 °C."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Sợi bông (cotton)",
+        "answer": "A",
+        "hint": "Thành phần chính khoảng 95–98% là cellulose.",
+        "explanation": "Sợi bông là tơ thiên nhiên có nguồn gốc thực vật (cellulose)."
+      },
+      {
+        "id": 2,
+        "text": "Tơ tằm (hoặc len lông cừu)",
+        "answer": "B",
+        "hint": "Khi đốt có mùi khét đặc trưng của tóc/sừng cháy.",
+        "explanation": "Tơ tằm và len lông cừu là tơ thiên nhiên có bản chất protein động vật."
+      },
+      {
+        "id": 3,
+        "text": "Tơ visco và Tơ cellulose acetate",
+        "answer": "C",
+        "hint": "Xuất phát từ polymer tự nhiên cellulose nhưng đã qua xử lí hóa học kéo sợi.",
+        "explanation": "Tơ visco và tơ acetate đều được xếp vào nhóm tơ bán tổng hợp (nhân tạo)."
+      },
+      {
+        "id": 4,
+        "text": "Tơ nylon-6,6",
+        "answer": "D",
+        "hint": "Tổng hợp hoàn toàn từ hexamethylenediamine và adipic acid.",
+        "explanation": "Nylon-6,6 là tơ tổng hợp thuộc nhóm polyamide tạo từ phản ứng trùng ngưng."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (nhầm polyester với trùng hợp styrene) và F không đúng với các loại tơ hữu cơ."
+  }
+]

@@ -1,0 +1,458 @@
+[
+  {
+    "id": "p1_new_13",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Cân bằng hóa học và nguyên lí Le Chatelier",
+    "context": "Trong bình kín dung tích không đổi, xét cân bằng tổng hợp ammonia: N₂(g) + 3H₂(g) ⇌ 2NH₃(g)    ΔᵣH°₂₉₈ = −91,8 kJ.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Ở trạng thái cân bằng, phản ứng thuận và phản ứng nghịch đều dừng lại hoàn toàn.",
+        "answer": "F",
+        "hint": "Cân bằng hóa học là cân bằng động.",
+        "explanation": "Sai. Ở trạng thái cân bằng, phản ứng thuận và phản ứng nghịch vẫn tiếp diễn với tốc độ bằng nhau (v_thuận = v_nghịch)."
+      },
+      {
+        "id": "b",
+        "text": "Khi tăng áp suất chung của hệ bằng cách nén thể tích bình, cân bằng chuyển dịch theo chiều thuận.",
+        "answer": "T",
+        "hint": "So sánh tổng số mol khí vế trái (4 mol) và vế phải (2 mol).",
+        "explanation": "Đúng. Tăng áp suất làm cân bằng chuyển dịch theo chiều giảm số mol khí (từ 4 mol khí sang 2 mol khí, tức chiều thuận)."
+      },
+      {
+        "id": "c",
+        "text": "Khi tăng nhiệt độ của hệ, giá trị hằng số cân bằng Kc tăng lên.",
+        "answer": "F",
+        "hint": "Chiều thuận tỏa nhiệt (ΔᵣH° < 0); tăng nhiệt độ làm cân bằng dịch chuyển theo chiều nào?",
+        "explanation": "Sai. Tăng nhiệt độ làm cân bằng chuyển dịch theo chiều thu nhiệt (chiều nghịch), làm giảm nồng độ NH₃ nên hằng số cân bằng Kc giảm."
+      },
+      {
+        "id": "d",
+        "text": "Thêm xúc tác bột sắt (Fe) vào bình sẽ làm tăng tốc độ phản ứng nhưng không làm chuyển dịch cân bằng.",
+        "answer": "T",
+        "hint": "Xúc tác làm tăng đồng thời tốc độ phản ứng thuận và nghịch như nhau.",
+        "explanation": "Đúng. Chất xúc tác giúp hệ nhanh đạt tới trạng thái cân bằng hơn chứ không làm thay đổi vị trí cân bằng hay hằng số Kc."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_14",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Thuyết Brønsted – Lowry, pH và chuẩn độ acid – base",
+    "context": "Để xác định nồng độ dung dịch HCl chưa biết, học sinh dùng dung dịch chuẩn NaOH 0,10 M nhỏ từ burette vào bình tam giác chứa 20,0 mL dung dịch HCl có vài giọt chất chỉ thị phenolphthalein.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Theo thuyết Brønsted – Lowry, phân tử HCl đóng vai trò là acid vì có khả năng cho proton (H⁺).",
+        "answer": "T",
+        "hint": "Acid Brønsted – Lowry là chất cho H⁺, base là chất nhận H⁺.",
+        "explanation": "Đúng. Trong nước, HCl nhường proton H⁺ cho H₂O tạo H₃O⁺ và Cl⁻ nên HCl là acid theo Brønsted – Lowry."
+      },
+      {
+        "id": "b",
+        "text": "Tại điểm tương đương, toàn bộ HCl đã phản ứng vừa đủ với NaOH, dung dịch có pH = 7.",
+        "answer": "T",
+        "hint": "Phản ứng giữa acid mạnh HCl và base mạnh NaOH tạo muối trung tính NaCl.",
+        "explanation": "Đúng. NaCl tạo thành từ cation Na⁺ và anion Cl⁻ đều không thủy phân nên tại điểm tương đương ở 25 °C có pH = 7."
+      },
+      {
+        "id": "c",
+        "text": "Khi dừng chuẩn độ ở thời điểm bình tam giác vừa xuất hiện màu hồng nhạt bền trong 30 giây thì thể tích NaOH đã dùng đọc được là 24,0 mL; nồng độ HCl xác định được là 0,12 M.",
+        "answer": "T",
+        "hint": "Áp dụng C₁·V₁ = C₂·V₂.",
+        "explanation": "Đúng. n(NaOH) = 0,024 × 0,10 = 0,0024 mol = n(HCl) → C_M(HCl) = 0,0024 / 0,020 = 0,12 M."
+      },
+      {
+        "id": "d",
+        "text": "Dung dịch HCl 0,01 M ở 25 °C có giá trị pH bằng 12.",
+        "answer": "F",
+        "hint": "Tính pH = −log[H⁺] với [H⁺] = 10⁻² M.",
+        "explanation": "Sai. Dung dịch HCl 0,01 M có [H⁺] = 10⁻² M nên pH = −log(10⁻²) = 2."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_15",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Tính chất của nitrogen, ammonia và muối ammonium",
+    "context": "Nitrogen chiếm khoảng 78% thể tích không khí; từ N₂ người ta tổng hợp NH₃ và sản xuất phân bón đạm chứa ion NH₄⁺ hoặc NO₃⁻.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phân tử N₂ rất bền và khá trơ về mặt hóa học ở nhiệt độ thường do chứa liên kết ba N≡N có năng lượng liên kết lớn.",
+        "answer": "T",
+        "hint": "Năng lượng liên kết N≡N là 945 kJ/mol.",
+        "explanation": "Đúng. Liên kết ba cộng hóa trị không phân cực trong N₂ rất bền vững khiến N₂ chỉ phản ứng ở nhiệt độ cao, áp suất cao hoặc có xúc tác."
+      },
+      {
+        "id": "b",
+        "text": "Dung dịch ammonia làm quỳ tím hóa xanh và hòa tan được kết tủa Cu(OH)₂ tạo dung dịch màu xanh lam thẫm.",
+        "answer": "T",
+        "hint": "NH₃ là base yếu trong nước và là phối tử tạo phức bền với Cu²⁺.",
+        "explanation": "Đúng. NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ tạo môi trường base, đồng thời NH₃ dư tạo phức [Cu(NH₃)₄(OH₂)₂]²⁺ màu xanh thẫm hòa tan Cu(OH)₂."
+      },
+      {
+        "id": "c",
+        "text": "Có thể nhận biết nhanh ion NH₄⁺ trong phân đạm bằng cách đun nóng nhẹ mẫu thử với dung dịch NaOH rồi đặt giấy quỳ tím ẩm lên miệng ống nghiệm.",
+        "answer": "T",
+        "hint": "Ion NH₄⁺ tác dụng với OH⁻ giải phóng khí nào có mùi khai và tính base?",
+        "explanation": "Đúng. Phản ứng NH₄⁺ + OH⁻ —(t°)→ NH₃↑ + H₂O sinh khí NH₃ có mùi khai làm xanh giấy quỳ tím ẩm."
+      },
+      {
+        "id": "d",
+        "text": "Hiện tượng phú dưỡng ở ao hồ chủ yếu do dư thừa các ion Na⁺ và Cl⁻ từ nước thải sinh hoạt.",
+        "answer": "F",
+        "hint": "Phú dưỡng gây ra bởi sự dư thừa hai nguyên tố dinh dưỡng đa lượng nào của thực vật thủy sinh?",
+        "explanation": "Sai. Hiện tượng phú dưỡng chủ yếu do hàm lượng hợp chất chứa nitrogen (NH₄⁺, NO₃⁻) và phosphorus (PO₄³⁻) quá cao trong nước."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_16",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Sulfur, SO₂ và dung dịch H₂SO₄ đặc",
+    "context": "Sulfuric acid (H₂SO₄) là hóa chất hàng đầu trong công nghiệp hóa chất; trong phòng thí nghiệm cần tuân thủ nghiêm ngặt quy tắc pha loãng và sử dụng H₂SO₄ đặc.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khi pha loãng H₂SO₄ đặc, phải rót từ từ nước vào acid và khuấy nhẹ để tránh bắn acid gây bỏng.",
+        "answer": "F",
+        "hint": "Nhớ quy tắc an toàn kinh điển khi pha loãng H₂SO₄ đặc.",
+        "explanation": "Sai. Phải rót từ từ acid đặc vào nước (không bao giờ rót nước vào acid đặc) và khuấy đều, vì quá trình hydrate hóa tỏa nhiệt rất mạnh có thể làm nước sôi bắn tung tóe."
+      },
+      {
+        "id": "b",
+        "text": "Đường saccharose (C₁₂H₂₂O₁₁) khi tiếp xúc với H₂SO₄ đặc bị hóa đen thành carbon và sủi bọt khí đẩy cột than trào lên.",
+        "answer": "T",
+        "hint": "H₂SO₄ đặc vừa háo nước (tách H₂O tạo C), vừa oxi hóa một phần C tạo CO₂ và SO₂.",
+        "explanation": "Đúng. H₂SO₄ đặc hút nước biến saccharose thành than xốp đen, sau đó oxi hóa một phần than tạo khí CO₂ và SO₂ làm bọt khí phồng lên."
+      },
+      {
+        "id": "c",
+        "text": "Khí SO₂ vừa có tính khử (khi gặp KMnO₄, Br₂), vừa có tính oxi hóa (khi gặp H₂S).",
+        "answer": "T",
+        "hint": "Trong SO₂, sulfur có số oxi hóa trung gian +4.",
+        "explanation": "Đúng. Số oxi hóa +4 nằm giữa −2 và +6 nên SO₂ vừa thể hiện tính khử, vừa thể hiện tính oxi hóa (SO₂ + 2H₂S → 3S↓ + 2H₂O)."
+      },
+      {
+        "id": "d",
+        "text": "Trong công nghiệp, người ta hấp thụ trực tiếp khí SO₃ vào nước tinh khiết để thu được H₂SO₄ đặc mà không dùng H₂SO₄ 98%.",
+        "answer": "F",
+        "hint": "Cho SO₃ gặp trực tiếp nước sẽ gây hiện tượng gì trong tháp hấp thụ?",
+        "explanation": "Sai. Nếu cho SO₃ vào nước sẽ tỏa nhiệt mạnh tạo sương mù acid H₂SO₄ khó ngưng tụ; trong thực tế phải dùng H₂SO₄ 98% hấp thụ SO₃ tạo oleum (H₂SO₄·nSO₃) rồi pha loãng."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_17",
+    "source": "Biên soạn mới",
+    "topic": "dai-cuong-huu-co",
+    "title": "Các phương pháp tách biệt và tinh chế hợp chất hữu cơ",
+    "context": "Trong phòng thí nghiệm Hóa hữu cơ, các kĩ thuật chưng cất, chiết, kết tinh và sắc kí cột được sử dụng tùy theo tính chất vật lí của hỗn hợp.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phương pháp chưng cất thường dùng để tách các chất lỏng có nhiệt độ sôi khác nhau đáng kể (ví dụ tách ethanol ra khỏi nước).",
+        "answer": "T",
+        "hint": "Ethanol sôi ở 78,3 °C, nước sôi ở 100 °C.",
+        "explanation": "Đúng. Chưng cất dựa vào sự khác biệt về nhiệt độ sôi giữa các chất trong hỗn hợp lỏng."
+      },
+      {
+        "id": "b",
+        "text": "Kĩ thuật ngâm dược liệu (lá trầu không, hoa hồi) vào dung môi ethanol rồi cô quay lấy cao chiết thuộc phương pháp chiết lỏng – rắn.",
+        "answer": "T",
+        "hint": "Chất cần tách nằm trong nguyên liệu rắn và được hòa tan vào dung môi lỏng.",
+        "explanation": "Đúng. Dùng dung môi thích hợp hòa tan chất hữu cơ ra khỏi nguyên liệu rắn gọi là chiết lỏng – rắn."
+      },
+      {
+        "id": "c",
+        "text": "Khi dùng phễu chiết tách hỗn hợp gồm dầu ăn và nước, lớp dầu ăn nặng hơn sẽ nằm ở phía dưới và được tháo ra trước.",
+        "answer": "F",
+        "hint": "Khối lượng riêng của dầu thực vật khoảng 0,9 g/cm³, nhỏ hơn nước (1,0 g/cm³).",
+        "explanation": "Sai. Dầu ăn nhẹ hơn nước nên nổi ở lớp trên; nước nặng hơn nằm ở lớp dưới và được tháo qua khóa phễu trước."
+      },
+      {
+        "id": "d",
+        "text": "Phương pháp kết tinh lại dựa trên sự thay đổi độ tan của chất rắn trong dung môi theo nhiệt độ.",
+        "answer": "T",
+        "hint": "Hòa tan chất rắn ở nhiệt độ cao gần bão hòa rồi làm lạnh để tinh thể tinh khiết tách ra.",
+        "explanation": "Đúng. Chất rắn tan nhiều ở nhiệt độ cao và giảm mạnh độ tan khi làm lạnh sẽ kết tinh lại tinh khiết hơn, bỏ lại tạp chất trong dung dịch."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_18",
+    "source": "Biên soạn mới",
+    "topic": "dai-cuong-huu-co",
+    "title": "Ứng dụng phổ hồng ngoại (IR) và phổ khối lượng (MS)",
+    "context": "Hợp chất hữu cơ Y có công thức phân tử C₃H₆O. Phổ hồng ngoại (IR) của Y không có dải hấp thụ rộng ở vùng 3650 – 3200 cm⁻¹ và cũng không có mũi tín hiệu ở vùng 2900 – 2700 cm⁻¹, nhưng có tín hiệu hấp thụ mạnh ở số sóng 1712 cm⁻¹.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tín hiệu ở 1712 cm⁻¹ chứng tỏ phân tử Y có chứa nhóm chức carbonyl (C=O).",
+        "answer": "T",
+        "hint": "Vùng 1760 – 1666 cm⁻¹ là dao động đặc trưng của liên kết đôi C=O.",
+        "explanation": "Đúng. Đỉnh hấp thụ mạnh quanh 1712 cm⁻¹ đặc trưng cho dao động hóa trị của nhóm C=O."
+      },
+      {
+        "id": "b",
+        "text": "Vì không có dải rộng ở 3650 – 3200 cm⁻¹, Y không chứa nhóm chức –OH.",
+        "answer": "T",
+        "hint": "Vùng 3650 – 3200 cm⁻¹ đặc trưng cho liên kết O–H của alcohol.",
+        "explanation": "Đúng. Sự vắng mặt của dải hấp thụ O–H loại trừ khả năng Y là alcohol không no (như CH₂=CH–CH₂OH)."
+      },
+      {
+        "id": "c",
+        "text": "Y là propanal (CH₃CH₂CHO).",
+        "answer": "F",
+        "hint": "Aldehyde thường có cặp tín hiệu C–H đặc trưng ở vùng 2900 – 2700 cm⁻¹.",
+        "explanation": "Sai. Đề bài cho biết phổ IR không có tín hiệu ở vùng 2900 – 2700 cm⁻¹ (C–H của nhóm –CHO) nên Y không phải aldehyde mà là ketone: acetone (CH₃COCH₃)."
+      },
+      {
+        "id": "d",
+        "text": "Trên phổ khối lượng (MS) của Y, pic ion phân tử [M⁺] xuất hiện ở giá trị m/z = 58.",
+        "answer": "T",
+        "hint": "Tính phân tử khối của C₃H₆O.",
+        "explanation": "Đúng. M(C₃H₆O) = 3 × 12 + 6 + 16 = 58 nên pic ion phân tử [M⁺] ở m/z = 58."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_19",
+    "source": "Biên soạn mới",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Hydrocarbon no (Alkane) và chỉ số octane của xăng",
+    "context": "Alkane là nguồn nhiên liệu và nguyên liệu hóa dầu quan trọng. Quá trình cracking và reforming alkane mạch thẳng giúp nâng cao chất lượng xăng.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khi chiếu sáng hỗn hợp gồm propane và khí chlorine theo tỉ lệ mol 1 : 1, sản phẩm thế monochloro chính thu được là 2-chloropropane.",
+        "answer": "T",
+        "hint": "Nguyên tử H ở carbon bậc cao (C bậc II) dễ bị thế bởi Cl• hơn H ở carbon bậc I.",
+        "explanation": "Đúng. Propane (CH₃–CH₂–CH₃) thế Cl ưu tiên vào carbon bậc II ở giữa tạo sản phẩm chính CH₃–CHCl–CH₃ (2-chloropropane)."
+      },
+      {
+        "id": "b",
+        "text": "Reforming alkane là quá trình biến đổi cấu trúc mạch không nhánh thành mạch phân nhánh hoặc mạch vòng thơm để tăng chỉ số octane của xăng.",
+        "answer": "T",
+        "hint": "Isooctane (2,2,4-trimethylpentane) có chỉ số octane quy ước bằng 100.",
+        "explanation": "Đúng. Reforming chuyển alkane mạch thẳng (chỉ số octane thấp, dễ kích nổ) thành alkane phân nhánh và arene có chỉ số octane cao."
+      },
+      {
+        "id": "c",
+        "text": "Cracking hoàn toàn 1 mol dodecane (C₁₂H₂₆) luôn chỉ thu được 1 mol alkane mới và 1 mol alkene.",
+        "answer": "F",
+        "hint": "Mạch C₁₂ dài có thể bị bẻ gãy nhiều lần hoặc ở nhiều vị trí khác nhau tạo hỗn hợp nhiều alkane và alkene.",
+        "explanation": "Sai. Quá trình cracking cắt mạch carbon ở nhiều vị trí và có thể xảy ra cracking thứ cấp nên tạo hỗn hợp nhiều hydrocarbon nhẹ hơn, không chỉ duy nhất một cặp sản phẩm."
+      },
+      {
+        "id": "d",
+        "text": "Khí gas sinh hoạt (LPG) chứa chủ yếu propane và butane là những alkane dễ hóa lỏng khi nén dưới áp suất.",
+        "answer": "T",
+        "hint": "Thành phần chính của bình gas đun nấu.",
+        "explanation": "Đúng. LPG (khí dầu mỏ hóa lỏng) gồm thành phần chính là propane (C₃H₈) và butane (C₄H₁₀)."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_20",
+    "source": "Biên soạn mới",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Alkene, Alkyne và phản ứng cộng quy tắc Markovnikov",
+    "context": "Cho hai hydrocarbon mạch hở: propene (CH₂=CH–CH₃) và propyne (CH≡C–CH₃).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Cả propene và propyne đều làm mất màu dung dịch nước bromine ở điều kiện thường.",
+        "answer": "T",
+        "hint": "Liên kết π trong C=C và C≡C tham gia phản ứng cộng Br₂.",
+        "explanation": "Đúng. Cả alkene và alkyne đều phản ứng cộng với Br₂ làm mất màu nâu đỏ của dung dịch nước bromine."
+      },
+      {
+        "id": "b",
+        "text": "Khi cho propene cộng HBr, sản phẩm chính thu được là 1-bromopropane.",
+        "answer": "F",
+        "hint": "Áp dụng quy tắc Markovnikov: H cộng vào C giàu H hơn.",
+        "explanation": "Sai. Theo quy tắc Markovnikov, nguyên tử H cộng vào =CH₂ (giàu H hơn) còn Br gắn vào =CH– (ít H hơn), nên sản phẩm chính là 2-bromopropane (CH₃–CHBr–CH₃)."
+      },
+      {
+        "id": "c",
+        "text": "Dẫn khí propyne qua dung dịch AgNO₃/NH₃ thu được kết tủa màu vàng nhạt.",
+        "answer": "T",
+        "hint": "Alkyne có liên kết ba đầu mạch (R–C≡CH) có nguyên tử H linh động.",
+        "explanation": "Đúng. CH≡C–CH₃ là alk-1-yne nên phản ứng thế với [Ag(NH₃)₂]⁺ tạo kết tủa vàng nhạt AgC≡C–CH₃."
+      },
+      {
+        "id": "d",
+        "text": "Propene không có đồng phân hình học (cis – trans).",
+        "answer": "T",
+        "hint": "Kiểm tra điều kiện có đồng phân hình học: hai nhóm gắn vào cùng một carbon nối đôi phải khác nhau.",
+        "explanation": "Đúng. Ở propene (CH₂=CH–CH₃), nguyên tử C số 1 gắn với 2 nguyên tử H giống hệt nhau nên không có đồng phân hình học."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_21",
+    "source": "Biên soạn mới",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Arene: Benzene, Toluene và Styrene",
+    "context": "Các hydrocarbon thơm (arene) như benzene, toluene và styrene là nguyên liệu hóa chất công nghiệp quan trọng nhưng cần lưu ý độc tính.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Benzene và toluene đều làm mất màu dung dịch nước bromine ở nhiệt độ thường.",
+        "answer": "F",
+        "hint": "Vòng benzene bền vững, không cộng Br₂ trong dung dịch ở điều kiện thường.",
+        "explanation": "Sai. Benzene và toluene không làm mất màu nước Br₂ ở điều kiện thường; chúng chỉ thế Br₂ khan khi có xúc tác FeBr₃ (hoặc AlBr₃) và đun nóng."
+      },
+      {
+        "id": "b",
+        "text": "Đun nóng toluene với dung dịch KMnO₄ thu được muối potassium benzoate (C₆H₅COOK) và kết tủa MnO₂ màu nâu đen.",
+        "answer": "T",
+        "hint": "Nhóm –CH₃ gắn trực tiếp trên vòng benzene bị KMnO₄ oxi hóa khi đun nóng.",
+        "explanation": "Đúng. Toluene mất màu dung dịch KMnO₄ khi đun nóng theo phương trình: C₆H₅CH₃ + 2KMnO₄ —(t°)→ C₆H₅COOK + 2MnO₂↓ + KOH + H₂O."
+      },
+      {
+        "id": "c",
+        "text": "Styrene (C₆H₅–CH=CH₂) vừa làm mất màu nước bromine ở nhiệt độ thường, vừa tham gia phản ứng trùng hợp tạo polystyrene (PS).",
+        "answer": "T",
+        "hint": "Styrene có nhánh vinyl –CH=CH₂ chứa liên kết đôi C=C hoạt động.",
+        "explanation": "Đúng. Nhờ có liên kết đôi C=C ở nhánh vinyl nên styrene cộng Br₂ ngay ở nhiệt độ thường và trùng hợp tạo nhựa PS."
+      },
+      {
+        "id": "d",
+        "text": "Khi nitro hóa toluene bằng hỗn hợp HNO₃ đặc / H₂SO₄ đặc, sản phẩm thế chính tạo thành ở vị trí meta.",
+        "answer": "F",
+        "hint": "Nhóm alkyl (–CH₃) là nhóm đẩy electron định hướng thế vào các vị trí nào?",
+        "explanation": "Sai. Nhóm –CH₃ định hướng nhóm thế tiếp theo vào hai vị trí ortho và para (tạo o- và p-nitrotoluene, cuối cùng là TNT 2,4,6-trinitrotoluene)."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_22",
+    "source": "Biên soạn mới",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Tính chất hóa học của Alcohol và Phenol",
+    "context": "Cho hai hợp chất thơm có cùng nhóm –OH nhưng vị trí liên kết khác nhau: benzyl alcohol (C₆H₅CH₂OH) và phenol (C₆H₅OH).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Cả benzyl alcohol và phenol đều tác dụng được với kim loại Na giải phóng khí H₂.",
+        "answer": "T",
+        "hint": "Cả hai chất đều có nguyên tử H linh động trong nhóm –OH.",
+        "explanation": "Đúng. Nhóm –OH trong alcohol và phenol đều phản ứng với Na giải phóng khí H₂."
+      },
+      {
+        "id": "b",
+        "text": "Cả hai chất đều phản ứng được với dung dịch NaOH ở nhiệt độ thường tạo muối tan.",
+        "answer": "F",
+        "hint": "So sánh tính acid của nhóm –OH gắn trực tiếp vào vòng thơm (phenol) với alcohol.",
+        "explanation": "Sai. Chỉ có phenol (có tính acid yếu nhờ vòng thơm hút electron) mới phản ứng với dung dịch NaOH tạo C₆H₅ONa; benzyl alcohol không tác dụng với NaOH."
+      },
+      {
+        "id": "c",
+        "text": "Nhỏ nước bromine vào dung dịch phenol thấy xuất hiện kết tủa trắng 2,4,6-tribromophenol.",
+        "answer": "T",
+        "hint": "Nhóm –OH làm tăng mật độ electron ở các vị trí 2, 4, 6 của vòng benzene.",
+        "explanation": "Đúng. Đây là phản ứng đặc trưng dùng để nhận biết phenol (tạo kết tủa trắng 2,4,6-tribromophenol)."
+      },
+      {
+        "id": "d",
+        "text": "Có thể phân biệt ethanol và glycerol bằng thuốc thử Cu(OH)₂ ở nhiệt độ thường.",
+        "answer": "T",
+        "hint": "Polyalcohol có các nhóm –OH liền kề hòa tan Cu(OH)₂ tạo phức màu gì?",
+        "explanation": "Đúng. Glycerol có 3 nhóm –OH liền kề nên hòa tan Cu(OH)₂ tạo dung dịch phức màu xanh lam đặc trưng, còn ethanol thì không."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_23",
+    "source": "Biên soạn mới",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Aldehyde, Ketone và phản ứng tạo iodoform",
+    "context": "Cho ba hợp chất carbonyl: ethanal (CH₃CHO), propanal (CH₃CH₂CHO) và propanone (CH₃COCH₃).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Cả ba chất trên đều tham gia phản ứng tráng bạc với thuốc thử Tollens.",
+        "answer": "F",
+        "hint": "Ketone có nhóm –CO– có phản ứng với thuốc thử Tollens không?",
+        "explanation": "Sai. Chỉ có các aldehyde (CH₃CHO, CH₃CH₂CHO) tham gia phản ứng tráng bạc; propanone (ketone) không có phản ứng này."
+      },
+      {
+        "id": "b",
+        "text": "Ethanal và propanone đều tạo kết tủa màu vàng (CHI₃) khi đun nóng với dung dịch I₂ trong NaOH.",
+        "answer": "T",
+        "hint": "Điều kiện phản ứng iodoform là phân tử có nhóm CH₃–CO– (hoặc CH₃–CH(OH)–).",
+        "explanation": "Đúng. Cả CH₃CHO và CH₃COCH₃ đều chứa nhóm CH₃–C(=O)– nên phản ứng với I₂/NaOH tạo kết tủa vàng iodoform (CHI₃); riêng propanal (CH₃CH₂CHO) không có nhóm này."
+      },
+      {
+        "id": "c",
+        "text": "Khử ethanal và propanone bằng LiAlH₄ hoặc NaBH₄ lần lượt thu được ethanol và propan-2-ol.",
+        "answer": "T",
+        "hint": "Aldehyde bị khử tạo alcohol bậc I, ketone bị khử tạo alcohol bậc II.",
+        "explanation": "Đúng. CH₃CHO → CH₃CH₂OH (alcohol bậc I) và CH₃COCH₃ → CH₃CH(OH)CH₃ (alcohol bậc II)."
+      },
+      {
+        "id": "d",
+        "text": "Đun nóng ethanal với Cu(OH)₂ trong môi trường NaOH thu được kết tủa đỏ gạch Cu₂O.",
+        "answer": "T",
+        "hint": "Aldehyde khử Cu²⁺ trong môi trường kiềm khi đun nóng.",
+        "explanation": "Đúng. CH₃CHO + 2Cu(OH)₂ + NaOH —(t°)→ CH₃COONa + Cu₂O↓ (đỏ gạch) + 3H₂O."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_24",
+    "source": "Biên soạn mới",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Carboxylic acid và so sánh nhiệt độ sôi, lực acid",
+    "context": "Cho ba hợp chất hữu cơ có phân tử khối xấp xỉ nhau: propane (CH₃CH₂CH₃, M = 44), ethanol (CH₃CH₂OH, M = 46) và formic acid (HCOOH, M = 46).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nhiệt độ sôi của ba chất tăng dần theo thứ tự: propane < ethanol < formic acid.",
+        "answer": "T",
+        "hint": "So sánh khả năng tạo liên kết hydrogen giữa các phân tử của 3 chất.",
+        "explanation": "Đúng. Propane không có liên kết hydrogen (Ts = −42 °C); ethanol có liên kết hydrogen liên phân tử (78,3 °C); formic acid tạo liên kết hydrogen dạng dimer rất bền (100,8 °C)."
+      },
+      {
+        "id": "b",
+        "text": "Formic acid vừa thể hiện tính acid đặc trưng, vừa có khả năng tham gia phản ứng tráng bạc.",
+        "answer": "T",
+        "hint": "Quan sát cấu tạo H–C(=O)–OH của formic acid.",
+        "explanation": "Đúng. HCOOH vừa có nhóm –COOH (tính acid) vừa có phần –CHO (H–C(=O)–) nên phản ứng được với thuốc thử Tollens tạo Ag."
+      },
+      {
+        "id": "c",
+        "text": "Dung dịch acetic acid 1 M có giá trị pH bằng 0.",
+        "answer": "F",
+        "hint": "Acetic acid là acid yếu hay acid mạnh?",
+        "explanation": "Sai. CH₃COOH là acid yếu, chỉ phân li một phần (α ≪ 1) nên [H⁺] ≪ 1 M và pH > 0 (khoảng 2,4)."
+      },
+      {
+        "id": "d",
+        "text": "Có thể dùng dung dịch NaHCO₃ để phân biệt acetic acid và ethanol ở điều kiện thường.",
+        "answer": "T",
+        "hint": "Acid mạnh hơn H₂CO₃ đẩy được khí CO₂ ra khỏi muối hydrogencarbonate.",
+        "explanation": "Đúng. CH₃COOH phản ứng với NaHCO₃ giải phóng bọt khí CO₂ (CH₃COOH + NaHCO₃ → CH₃COONa + CO₂↑ + H₂O), còn ethanol không phản ứng."
+      }
+    ]
+  }
+]

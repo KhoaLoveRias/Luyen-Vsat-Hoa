@@ -1,0 +1,344 @@
+[
+  {
+    "id": "p1_d09_01",
+    "source": "Đề 09 – Câu 1",
+    "topic": "dien-hoa",
+    "title": "Điện phân dung dịch hỗn hợp CuSO₄ và NaCl",
+    "context": "Điện phân dung dịch chứa 0,1 mol CuSO₄ và 0,2 mol NaCl (với điện cực trơ, màng ngăn xốp) đến khi nước bắt đầu bị điện phân ở cả hai điện cực thì dừng lại.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dung dịch sau điện phân làm quỳ tím chuyển màu xanh.",
+        "answer": "F",
+        "hint": "Tính số mol electron trao đổi để khử hết Cu²⁺ và oxi hóa hết Cl⁻.",
+        "explanation": "Sai. Tại cathode: Cu²⁺ + 2e → Cu (cần 0,2 mol e); tại anode: 2Cl⁻ → Cl₂ + 2e (0,2 mol Cl⁻ cho vừa đúng 0,2 mol e). Khi nước bắt đầu điện phân ở cả hai cực, Cu²⁺ và Cl⁻ vừa hết cùng lúc, dung dịch chỉ còn Na₂SO₄ có môi trường trung tính (pH = 7), không làm đổi màu quỳ tím."
+      },
+      {
+        "id": "b",
+        "text": "Thứ tự điện phân ở cathode là Cu²⁺, H₂O.",
+        "answer": "T",
+        "hint": "So sánh tính oxi hóa của Cu²⁺, Na⁺ và H₂O tại cực âm (cathode).",
+        "explanation": "Đúng. Ion Cu²⁺ có tính oxi hóa mạnh hơn H₂O nên bị khử trước; ion Na⁺ không bị điện phân trong dung dịch nước nên tiếp theo là H₂O bị khử."
+      },
+      {
+        "id": "c",
+        "text": "Ở anode, số mol Cl₂ tạo ra gấp bốn lần số mol O₂.",
+        "answer": "F",
+        "hint": "Quá trình dừng lại ngay khi nước BẮT ĐẦU điện phân ở cả hai cực.",
+        "explanation": "Sai. Vì Cl⁻ và Cu²⁺ hết cùng thời điểm (tại 0,2 mol e), tại thời điểm nước bắt đầu bị điện phân thì khí O₂ chưa sinh ra (n(O₂) = 0), chỉ thu được 0,1 mol Cl₂."
+      },
+      {
+        "id": "d",
+        "text": "Thứ tự điện phân ở anode là H₂O, Cl⁻.",
+        "answer": "F",
+        "hint": "Tại cực dương (anode), ion Cl⁻ có tính khử mạnh hơn H₂O.",
+        "explanation": "Sai. Ở anode, anion Cl⁻ bị oxi hóa trước tạo Cl₂, sau khi hết Cl⁻ mới đến H₂O bị oxi hóa tạo O₂."
+      }
+    ]
+  },
+  {
+    "id": "p1_d09_02",
+    "source": "Đề 09 – Câu 2",
+    "topic": "amine-protein-polymer",
+    "title": "Enzyme bromelain và sự biến tính protein",
+    "context": "Bromelain là một hỗn hợp enzyme phân giải protein (protease) tự nhiên được tìm thấy chủ yếu trong thân và quả dứa (Ananas comosus). Trong đời sống, người ta thường dùng nước ép dứa để ướp thịt trước khi chế biến, đồng thời chú ý nhiệt độ và độ pH khi nấu để giữ hiệu quả của enzyme.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Bromelain thuộc loại hợp chất protein có khả năng xúc tác thủy phân liên kết peptide trong thịt.",
+        "answer": "T",
+        "hint": "Hầu hết các enzyme sinh học có bản chất là protein.",
+        "explanation": "Đúng. Bromelain là enzyme protease có bản chất protein, xúc tác phản ứng cắt đứt liên kết peptide của protein trong sợi cơ thịt."
+      },
+      {
+        "id": "b",
+        "text": "Khi đun sôi nước ép dứa trong thời gian dài rồi mới đem ướp thịt thì tác dụng làm mềm thịt của bromelain giảm mạnh hoặc mất hẳn.",
+        "answer": "T",
+        "hint": "Nhiệt độ cao ảnh hưởng thế nào đến cấu trúc bậc cao của enzyme?",
+        "explanation": "Đúng. Ở nhiệt độ cao, protein của enzyme bị đông tụ và biến tính, làm mất cấu hình trung tâm hoạt động nên mất khả năng xúc tác."
+      },
+      {
+        "id": "c",
+        "text": "Khi ăn dứa tươi có cảm giác rát lưỡi một phần do bromelain phân giải lớp protein bảo vệ trên niêm mạc miệng.",
+        "answer": "T",
+        "hint": "Liên hệ tác dụng phân giải protein bề mặt tế bào của protease.",
+        "explanation": "Đúng. Bromelain thủy phân nhẹ các protein trên bề mặt niêm mạc miệng gây cảm giác rát nhẹ; chần qua nước ấm hoặc ngâm nước muối giúp giảm cảm giác này."
+      },
+      {
+        "id": "d",
+        "text": "Thủy phân hoàn toàn bromelain chỉ thu được duy nhất glucose.",
+        "answer": "F",
+        "hint": "Đơn vị cấu tạo nên phân tử protein là gì?",
+        "explanation": "Sai. Thủy phân hoàn toàn protein (enzyme bromelain) thu được hỗn hợp các α-amino acid, không phải glucose."
+      }
+    ]
+  },
+  {
+    "id": "p1_d09_03",
+    "source": "Đề 09 – Câu 3",
+    "topic": "ester-lipid-carb",
+    "title": "Xác định cấu tạo ester X từ phổ MS và phần trăm nguyên tố",
+    "context": "Kết quả phân tích nguyên tố của ester đơn chức X cho thấy X có %C = 60%, %H = 8% (về khối lượng), còn lại là %O. Trên phổ MS của X thấy xuất hiện tín hiệu của ion phân tử [M⁺] có giá trị m/z = 100. Biết X được tạo bởi từ phản ứng ester hóa giữa alcohol Y mạch không nhánh với carboxylic acid Z mạch phân nhánh.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "X có công thức phân tử C₅H₈O₂ và có tên gọi là ethyl acrylate.",
+        "answer": "F",
+        "hint": "Kiểm tra mạch carbon của phần acid trong ethyl acrylate (CH₂=CH–COOC₂H₅) so với giả thiết Z mạch phân nhánh.",
+        "explanation": "Sai. X có CTPT C₅H₈O₂ (M = 100) nhưng do acid Z mạch phân nhánh nên Z phải là CH₂=C(CH₃)–COOH và Y là CH₃OH; vậy X là methyl methacrylate CH₂=C(CH₃)–COOCH₃, không phải ethyl acrylate."
+      },
+      {
+        "id": "b",
+        "text": "X là monomer dùng để sản xuất thủy tinh hữu cơ.",
+        "answer": "T",
+        "hint": "Thủy tinh hữu cơ (plexiglas) được trùng hợp từ methyl methacrylate.",
+        "explanation": "Đúng. Trùng hợp methyl methacrylate thu được poly(methyl methacrylate) (PMMA), còn gọi là thủy tinh hữu cơ."
+      },
+      {
+        "id": "c",
+        "text": "Trong phân tử của X có chứa 2 liên kết pi (π) và 13 liên kết xích ma (σ).",
+        "answer": "F",
+        "hint": "Với phân tử mạch hở gồm N nguyên tử, số liên kết σ luôn bằng N − 1.",
+        "explanation": "Sai. Phân tử C₅H₈O₂ mạch hở có tổng số nguyên tử = 5 + 8 + 2 = 15, nên số liên kết σ = 15 − 1 = 14 liên kết σ (và 2 liên kết π: một ở C=C và một ở C=O)."
+      },
+      {
+        "id": "d",
+        "text": "Y là một chất cực độc, khi vào cơ thể sẽ gây tổn thương tế bào, đặc biệt là mắt, não, gây mù và thậm chí là tử vong.",
+        "answer": "T",
+        "hint": "Alcohol Y là CH₃OH (methanol).",
+        "explanation": "Đúng. Y là methanol (CH₃OH), một chất rất độc với hệ thần kinh và thị giác, có thể gây mù lòa hoặc tử vong nếu uống nhầm."
+      }
+    ]
+  },
+  {
+    "id": "p1_d09_04",
+    "source": "Đề 09 – Câu 4",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Cấu tạo phức chất sinh học Metalloporphyrin",
+    "context": "Metalloporphyrin có cấu trúc tương tự nhân heme và được sử dụng để kiểm soát chứng tăng bilirubin máu ở trẻ sơ sinh. Trong công thức cấu tạo của phức chất này, ion trung tâm Fe²⁺ nằm ở tâm vòng phẳng porphyrin và liên kết phối trí đồng thời với 4 nguyên tử nitrogen (N) của 4 vòng pyrrole bao quanh.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Ion trung tâm của phức Metalloporphyrin là Fe.",
+        "answer": "F",
+        "hint": "Phân biệt trạng thái điện tích của cation trung tâm Fe²⁺ với nguyên tử trung hòa Fe.",
+        "explanation": "Sai. Ở tâm phức chất là ion sắt(II) Fe²⁺ (ghi rõ điện tích 2+), không phải nguyên tử Fe trung hòa."
+      },
+      {
+        "id": "b",
+        "text": "Số phối trí của phức là 4.",
+        "answer": "T",
+        "hint": "Đếm số liên kết cho – nhận giữa 4 nguyên tử N của vòng porphyrin với Fe²⁺.",
+        "explanation": "Đúng. Ion trung tâm Fe²⁺ tạo 4 liên kết phối trí với 4 nguyên tử N xung quanh nên số phối trí bằng 4."
+      },
+      {
+        "id": "c",
+        "text": "Metalloporphyrin là muối kép không phải là phức chất.",
+        "answer": "F",
+        "hint": "Muối kép phân li hoàn toàn thành các ion đơn giản trong nước, còn phức chất có nhân trung tâm và phối tử liên kết bền.",
+        "explanation": "Sai. Metalloporphyrin là phức chất càng cua (chelate) điển hình có liên kết cho – nhận giữa phối tử porphyrin và ion trung tâm Fe²⁺, không phải muối kép."
+      },
+      {
+        "id": "d",
+        "text": "Liên kết trong phức Metalloporphyrin được tạo thành do nguyên tử N cho cặp electron chưa liên kết vào orbital trống của nguyên tử Fe.",
+        "answer": "F",
+        "hint": "Trong phức chất này, orbital trống thuộc về nguyên tử Fe trung hòa hay ion Fe²⁺?",
+        "explanation": "Sai. Các nguyên tử N của vòng porphyrin cho cặp electron chưa liên kết vào orbital trống của ion trung tâm Fe²⁺ (không phải nguyên tử Fe trung hòa)."
+      }
+    ]
+  },
+  {
+    "id": "p1_d09_05",
+    "source": "Đề 09 – Câu 5",
+    "topic": "amine-protein-polymer",
+    "title": "Tên gọi, monomer và phản ứng của polymer",
+    "context": "Polymer là những hợp chất có phân tử khối lớn do nhiều đơn vị nhỏ (gọi là mắt xích) liên kết với nhau tạo nên.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Polymer có đoạn mạch …–CH₂–CH₂–CH₂–CH₂–… có tên là polymethylene.",
+        "answer": "T",
+        "hint": "Đơn vị lặp nhỏ nhất –CH₂– gọi là nhóm methylene.",
+        "explanation": "Đúng. Chuỗi mạch gồm toàn các nhóm –CH₂– nối tiếp nhau có tên gọi là polymethylene (hoặc polyethylene nếu xét theo mắt xích –CH₂–CH₂–)."
+      },
+      {
+        "id": "b",
+        "text": "Monomer tạo nên (–CH₂–CH=CH–CH₂–)ₙ có tên là buta-1,3-diene.",
+        "answer": "T",
+        "hint": "Trùng hợp kiểu 1,4 của CH₂=CH–CH=CH₂ tạo cao su buna.",
+        "explanation": "Đúng. Phản ứng trùng hợp 1,4 phân tử buta-1,3-diene (CH₂=CH–CH=CH₂) tạo thành polybuta-1,3-diene (cao su buna)."
+      },
+      {
+        "id": "c",
+        "text": "Phản ứng (C₆H₁₀O₅)ₙ + nH₂O —(t°, xt)→ nC₆H₁₂O₆ là phản ứng giảm mạch polymer.",
+        "answer": "T",
+        "hint": "Mạch polymer bị cắt đứt thành các phân tử nhỏ hơn.",
+        "explanation": "Đúng. Phản ứng thủy phân tinh bột hoặc cellulose cắt đứt hoàn toàn mạch polymer thành các phân tử glucose là phản ứng cắt/giảm mạch polymer."
+      },
+      {
+        "id": "d",
+        "text": "Monomer tạo nên (–NH–[CH₂]₅–CO–)ₙ có tên là adipic acid.",
+        "answer": "F",
+        "hint": "Kiểm tra số carbon và nhóm chức của mắt xích –NH–[CH₂]₅–CO–.",
+        "explanation": "Sai. Polymer (–NH–[CH₂]₅–CO–)ₙ là tơ capron, được điều chế từ monomer caprolactam (hoặc 6-aminohexanoic acid), không phải adipic acid."
+      }
+    ]
+  },
+  {
+    "id": "p1_d09_06",
+    "source": "Đề 09 – Câu 6",
+    "topic": "dien-hoa",
+    "title": "Pin Galvani Zn – Cu với màng bán thấm",
+    "context": "Một pin Galvani Zn – Cu được lắp đặt gồm hai nửa pin ngăn cách nhau bằng một màng bán thấm (chỉ cho nước và các anion SO₄²⁻ đi qua):\n• Ngăn cực âm (−): Thanh Zn(s) nhúng trong 0,50 L dung dịch ZnSO₄ 1,00 M.\n• Ngăn cực dương (+): Thanh Cu(s) nhúng trong 0,50 L dung dịch CuSO₄ 1,00 M.\nMạch ngoài nối hai điện cực qua một bóng đèn nhỏ, dòng electron di chuyển từ cực Zn sang cực Cu. Cho biết thế điện cực chuẩn: E°(Zn²⁺/Zn) = −0,76 V; E°(Cu²⁺/Cu) = +0,340 V.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Suất điện động chuẩn của pin Zn – Cu là 1,1 V.",
+        "answer": "T",
+        "hint": "Áp dụng công thức E°(pin) = E°(cathode) − E°(anode).",
+        "explanation": "Đúng. E°(pin Zn–Cu) = E°(Cu²⁺/Cu) − E°(Zn²⁺/Zn) = +0,340 − (−0,76) = 1,10 V."
+      },
+      {
+        "id": "b",
+        "text": "Kim loại đồng đóng vai trò là cực dương (cathode) của pin. Kẽm đóng vai trò là cực âm (anode) của pin vì thế điện cực chuẩn của Zn nhỏ hơn.",
+        "answer": "T",
+        "hint": "Kim loại có thế điện cực chuẩn nhỏ hơn đóng vai trò cực âm (anode).",
+        "explanation": "Đúng. Do E°(Zn²⁺/Zn) < E°(Cu²⁺/Cu), Zn bị oxi hóa ở cực âm (anode), còn tại cực dương (cathode) Cu thì ion Cu²⁺ bị khử."
+      },
+      {
+        "id": "c",
+        "text": "Từ giá trị thế điện cực chuẩn của hai điện cực đồng và kẽm rút ra được tính khử của kẽm yếu hơn đồng.",
+        "answer": "F",
+        "hint": "Thế điện cực chuẩn càng nhỏ (càng âm) thì dạng khử có tính khử càng mạnh.",
+        "explanation": "Sai. Vì E°(Zn²⁺/Zn) = −0,76 V < E°(Cu²⁺/Cu) = +0,340 V nên tính khử của kim loại Zn mạnh hơn Cu."
+      },
+      {
+        "id": "d",
+        "text": "Pin Galvani gồm điện cực kẽm và điện cực đồng ngăn cách bằng màng bán thấm.",
+        "answer": "T",
+        "hint": "Đối chiếu cấu tạo mô tả của pin trong đề bài.",
+        "explanation": "Đúng. Pin gồm hai bán pin Zn/Zn²⁺ và Cu/Cu²⁺ được ngăn cách bởi màng bán thấm cho phép anion SO₄²⁻ và nước di chuyển để trung hòa điện tích hai ngăn."
+      }
+    ]
+  },
+  {
+    "id": "p1_d09_07",
+    "source": "Đề 09 – Câu 7",
+    "topic": "amine-protein-polymer",
+    "title": "Tính chất của protein và enzyme trong đời sống",
+    "context": "Protein và enzyme giữ vai trò thiết yếu trong chế biến thực phẩm và các quá trình sinh hóa của cơ thể sống.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khi nấu canh cua hoặc riêu cua thì thấy các tảng \"gạch cua\" nổi lên.",
+        "answer": "T",
+        "hint": "Hiện tượng đông tụ protein khi đun nóng.",
+        "explanation": "Đúng. Protein hòa tan trong nước cua bị đông tụ khi đun nóng tạo thành các tảng gạch cua nổi lên mặt nước."
+      },
+      {
+        "id": "b",
+        "text": "Khi trộn thịt, cá tươi với muối thì thịt cá đang mềm bị đông cứng lại.",
+        "answer": "F",
+        "hint": "Muối ăn (NaCl) chủ yếu gây thẩm thấu rút nước hay gây đông tụ tức thời như acid/nhiệt?",
+        "explanation": "Sai. Trộn muối ăn (NaCl) làm rút bớt nước theo cơ chế thẩm thấu giúp thịt cá săn lại và bảo quản lâu hơn, chứ không phải hiện tượng đông tụ cứng hoàn toàn protein như khi gặp nhiệt độ cao hoặc acid."
+      },
+      {
+        "id": "c",
+        "text": "Khi nấu canh thịt, nếu thêm giấm ăn hoặc quả chua vào thì thịt sẽ nhanh nhừ hơn.",
+        "answer": "T",
+        "hint": "Môi trường acid nhẹ khi đun nóng hỗ trợ quá trình thủy phân protein.",
+        "explanation": "Đúng. Môi trường acid từ giấm hoặc quả chua giúp xúc tác thủy phân một phần các sợi protein và collagen trong thịt khi đun sôi, làm thịt nhanh mềm nhừ."
+      },
+      {
+        "id": "d",
+        "text": "Vai trò xúc tác của enzyme trong các quá trình sinh hóa sẽ có hiệu quả tốt ở nhiệt độ cao.",
+        "answer": "F",
+        "hint": "Enzyme hoạt động tối ưu quanh nhiệt độ cơ thể (~30–40 °C); nhiệt độ cao gây ra hiện tượng gì?",
+        "explanation": "Sai. Ở nhiệt độ cao (thường trên 60–70 °C), bản chất protein của enzyme bị biến tính và mất hoàn toàn hoạt tính xúc tác."
+      }
+    ]
+  },
+  {
+    "id": "p1_d09_08",
+    "source": "Đề 09 – Câu 8",
+    "topic": "amine-protein-polymer",
+    "title": "Cấu tạo và tính chất của peptide Gly–Ala–Gly",
+    "context": "Cho peptide X có công thức cấu tạo thu gọn là Gly–Ala–Gly (biết M(Gly) = 75, M(Ala) = 89).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "X là một tripeptide.",
+        "answer": "T",
+        "hint": "Đếm số gốc α-amino acid trong Gly–Ala–Gly.",
+        "explanation": "Đúng. X gồm 3 gốc α-amino acid liên kết với nhau nên là một tripeptide."
+      },
+      {
+        "id": "b",
+        "text": "Trong phân tử X có chứa 3 liên kết peptide.",
+        "answer": "F",
+        "hint": "Số liên kết peptide = số gốc α-amino acid − 1.",
+        "explanation": "Sai. Tripeptide Gly–Ala–Gly chỉ có 3 − 1 = 2 liên kết peptide (–CO–NH–)."
+      },
+      {
+        "id": "c",
+        "text": "X có khả năng hòa tan Cu(OH)₂/OH⁻ tạo dung dịch màu xanh lam gọi là phản ứng màu biuret.",
+        "answer": "F",
+        "hint": "Phản ứng màu biuret tạo phức màu gì?",
+        "explanation": "Sai. Phản ứng màu biuret giữa tripeptide với Cu(OH)₂ trong môi trường kiềm tạo dung dịch màu tím đặc trưng, không phải xanh lam."
+      },
+      {
+        "id": "d",
+        "text": "Phân tử khối của X là 203.",
+        "answer": "T",
+        "hint": "Tính M = M(Gly) + M(Ala) + M(Gly) − 2 × 18.",
+        "explanation": "Đúng. M(Gly–Ala–Gly) = 75 + 89 + 75 − 2 × 18 = 239 − 36 = 203."
+      }
+    ]
+  },
+  {
+    "id": "p1_d09_09",
+    "source": "Đề 09 – Câu 9",
+    "topic": "dien-hoa",
+    "title": "Sản xuất nhôm bằng điện phân nóng chảy Al₂O₃",
+    "context": "Trong công nghiệp, nhôm được sản xuất từ quặng bauxite (thành phần chính Al₂O₃·2H₂O) qua hai giai đoạn:\n• Giai đoạn 1: Tinh chế quặng bauxite loại bỏ tạp chất thu được Al₂O₃ tinh khiết.\n• Giai đoạn 2: Điện phân nóng chảy hỗn hợp Al₂O₃ và cryolite (Na₃AlF₆) trong thùng điện phân gồm các thanh anode bằng than chì nhúng từ trên xuống, lớp cathode bằng than chì lót đáy thùng; nhôm lỏng tạo thành chìm ở đáy và chảy ra qua cửa tháo nhôm nóng chảy.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tại cathode xảy ra quá trình khử Al³⁺ thành Al.",
+        "answer": "T",
+        "hint": "Cực âm (cathode) luôn xảy ra quá trình khử cation kim loại.",
+        "explanation": "Đúng. Tại cathode xảy ra quá trình khử ion Al³⁺ + 3e → Al (lỏng)."
+      },
+      {
+        "id": "b",
+        "text": "Để tiết kiệm năng lượng đồng thời tạo ra chất lỏng vừa có tính dẫn điện tốt, vừa nổi lên trên Al lỏng để ngăn cách Al lỏng với không khí, người ta trộn Al₂O₃ với cryolite (Na₃AlF₆).",
+        "answer": "T",
+        "hint": "Ba vai trò kinh điển của cryolite trong điện phân Al₂O₃.",
+        "explanation": "Đúng. Cryolite giúp hạ nhiệt độ nóng chảy của hỗn hợp từ ~2050 °C xuống ~950 °C, tăng độ dẫn điện và tạo lớp lỏng nhẹ nổi lên bảo vệ Al nóng chảy khỏi bị O₂ không khí oxi hóa."
+      },
+      {
+        "id": "c",
+        "text": "Trong quá trình điện phân phải hạ thấp dần các điện cực anode làm bằng than chì vào thùng điện phân.",
+        "answer": "T",
+        "hint": "Khí O₂ sinh ra ở anode có phản ứng với than chì ở nhiệt độ cao không?",
+        "explanation": "Đúng. Khí O₂ sinh ra ở anode oxi hóa trực tiếp điện cực than chì thành CO và CO₂ làm anode mòn dần, nên cần hạ thấp dần và thay thế định kì."
+      },
+      {
+        "id": "d",
+        "text": "Có thể điện phân nóng chảy AlCl₃ trong sản xuất nhôm.",
+        "answer": "F",
+        "hint": "Xem xét bản chất liên kết và tính chất nhiệt của AlCl₃.",
+        "explanation": "Sai. AlCl₃ là hợp chất cộng hóa trị, dễ thăng hoa ở nhiệt độ thấp (~180 °C) và không phân li thành ion dẫn điện khi nóng chảy nên không điện phân nóng chảy được."
+      }
+    ]
+  }
+]

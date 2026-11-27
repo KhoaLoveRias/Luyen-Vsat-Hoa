@@ -1,0 +1,707 @@
+[
+  {
+    "id": "p3_d07_16",
+    "source": "Đề 07 – Câu 16",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Nung hợp kim Fe–C trong không khí",
+    "instruction": "Ghép mỗi nội dung ở Cột A (1–4) với một phương án tương ứng ở Cột B (A–F) về quá trình nung hợp kim Fe–C trong không khí.",
+    "table": null,
+    "options": {
+      "A": "5,00%",
+      "B": "Fe₂O₃",
+      "C": "Bị oxi hóa hoàn toàn thành CO₂ và thoát ra",
+      "D": "Sắt kết hợp với oxygen trong không khí",
+      "E": "2,00%",
+      "F": "8,00%"
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Khi nung hợp kim Fe–C trong không khí đến phản ứng hoàn toàn, sắt bị oxi hóa chủ yếu tạo thành",
+        "answer": "B",
+        "hint": "Sản phẩm oxi hóa sắt ở trạng thái số oxi hóa cao nhất trong không khí dư.",
+        "explanation": "Khi nung lâu trong không khí dư, Fe bị oxi hóa hoàn toàn thành iron(III) oxide (Fe₂O₃)."
+      },
+      {
+        "id": 2,
+        "text": "Trong quá trình nung, carbon trong hợp kim",
+        "answer": "C",
+        "hint": "Sản phẩm cháy của carbon trong O₂ dư là chất khí.",
+        "explanation": "Carbon phản ứng với O₂ tạo thành khí CO₂ thoát ra ngoài nên không còn trong chất rắn sau phản ứng."
+      },
+      {
+        "id": 3,
+        "text": "Nguyên nhân làm khối lượng chất rắn sau phản ứng tăng so với ban đầu là do",
+        "answer": "D",
+        "hint": "So sánh khối lượng oxygen gắn thêm vào Fe với khối lượng C bay đi.",
+        "explanation": "Lượng oxygen kết hợp vào sắt tạo Fe₂O₃ lớn hơn nhiều so với lượng carbon mất đi dưới dạng CO₂."
+      },
+      {
+        "id": 4,
+        "text": "Nung m gam hợp kim Fe–C trong không khí, sau phản ứng hoàn toàn khối lượng chất rắn tăng 35,71% so với ban đầu. Hàm lượng phần trăm khối lượng của C trong hợp kim gần nhất với giá trị nào sau đây?",
+        "answer": "A",
+        "hint": "Chọn m = 100 gam, gọi x = m(Fe); khối lượng Fe₂O₃ = x × 160 / 112 = 135,71 gam.",
+        "explanation": "Chọn m(hợp kim) = 100 gam → m(Fe₂O₃) = 135,71 gam → n(Fe) = 2 × (135,71 / 160) ≈ 1,6964 mol → m(Fe) = 1,6964 × 56 ≈ 95 gam → m(C) = 5 gam → %C ≈ 5,00%."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (2,00%) và F (8,00%) là các giá trị %C sai số để gây nhiễu phép tính tỉ lệ khối lượng."
+  },
+  {
+    "id": "p3_d07_17",
+    "source": "Đề 07 – Câu 17",
+    "topic": "ester-lipid-carb",
+    "title": "Phản ứng xà phòng hóa triolein và sản xuất glycerol",
+    "instruction": "Ghép mỗi nội dung ở Cột A (1–4) với một kết quả tương ứng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "1 mol glycerol",
+      "B": "Phản ứng xà phòng hóa",
+      "C": "Oleic acid",
+      "D": "128 tấn",
+      "E": "95 tấn",
+      "F": "160 tấn"
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Phản ứng của chất béo với dung dịch NaOH, đun nóng được gọi là",
+        "answer": "B",
+        "hint": "Phản ứng tạo ra muối sodium của acid béo dùng làm xà phòng.",
+        "explanation": "Phản ứng thủy phân chất béo trong môi trường kiềm tạo xà phòng và glycerol gọi là phản ứng xà phòng hóa."
+      },
+      {
+        "id": 2,
+        "text": "Trong phản ứng xà phòng hóa triglyceride, mỗi mol chất béo tạo ra",
+        "answer": "A",
+        "hint": "Tỉ lệ mol giữa triglyceride và glycerol là 1 : 1.",
+        "explanation": "Mỗi phân tử triglyceride chứa 1 gốc glycerol nên 1 mol chất béo tạo đúng 1 mol glycerol."
+      },
+      {
+        "id": 3,
+        "text": "Triolein là triglyceride của",
+        "answer": "C",
+        "hint": "Triolein có công thức (C₁₇H₃₃COO)₃C₃H₅.",
+        "explanation": "Triolein được tạo thành từ glycerol và ba gốc oleic acid (C₁₇H₃₃COOH)."
+      },
+      {
+        "id": 4,
+        "text": "Một loại chất béo chứa 75% triolein (theo khối lượng). Để sản xuất 2 triệu hộp kem dưỡng da, mỗi hộp chứa 5 g glycerol, cần tối thiểu x tấn loại chất béo trên. Giá trị của x (làm tròn đến phần nguyên) là",
+        "answer": "D",
+        "hint": "Tổng m(glycerol) = 10 tấn; M(triolein) = 884; M(glycerol) = 92; chia cho độ tinh khiết 75%.",
+        "explanation": "m(glycerol) = 2×10⁶ × 5 g = 10 tấn → m(triolein) = 10 × 884 / 92 ≈ 96,087 tấn → m(chất béo 75%) = 96,087 / 0,75 ≈ 128,12 tấn ≈ 128 tấn."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (95 tấn) và F (160 tấn) là kết quả sai khi quên chia 0,75 hoặc nhầm tỉ lệ mol."
+  },
+  {
+    "id": "p3_d07_18",
+    "source": "Đề 07 – Câu 18",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Phản ứng nhiệt nhôm",
+    "instruction": "Ghép mỗi câu hỏi ở Cột A (1–4) với câu trả lời đúng ở Cột B (A–F) về phản ứng nhiệt nhôm.",
+    "table": null,
+    "options": {
+      "A": "Nhôm đóng vai trò chất khử mạnh, khử oxide kim loại.",
+      "B": "Hỗn hợp bột nhôm và oxide kim loại (thường là Fe₂O₃).",
+      "C": "Thu được sắt nóng chảy và Al₂O₃.",
+      "D": "Hàn đường ray, chế tạo kim loại trong công nghiệp.",
+      "E": "Nhôm đóng vai trò chất oxi hóa.",
+      "F": "Thu được muối nhôm và khí H₂."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Phản ứng nhiệt nhôm là phản ứng giữa nhôm với chất nào sau đây?",
+        "answer": "B",
+        "hint": "Phản ứng xảy ra ở nhiệt độ cao giữa bột Al và oxide của kim loại kém hoạt động hơn.",
+        "explanation": "Phản ứng nhiệt nhôm là phản ứng giữa bột Al với các oxide kim loại đứng sau Al trong dãy hoạt động (phổ biến là Fe₂O₃)."
+      },
+      {
+        "id": 2,
+        "text": "Vai trò của nhôm trong phản ứng nhiệt nhôm là gì?",
+        "answer": "A",
+        "hint": "Al tăng số oxi hóa từ 0 lên +3 trong Al₂O₃.",
+        "explanation": "Al nhường electron nên đóng vai trò chất khử mạnh, khử ion kim loại trong oxide xuống kim loại tự do."
+      },
+      {
+        "id": 3,
+        "text": "Sản phẩm chính của phản ứng nhiệt nhôm giữa Al và Fe₂O₃ là gì?",
+        "answer": "C",
+        "hint": "Phản ứng 2Al + Fe₂O₃ —(t°)→ Al₂O₃ + 2Fe tỏa nhiệt rất lớn.",
+        "explanation": "Phản ứng sinh ra sắt ở trạng thái nóng chảy và aluminium oxide (Al₂O₃)."
+      },
+      {
+        "id": 4,
+        "text": "Ứng dụng quan trọng của phản ứng nhiệt nhôm trong thực tế là gì?",
+        "answer": "D",
+        "hint": "Hỗn hợp tecmit tạo sắt lỏng nhiệt độ rất cao giúp nối kim loại tại hiện trường.",
+        "explanation": "Lượng sắt nóng chảy sinh ra được dùng để hàn gắn đường ray xe lửa và điều chế một số kim loại có nhiệt độ nóng chảy cao (như Cr)."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (nhầm vai trò chất oxi hóa) và F (sản phẩm của Al với acid) không đúng với phản ứng nhiệt nhôm."
+  },
+  {
+    "id": "p3_d07_19",
+    "source": "Đề 07 – Câu 19",
+    "topic": "ester-lipid-carb",
+    "title": "Chuyển hóa tinh bột và năng lượng sinh học",
+    "instruction": "Ghép mỗi nội dung ở Cột A (1–4) với đáp án phù hợp ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆",
+      "B": "1 mol glucose",
+      "C": "2800 kJ",
+      "D": "4600 kJ",
+      "E": "Cung cấp năng lượng cho các hoạt động sống của cơ thể",
+      "F": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂"
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Phản ứng chuyển hóa tinh bột thành glucose trong cơ thể được biểu diễn bằng phương trình hóa học nào sau đây?",
+        "answer": "A",
+        "hint": "Đây là phản ứng thủy phân tinh bột dưới xúc tác enzyme amylase/maltase.",
+        "explanation": "Tinh bột bị thủy phân thành glucose theo phương trình (C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆."
+      },
+      {
+        "id": 2,
+        "text": "Từ 162 g tinh bột (tính theo một mắt xích), số mol glucose thu được là bao nhiêu?",
+        "answer": "B",
+        "hint": "Mắt xích tinh bột C₆H₁₀O₅ có M = 162 g/mol.",
+        "explanation": "Số mol mắt xích = 162 / 162 = 1 mol → số mol glucose thu được là 1 mol."
+      },
+      {
+        "id": 3,
+        "text": "Nếu cơ thể oxi hóa hoàn toàn lượng glucose thu được ở ý 2, năng lượng sinh ra là bao nhiêu? (Biết 1 mol glucose cung cấp 2800 kJ)",
+        "answer": "C",
+        "hint": "Nhân số mol glucose thu được với 2800 kJ/mol.",
+        "explanation": "1 mol glucose bị oxi hóa hoàn toàn giải phóng 1 × 2800 = 2800 kJ."
+      },
+      {
+        "id": 4,
+        "text": "Ý nghĩa của quá trình chuyển hóa tinh bột thành glucose trong cơ thể người là gì?",
+        "answer": "E",
+        "hint": "Glucose là nguồn nhiên liệu sinh hóa chính của tế bào.",
+        "explanation": "Glucose đi vào máu và hô hấp tế bào để cung cấp năng lượng duy trì các hoạt động sống."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu D (4600 kJ là giá trị năng lượng sai) và F (phương trình lên men rượu ngoài cơ thể) không khớp với câu hỏi."
+  },
+  {
+    "id": "p3_d07_20",
+    "source": "Đề 07 – Câu 20",
+    "topic": "amine-protein-polymer",
+    "title": "Tính chất và ứng dụng của aniline",
+    "instruction": "Ghép mỗi câu hỏi ở Cột A (1–4) với đáp án chính xác ở Cột B (A–F) về aniline (C₆H₅NH₂).",
+    "table": null,
+    "options": {
+      "A": "Base yếu hơn amine no do ảnh hưởng liên hợp của vòng benzene.",
+      "B": "Phản ứng với nước bromine tạo kết tủa trắng 2,4,6-tribromoaniline.",
+      "C": "Nguyên liệu sản xuất phẩm nhuộm, dược phẩm.",
+      "D": "Amine thơm, có nhóm –NH₂ gắn trực tiếp với vòng benzene.",
+      "E": "Base mạnh hơn amine no do vòng benzene đẩy electron.",
+      "F": "Phản ứng tráng bạc tạo lớp bạc sáng."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Aniline thuộc loại hợp chất hữu cơ nào sau đây?",
+        "answer": "D",
+        "hint": "Xét vị trí liên kết giữa nhóm –NH₂ và gốc phenyl C₆H₅–.",
+        "explanation": "Aniline (C₆H₅NH₂) là amine thơm đơn giản nhất (arylamine), có nhóm –NH₂ gắn trực tiếp vào vòng benzene."
+      },
+      {
+        "id": 2,
+        "text": "Tính base của aniline so với amine no (như CH₃NH₂) như thế nào?",
+        "answer": "A",
+        "hint": "Vòng benzene hút cặp electron tự do của N vào hệ liên hợp π.",
+        "explanation": "Do hiệu ứng liên hợp làm giảm mật độ electron trên nguyên tử N nên aniline có tính base rất yếu (yếu hơn nhiều so với CH₃NH₂, không làm đổi màu quỳ tím)."
+      },
+      {
+        "id": 3,
+        "text": "Phản ứng đặc trưng dùng để nhận biết aniline là phản ứng nào?",
+        "answer": "B",
+        "hint": "Nhóm –NH₂ hoạt hóa mạnh vòng benzene ở các vị trí 2, 4, 6.",
+        "explanation": "Aniline phản ứng ngay với nước bromine ở điều kiện thường tạo kết tủa trắng 2,4,6-tribromoaniline."
+      },
+      {
+        "id": 4,
+        "text": "Ứng dụng quan trọng của aniline trong công nghiệp là gì?",
+        "answer": "C",
+        "hint": "Aniline là nguyên liệu trung gian tổng hợp hóa chất công nghiệp.",
+        "explanation": "Aniline được dùng chủ yếu làm nguyên liệu sản xuất phẩm nhuộm azo, dược phẩm và một số polymer."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (ngược hoàn toàn bản chất hút e của vòng benzene) và F (đặc trưng của nhóm –CHO) đều sai với aniline."
+  },
+  {
+    "id": "p3_d08_16",
+    "source": "Đề 08 – Câu 16",
+    "topic": "ester-lipid-carb",
+    "title": "Phản ứng ester hóa và hiệu suất tạo ethyl acetate",
+    "instruction": "Ghép mỗi câu hỏi ở Cột A (1–4) với đáp án đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "0,1 mol ester",
+      "B": "RCOOH + R'OH ⇌ RCOOR' + H₂O",
+      "C": "84%",
+      "D": "100%",
+      "E": "Dùng H₂SO₄ đặc làm xúc tác và hút nước",
+      "F": "Thêm nhiều nước để phản ứng xảy ra hoàn toàn"
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Phương trình hóa học tổng quát của phản ứng ester hóa giữa carboxylic acid đơn chức và alcohol đơn chức là gì?",
+        "answer": "B",
+        "hint": "Phản ứng ester hóa là phản ứng thuận nghịch.",
+        "explanation": "Carboxylic acid đơn chức tác dụng thuận nghịch với alcohol đơn chức tạo ester và nước: RCOOH + R'OH ⇌ RCOOR' + H₂O."
+      },
+      {
+        "id": 2,
+        "text": "Khi cho 0,1 mol CH₃COOH phản ứng với 0,1 mol C₂H₅OH, theo lí thuyết (giả sử H = 100%) có thể thu được tối đa bao nhiêu mol ester?",
+        "answer": "A",
+        "hint": "Tỉ lệ mol acid : alcohol : ester là 1 : 1 : 1.",
+        "explanation": "Theo phương trình tỉ lệ 1 : 1, lượng ester tối đa về mặt lí thuyết từ 0,1 mol mỗi chất là 0,1 mol."
+      },
+      {
+        "id": 3,
+        "text": "Nếu thực tế chỉ thu được 7,4 g ethyl acetate (CH₃COOC₂H₅) từ 4,6 g ethanol đem đi ester hóa (acid dư), hiệu suất phản ứng ester hóa là bao nhiêu?",
+        "answer": "C",
+        "hint": "n(C₂H₅OH) = 4,6/46 = 0,1 mol → m(ester lí thuyết) = 8,8 g.",
+        "explanation": "n(ethanol) = 0,1 mol → m(CH₃COOC₂H₅ lí thuyết) = 0,1 × 88 = 8,8 g. Hiệu suất H = (7,4 / 8,8) × 100% ≈ 84,1% (gần nhất 84%)."
+      },
+      {
+        "id": 4,
+        "text": "Biện pháp nào sau đây giúp tăng hiệu suất phản ứng ester hóa?",
+        "answer": "E",
+        "hint": "Cần tách bớt nước sinh ra để cân bằng chuyển dịch theo chiều thuận.",
+        "explanation": "H₂SO₄ đặc vừa làm chất xúc tác tăng tốc độ đạt cân bằng, vừa hút nước làm cân bằng chuyển dịch sang phải để tăng hiệu suất."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu D (100% không thực tế cho câu hỏi tính H) và F (thêm nước sẽ làm cân bằng chuyển dịch nghịch, giảm hiệu suất)."
+  },
+  {
+    "id": "p3_d08_17",
+    "source": "Đề 08 – Câu 17",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Quá trình lên men giấm từ ethanol",
+    "instruction": "Ghép mỗi nội dung ở Cột A (1–4) với đáp án phù hợp ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "0,25 mol",
+      "B": "CH₃COOH",
+      "C": "80%",
+      "D": "0,5 mol",
+      "E": "Xảy ra ở nhiệt độ cao",
+      "F": "Xúc tác men giấm"
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Trong phương trình hóa học biểu diễn quá trình lên men giấm từ ethanol, thành phần chính của giấm là chất nào?",
+        "answer": "B",
+        "hint": "C₂H₅OH + O₂ —(men giấm)→ acetic acid + H₂O.",
+        "explanation": "Quá trình lên men giấm oxi hóa ethanol thành acetic acid (CH₃COOH)."
+      },
+      {
+        "id": 2,
+        "text": "Theo phương trình phản ứng, từ 0,5 mol C₂H₅OH, về mặt lí thuyết có thể thu được tối đa bao nhiêu mol acetic acid?",
+        "answer": "D",
+        "hint": "Tỉ lệ mol giữa C₂H₅OH và CH₃COOH là 1 : 1.",
+        "explanation": "1 mol ethanol tạo 1 mol CH₃COOH nên từ 0,5 mol C₂H₅OH thu được tối đa 0,5 mol acetic acid."
+      },
+      {
+        "id": 3,
+        "text": "Nếu thực tế chỉ thu được 24 g CH₃COOH từ 0,5 mol C₂H₅OH ban đầu, hiệu suất của quá trình lên men giấm là bao nhiêu?",
+        "answer": "C",
+        "hint": "n(CH₃COOH thực tế) = 24 / 60 = 0,4 mol.",
+        "explanation": "n(CH₃COOH thực tế) = 24 / 60 = 0,4 mol. Hiệu suất H = (0,4 / 0,5) × 100% = 80%."
+      },
+      {
+        "id": 4,
+        "text": "Điều kiện cần thiết để quá trình lên men giấm xảy ra là gì?",
+        "answer": "F",
+        "hint": "Vi khuẩn giấm cần nhiệt độ vừa phải (25–30 °C) và enzyme.",
+        "explanation": "Quá trình lên men giấm cần có xúc tác men giấm (vi khuẩn Acetobacter) ở nhiệt độ thích hợp."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu A (0,25 mol) và E (nhiệt độ cao làm chết men giấm) không đúng."
+  },
+  {
+    "id": "p3_d08_18",
+    "source": "Đề 08 – Câu 18",
+    "topic": "dien-hoa",
+    "title": "Điện phân nóng chảy Al₂O₃",
+    "instruction": "Ghép mỗi nội dung ở Cột A (1–4) với phương án tương ứng ở Cột B (A–F) về quá trình điện phân Al₂O₃ nóng chảy.",
+    "table": null,
+    "options": {
+      "A": "Quá trình oxi hóa",
+      "B": "Quá trình khử",
+      "C": "Oxygen sinh ra oxi hóa than chì tạo CO₂ làm anode bị mòn",
+      "D": "6 mol electron",
+      "E": "18 g C",
+      "F": "3 mol electron"
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Trong quá trình điện phân nóng chảy Al₂O₃ (có cryolite), tại cực anode xảy ra quá trình nào sau đây?",
+        "answer": "A",
+        "hint": "Anode là cực dương, nơi anion O²⁻ nhường electron.",
+        "explanation": "Tại cực dương (anode) xảy ra quá trình oxi hóa: 2O²⁻ → O₂↑ + 4e."
+      },
+      {
+        "id": 2,
+        "text": "Vì sao cực anode bằng than chì bị mòn (tan dần) trong quá trình điện phân Al₂O₃?",
+        "answer": "C",
+        "hint": "Ở ~950 °C, khí O₂ sinh ra phản ứng ngay với carbon làm điện cực.",
+        "explanation": "Khí O₂ sinh ra ở anode ở nhiệt độ cao đốt cháy điện cực than chì tạo khí CO₂ và CO làm anode bị tiêu hao dần."
+      },
+      {
+        "id": 3,
+        "text": "Để điều chế được 2 mol Al bằng phương pháp điện phân nóng chảy Al₂O₃, cần tối thiểu bao nhiêu mol electron trao đổi?",
+        "answer": "D",
+        "hint": "Mỗi ion Al³⁺ nhận 3 electron: Al³⁺ + 3e → Al.",
+        "explanation": "n(e) = 3 × n(Al) = 3 × 2 = 6 mol electron."
+      },
+      {
+        "id": 4,
+        "text": "Nếu điều chế được 54 g Al thì khối lượng than chì bị oxi hóa ở anode là bao nhiêu gam? (Giả sử toàn bộ O₂ sinh ra đều phản ứng theo C + O₂ → CO₂)",
+        "answer": "E",
+        "hint": "n(Al) = 2 mol → n(e) = 6 mol → n(O₂) = 6 / 4 = 1,5 mol.",
+        "explanation": "54 g Al = 2 mol Al → n(e) = 6 mol → n(O₂) = 1,5 mol → n(C) = n(O₂) = 1,5 mol → m(C) = 1,5 × 12 = 18 g."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu B (quá trình khử xảy ra ở cathode) và F (3 mol e chỉ đủ điều chế 1 mol Al) là phương án bẫy."
+  },
+  {
+    "id": "p3_d08_19",
+    "source": "Đề 08 – Câu 19",
+    "topic": "amine-protein-polymer",
+    "title": "Điều chế và phân loại tơ acetate",
+    "instruction": "Ghép mỗi câu hỏi ở Cột A (1–4) với đáp án đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Cellulose (từ bông, gỗ).",
+      "B": "Phản ứng ester hóa các nhóm –OH của cellulose bằng acetic acid/anhydride.",
+      "C": "Cellulose acetate.",
+      "D": "Tơ bán tổng hợp.",
+      "E": "Tơ polyamide tổng hợp từ acid và amine.",
+      "F": "Phản ứng trùng hợp ethylene tạo polyethylene."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Nguyên liệu chính dùng để điều chế tơ acetate là chất nào sau đây?",
+        "answer": "A",
+        "hint": "Tơ acetate xuất phát từ polymer thiên nhiên nào?",
+        "explanation": "Nguyên liệu ban đầu là cellulose tự nhiên lấy từ sợi bông hoặc gỗ."
+      },
+      {
+        "id": 2,
+        "text": "Phản ứng hóa học chủ yếu xảy ra trong quá trình điều chế tơ acetate là phản ứng nào?",
+        "answer": "B",
+        "hint": "Mỗi mắt xích C₆H₇O₂(OH)₃ có 3 nhóm –OH tự do có thể tạo ester.",
+        "explanation": "Quá trình này ester hóa các nhóm –OH của cellulose bằng tác nhân acetyl hóa (acetic anhydride/acetic acid)."
+      },
+      {
+        "id": 3,
+        "text": "Sản phẩm trung gian quan trọng thu được để kéo sợi tạo ra tơ là gì?",
+        "answer": "C",
+        "hint": "Sản phẩm là ester của cellulose.",
+        "explanation": "Phản ứng tạo ra cellulose acetate (thường là hỗn hợp cellulose diacetate và triacetate), hòa tan rồi kéo sợi thành tơ."
+      },
+      {
+        "id": 4,
+        "text": "Tơ acetate thuộc loại tơ nào trong phân loại tơ hóa học?",
+        "answer": "D",
+        "hint": "Xuất phát từ polymer thiên nhiên được biến đổi hóa học.",
+        "explanation": "Vì có nguồn gốc từ cellulose tự nhiên được chế biến hóa học nên tơ acetate (cũng như tơ visco) thuộc loại tơ bán tổng hợp (tơ nhân tạo)."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (mô tả tơ nylon-6,6) và F (mô tả PE) thuộc loại polymer tổng hợp hoàn toàn."
+  },
+  {
+    "id": "p3_d08_20",
+    "source": "Đề 08 – Câu 20",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Tính chất vật lí chung của kim loại",
+    "instruction": "Ghép mỗi câu hỏi ở Cột A (1–4) với đáp án phù hợp ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Do kim loại có khối lượng riêng lớn.",
+      "B": "Tính dẻo.",
+      "C": "Tính dễ rèn, dễ dát mỏng.",
+      "D": "Sự tồn tại của các electron tự do trong mạng tinh thể kim loại.",
+      "E": "Khả năng phản xạ ánh sáng của bề mặt kim loại.",
+      "F": "Do kim loại luôn có nhiệt độ nóng chảy cao."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Tính chất vật lí nào giúp kim loại có thể kéo thành sợi mảnh mà không bị đứt?",
+        "answer": "B",
+        "hint": "Các lớp cation kim loại trượt lên nhau mà không tách rời nhờ biển electron tự do.",
+        "explanation": "Tính dẻo giúp kim loại biến dạng cơ học mà vẫn liên kết bền vững, kéo được thành dây mảnh."
+      },
+      {
+        "id": 2,
+        "text": "Tính chất nào của kim loại cho phép rèn, dát mỏng thành lá rất mỏng?",
+        "answer": "C",
+        "hint": "Biểu hiện cụ thể của tính dẻo khi tác dụng lực nén, đập.",
+        "explanation": "Tính dễ rèn, dễ dát mỏng (như dát vàng lá rất mỏng) là biểu hiện của tính dẻo ở kim loại."
+      },
+      {
+        "id": 3,
+        "text": "Kim loại có khả năng dẫn điện và dẫn nhiệt tốt chủ yếu là do nguyên nhân nào sau đây?",
+        "answer": "D",
+        "hint": "Hạt tải điện và truyền động năng nhiệt nhanh trong tinh thể kim loại.",
+        "explanation": "Các electron hóa trị chuyển động tự do trong mạng tinh thể kim loại là nguyên nhân trực tiếp gây ra cả 4 tính chất vật lí chung."
+      },
+      {
+        "id": 4,
+        "text": "Phát biểu nào sau đây đúng nhất khi nói về ánh kim của kim loại?",
+        "answer": "E",
+        "hint": "Các electron tự do hấp thụ và phát xạ lại ánh sáng chiếu tới.",
+        "explanation": "Ánh kim là khả năng phản xạ hầu hết các tia sáng nhìn thấy của bề mặt kim loại."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu A và F không chính xác vì nhiều kim loại nhẹ (Li, Na, Mg, Al) hoặc nhiệt độ nóng chảy thấp (Hg = −39 °C)."
+  },
+  {
+    "id": "p3_d09_16",
+    "source": "Đề 09 – Câu 16",
+    "topic": "hoa-dai-cuong",
+    "title": "Tương tác Van der Waals giữa các phân tử",
+    "instruction": "Ghép mỗi nội dung ở Cột A (1–4) với giải thích tương ứng ở Cột B (A–F) về tương tác Van der Waals.",
+    "table": null,
+    "options": {
+      "A": "Do sự hình thành lưỡng cực tạm thời và lưỡng cực cảm ứng.",
+      "B": "Lực hút yếu giữa các phân tử trung hòa điện.",
+      "C": "Góp phần quyết định trạng thái vật lí và nhiệt độ sôi của chất.",
+      "D": "Cường độ yếu nhưng tăng khi khối lượng phân tử tăng.",
+      "E": "Lực hút tĩnh điện mạnh giữa các ion trái dấu.",
+      "F": "Do sự chia sẻ electron tạo liên kết cộng hóa trị."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Tương tác Van der Waals là loại lực nào sau đây giữa các phân tử?",
+        "answer": "B",
+        "hint": "Đây là tương tác giữa các phân tử chứ không phải liên kết nội phân tử.",
+        "explanation": "Tương tác Van der Waals là lực hút yếu tồn tại giữa các phân tử trung hòa điện."
+      },
+      {
+        "id": 2,
+        "text": "Nguyên nhân chủ yếu gây ra tương tác Van der Waals là gì?",
+        "answer": "A",
+        "hint": "Sự chuyển động không ngừng của đám mây electron tạo ra sự phân bố điện tích lệch nhất thời.",
+        "explanation": "Sự dao động mật độ electron hình thành các lưỡng cực tạm thời, từ đó cảm ứng lên phân tử bên cạnh tạo lưỡng cực cảm ứng hút nhau."
+      },
+      {
+        "id": 3,
+        "text": "Phát biểu nào đúng nhất về cường độ tương tác Van der Waals?",
+        "answer": "D",
+        "hint": "So sánh kích thước đám mây electron khi phân tử khối tăng.",
+        "explanation": "Tương tác Van der Waals yếu hơn nhiều so với liên kết hóa học nhưng tăng khi số electron và khối lượng phân tử tăng."
+      },
+      {
+        "id": 4,
+        "text": "Vai trò của tương tác Van der Waals đối với tính chất vật lí của các chất phân tử là gì?",
+        "answer": "C",
+        "hint": "Ví dụ giải thích nhiệt độ sôi tăng dần từ F₂ < Cl₂ < Br₂ < I₂.",
+        "explanation": "Tương tác Van der Waals càng mạnh thì càng cần nhiều nhiệt để tách các phân tử, làm nhiệt độ nóng chảy và nhiệt độ sôi tăng."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (bản chất liên kết ion) và F (bản chất liên kết cộng hóa trị) là các liên kết nội bộ mạnh, không phải tương tác liên phân tử Van der Waals."
+  },
+  {
+    "id": "p3_d09_17",
+    "source": "Đề 09 – Câu 17",
+    "topic": "dai-cuong-huu-co",
+    "title": "Phương pháp sắc kí cột tách chất hữu cơ",
+    "instruction": "Ghép mỗi nội dung ở Cột A (1–4) với đáp án phù hợp ở Cột B (A–F) về kĩ thuật sắc kí cột.",
+    "table": null,
+    "options": {
+      "A": "Sự khác nhau về khả năng hấp phụ của các chất lên pha tĩnh.",
+      "B": "Silicagel hoặc Al₂O₃ rắn.",
+      "C": "Tách và làm tinh khiết các chất trong hỗn hợp.",
+      "D": "Độ mạnh tương tác giữa chất cần tách với pha tĩnh và pha động.",
+      "E": "Nhiệt độ sôi của các chất trong hỗn hợp.",
+      "F": "Khối lượng mol của các chất."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Nguyên tắc tách các chất trong sắc kí cột dựa trên yếu tố nào sau đây?",
+        "answer": "A",
+        "hint": "Các chất di chuyển qua cột với tốc độ khác nhau do mức độ giữ lại trên chất hấp phụ khác nhau.",
+        "explanation": "Sắc kí cột dựa trên sự khác biệt về khả năng hấp phụ lên pha tĩnh và hòa tan trong pha động của các chất."
+      },
+      {
+        "id": 2,
+        "text": "Pha tĩnh thường được sử dụng trong sắc kí cột là chất nào?",
+        "answer": "B",
+        "hint": "Chất bột rắn có diện tích bề mặt lớn nhồi bên trong cột thủy tinh.",
+        "explanation": "Pha tĩnh phổ biến trong sắc kí cột là bột silicagel (SiO₂) hoặc aluminium oxide (Al₂O₃) rắn."
+      },
+      {
+        "id": 3,
+        "text": "Thứ tự các chất được rửa giải ra khỏi cột sắc kí phụ thuộc chủ yếu vào yếu tố nào?",
+        "answer": "D",
+        "hint": "Chất nào tương tác với pha động mạnh hơn (và bám pha tĩnh yếu hơn) sẽ ra trước.",
+        "explanation": "Tốc độ rửa giải phụ thuộc vào cân bằng tương tác của từng chất với pha tĩnh và pha động."
+      },
+      {
+        "id": 4,
+        "text": "Ứng dụng phổ biến của phương pháp sắc kí cột trong phòng thí nghiệm hóa học là gì?",
+        "answer": "C",
+        "hint": "Dùng để phân lập các hợp chất hữu cơ có hàm lượng nhỏ hoặc dễ phân hủy nhiệt.",
+        "explanation": "Sắc kí cột dùng để tách riêng và tinh chế các chất hữu cơ từ hỗn hợp phản ứng hoặc dịch chiết tự nhiên."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (nguyên tắc của phương pháp chưng cất) và F (khối lượng mol không quyết định trực tiếp tốc độ sắc kí cột)."
+  },
+  {
+    "id": "p3_d09_18",
+    "source": "Đề 09 – Câu 18",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Nước cứng và phương pháp làm mềm nước cứng",
+    "instruction": "Ghép mỗi nội dung ở Cột A (1–4) với phương án đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Nước cứng vĩnh cửu.",
+      "B": "Các ion Ca²⁺ và Mg²⁺.",
+      "C": "Nước cứng tạm thời.",
+      "D": "10 g CaCO₃.",
+      "E": "4,24 g Na₂CO₃.",
+      "F": "5,30 g Na₂CO₃."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Nguyên nhân chủ yếu gây ra nước cứng là do sự có mặt của các ion nào sau đây?",
+        "answer": "B",
+        "hint": "Nước cứng chứa nhiều hai cation kim loại kiềm thổ nào?",
+        "explanation": "Nước cứng là nước chứa nhiều cation Ca²⁺ và Mg²⁺."
+      },
+      {
+        "id": 2,
+        "text": "Loại nước cứng nào có thể làm mềm được bằng cách đun sôi?",
+        "answer": "C",
+        "hint": "Đun sôi làm phân hủy muối HCO₃⁻ tạo kết tủa CaCO₃ và MgCO₃.",
+        "explanation": "Nước có tính cứng tạm thời (chứa HCO₃⁻) khi đun sôi sẽ chuyển Ca(HCO₃)₂, Mg(HCO₃)₂ thành kết tủa carbonate tách ra."
+      },
+      {
+        "id": 3,
+        "text": "Hòa tan hoàn toàn 16,2 g Ca(HCO₃)₂ vào nước. Khi đun sôi dung dịch này đến phản ứng hoàn toàn, khối lượng kết tủa thu được là bao nhiêu gam?",
+        "answer": "D",
+        "hint": "M(Ca(HCO₃)₂) = 162 g/mol; Ca(HCO₃)₂ —(t°)→ CaCO₃↓ + CO₂↑ + H₂O.",
+        "explanation": "n(Ca(HCO₃)₂) = 16,2 / 162 = 0,1 mol → n(CaCO₃) = 0,1 mol → m(CaCO₃) = 0,1 × 100 = 10 g."
+      },
+      {
+        "id": 4,
+        "text": "Cho 2 L nước cứng chứa đồng thời Ca²⁺ 0,015 M và Mg²⁺ 0,005 M. Để làm mềm hoàn toàn lượng nước này bằng Na₂CO₃, cần tối thiểu bao nhiêu gam Na₂CO₃ khan?",
+        "answer": "E",
+        "hint": "n(CO₃²⁻) = n(Ca²⁺) + n(Mg²⁺).",
+        "explanation": "n(Ca²⁺) = 2 × 0,015 = 0,03 mol; n(Mg²⁺) = 2 × 0,005 = 0,01 mol → n(Na₂CO₃) = 0,04 mol → m(Na₂CO₃) = 0,04 × 106 = 4,24 g."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu A (nước cứng vĩnh cửu không làm mềm được bằng cách đun sôi) và F (5,30 g ứng với 0,05 mol Na₂CO₃)."
+  },
+  {
+    "id": "p3_d09_19",
+    "source": "Đề 09 – Câu 19",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Công thức và tính chất của phèn chua",
+    "instruction": "Ghép mỗi nội dung ở Cột A (1–4) với đáp án phù hợp ở Cột B (A–F) về phèn chua.",
+    "table": null,
+    "options": {
+      "A": "KAl(SO₄)₂·12H₂O",
+      "B": "Al³⁺",
+      "C": "15,6 g",
+      "D": "0,10 mol",
+      "E": "7,8 g",
+      "F": "K⁺"
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Công thức hóa học đúng của phèn chua là công thức nào sau đây?",
+        "answer": "A",
+        "hint": "Phèn chua là muối kép sulfate ngậm 12 phân tử nước của K và Al.",
+        "explanation": "Công thức chuẩn của phèn chua là KAl(SO₄)₂·12H₂O (hay K₂SO₄·Al₂(SO₄)₃·24H₂O)."
+      },
+      {
+        "id": 2,
+        "text": "Trong dung dịch nước, ion nào của phèn chua có khả năng thủy phân tạo môi trường acid?",
+        "answer": "B",
+        "hint": "Cation kim loại điện tích cao tạo phức aqua thủy phân sinh H⁺.",
+        "explanation": "Ion Al³⁺ (dạng [Al(OH₂)₆]³⁺) thủy phân sinh ra H⁺ làm dung dịch phèn chua có môi trường acid (pH < 7) và tạo kết tủa keo Al(OH)₃ làm trong nước."
+      },
+      {
+        "id": 3,
+        "text": "Hòa tan hoàn toàn 47,4 g phèn chua KAl(SO₄)₂·12H₂O vào nước. Số mol ion Al³⁺ thu được là bao nhiêu?",
+        "answer": "D",
+        "hint": "Tính phân tử khối M(KAl(SO₄)₂·12H₂O) = 39 + 27 + 2×96 + 12×18 = 474.",
+        "explanation": "n(phèn chua) = 47,4 / 474 = 0,10 mol → n(Al³⁺) = 0,10 mol."
+      },
+      {
+        "id": 4,
+        "text": "Từ dung dịch thu được ở ý 3, nếu cho dung dịch NH₃ dư tác dụng hoàn toàn, khối lượng kết tủa Al(OH)₃ tối đa thu được là bao nhiêu gam?",
+        "answer": "E",
+        "hint": "Kết tủa Al(OH)₃ không tan trong dung dịch NH₃ dư; M(Al(OH)₃) = 78.",
+        "explanation": "n(Al(OH)₃) = n(Al³⁺) = 0,10 mol → m(Al(OH)₃) = 0,10 × 78 = 7,8 g."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu C (15,6 g ứng với 0,2 mol Al(OH)₃) và F (K⁺ là ion trung tính không thủy phân)."
+  },
+  {
+    "id": "p3_d09_20",
+    "source": "Đề 09 – Câu 20",
+    "topic": "amine-protein-polymer",
+    "title": "Khái niệm cơ bản và phân loại polymer",
+    "instruction": "Ghép mỗi câu hỏi ở Cột A (1–4) với định nghĩa hoặc ví dụ đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Phản ứng trùng hợp.",
+      "B": "Hợp chất cao phân tử, có khối lượng phân tử rất lớn do nhiều mắt xích liên kết với nhau.",
+      "C": "Mắt xích polymer.",
+      "D": "Polyethylene (PE).",
+      "E": "Tinh bột.",
+      "F": "Nylon-6,6."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Polymer là gì theo định nghĩa trong chương trình Hóa học 12?",
+        "answer": "B",
+        "hint": "Chú ý từ khóa 'khối lượng phân tử rất lớn' và 'nhiều mắt xích'.",
+        "explanation": "Polymer là những hợp chất có phân tử khối rất lớn do nhiều đơn vị nhỏ (mắt xích) liên kết với nhau tạo nên."
+      },
+      {
+        "id": 2,
+        "text": "Phản ứng hóa học dùng để điều chế polymer từ các phân tử nhỏ giống nhau (kết hợp liên tiếp không tách phân tử nhỏ) được gọi là phản ứng gì?",
+        "answer": "A",
+        "hint": "Phân biệt với phản ứng trùng ngưng có giải phóng H₂O.",
+        "explanation": "Quá trình kết hợp nhiều phân tử nhỏ (monomer) giống nhau hoặc tương tự nhau thành phân tử lớn mà không giải phóng sản phẩm phụ gọi là phản ứng trùng hợp."
+      },
+      {
+        "id": 3,
+        "text": "Đơn vị cấu tạo lặp lại trong mạch polymer được gọi là gì?",
+        "answer": "C",
+        "hint": "Ví dụ –CH₂–CH₂– là đơn vị lặp lại của PE.",
+        "explanation": "Mỗi đơn vị cấu tạo lặp đi lặp lại trong mạch phân tử polymer được gọi là mắt xích polymer."
+      },
+      {
+        "id": 4,
+        "text": "Polymer nào sau đây thuộc loại polymer thiên nhiên?",
+        "answer": "E",
+        "hint": "Chọn polymer có sẵn trong thực vật, không do con người tổng hợp.",
+        "explanation": "Tinh bột là polymer thiên nhiên có trong gạo, ngô, khoai, sắn; còn PE và nylon-6,6 là polymer tổng hợp."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu D (PE) và F (Nylon-6,6) đều là polymer tổng hợp do con người điều chế."
+  }
+]

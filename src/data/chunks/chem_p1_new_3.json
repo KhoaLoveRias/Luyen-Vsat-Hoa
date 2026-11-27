@@ -1,0 +1,458 @@
+[
+  {
+    "id": "p1_new_25",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Tính chất và thủy phân các ester đặc biệt",
+    "context": "Cho hai ester đồng phân có cùng công thức phân tử C₄H₆O₂: vinyl acetate (CH₃COOCH=CH₂) và methyl acrylate (CH₂=CHCOOCH₃).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Cả hai ester đều làm mất màu dung dịch nước bromine ở điều kiện thường.",
+        "answer": "T",
+        "hint": "Cả hai phân tử đều có chứa một liên kết đôi C=C.",
+        "explanation": "Đúng. Cả vinyl acetate và methyl acrylate đều có liên kết đôi C=C nên phản ứng cộng Br₂ dễ dàng."
+      },
+      {
+        "id": "b",
+        "text": "Thủy phân vinyl acetate trong dung dịch NaOH đun nóng thu được muối sodium acetate và ethanol.",
+        "answer": "F",
+        "hint": "Nhóm vinyl –CH=CH₂ gắn với oxygen khi thủy phân không tạo thành alcohol bền.",
+        "explanation": "Sai. CH₃COOCH=CH₂ + NaOH —(t°)→ CH₃COONa + CH₃CHO (ethanal/acetaldehyde), vì alcohol vinyl CH₂=CH–OH kém bền tự đồng phân hóa thành aldehyde."
+      },
+      {
+        "id": "c",
+        "text": "Thủy phân methyl acrylate trong dung dịch NaOH đun nóng thu được sodium acrylate và methanol.",
+        "answer": "T",
+        "hint": "Nhóm –OCH₃ gắn vào C=O cho sản phẩm alcohol CH₃OH bền.",
+        "explanation": "Đúng. CH₂=CHCOOCH₃ + NaOH —(t°)→ CH₂=CHCOONa + CH₃OH."
+      },
+      {
+        "id": "d",
+        "text": "Trong phân tử methyl acrylate, cả ba nguyên tử oxygen đều không còn H linh động nên nhiệt độ sôi thấp hơn carboxylic acid có cùng số nguyên tử C.",
+        "answer": "T",
+        "hint": "Methyl acrylate có 2 nguyên tử oxygen và không tạo được liên kết hydrogen giữa các phân tử ester.",
+        "explanation": "Đúng. Methyl acrylate (chỉ có 2 nguyên tử O trong nhóm ester, không có nhóm –OH) không tạo liên kết hydrogen liên phân tử nên nhiệt độ sôi thấp hơn acid cùng số C (như butyric acid)."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_26",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Chất béo, chỉ số acid béo và hydrogen hóa dầu thực vật",
+    "context": "Dầu thực vật chứa chủ yếu các triglyceride không no (như triolein, trilinolein), còn mỡ động vật chứa nhiều triglyceride no (như tristearin, tripalmitin).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Ở điều kiện thường, triolein ở trạng thái lỏng còn tristearin ở trạng thái rắn.",
+        "answer": "T",
+        "hint": "Gốc hydrocarbon không no có cấu hình cis tạo nếp gấp làm giảm lực Van der Waals giữa các phân tử.",
+        "explanation": "Đúng. Triolein chứa gốc oleate không no nên có nhiệt độ nóng chảy thấp (lỏng ở 25 °C); tristearin chứa gốc no xếp khít nhau nên ở trạng thái rắn."
+      },
+      {
+        "id": "b",
+        "text": "Hydrogen hóa hoàn toàn 1 mol trilinolein (C₃H₅(OCOC₁₇H₃₁)₃) cần tối đa 3 mol H₂ (xúc tác Ni, t°).",
+        "answer": "F",
+        "hint": "Mỗi gốc linoleate C₁₇H₃₁COO– chứa 2 liên kết đôi C=C.",
+        "explanation": "Sai. Mỗi gốc C₁₇H₃₁COO– có 2 liên kết đôi C=C, nên 1 phân tử trilinolein có 3 × 2 = 6 liên kết đôi C=C; hydrogen hóa hoàn toàn 1 mol trilinolein cần 6 mol H₂ để tạo tristearin."
+      },
+      {
+        "id": "c",
+        "text": "Dầu mỡ để lâu trong không khí dễ bị ôi thiu chủ yếu do liên kết đôi C=C trong gốc acid béo không no bị oxi hóa chậm bởi oxygen tạo hợp chất aldehyde, ketone có mùi khó chịu.",
+        "answer": "T",
+        "hint": "Đây là lí do cần bảo quản dầu ăn ở nơi mát, kín khí, tránh ánh sáng.",
+        "explanation": "Đúng. Các liên kết C=C trong chất béo lỏng dễ bị oxi hóa chậm bởi O₂ không khí sinh ra các peroxide rồi phân hủy thành aldehyde và carboxylic acid ngắn mạch gây mùi ôi."
+      },
+      {
+        "id": "d",
+        "text": "Omega-3 và omega-6 là các acid béo bão hòa tốt cho sức khỏe tim mạch.",
+        "answer": "F",
+        "hint": "Số chỉ vị trí liên kết đôi C=C đầu tiên tính từ đầu methyl (–CH₃).",
+        "explanation": "Sai. Omega-3 và omega-6 là các acid béo KHÔNG NO thiết yếu (có liên kết đôi C=C đầu tiên ở vị trí C3 hoặc C6 tính từ đầu methyl)."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_27",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Xà phòng và chất giặt rửa tổng hợp",
+    "context": "Trong sinh hoạt, xà phòng (như sodium stearate C₁₇H₃₅COONa) và chất giặt rửa tổng hợp (như sodium lauryl sulfate CH₃[CH₂]₁₁OSO₃Na) đều được dùng để làm sạch vết bẩn dầu mỡ.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Cấu tạo của phân tử xà phòng và chất giặt rửa tổng hợp đều gồm một đầu ưa nước (nhóm –COO⁻ hoặc –OSO₃⁻) và một đuôi kị nước (mạch hydrocarbon dài).",
+        "answer": "T",
+        "hint": "Cấu trúc lưỡng cực giúp làm giảm sức căng bề mặt nước và phân tán vết dầu mỡ thành hạt micelle.",
+        "explanation": "Đúng. Nhờ có đầu ưa nước gắn với đuôi dài kị nước (ưa dầu mỡ), chúng tạo hạt nhũ tương kéo vết bẩn trôi theo nước."
+      },
+      {
+        "id": "b",
+        "text": "Khi giặt bằng xà phòng trong nước cứng (chứa nhiều Ca²⁺, Mg²⁺), hiệu quả giặt rửa bị giảm và tạo kết tủa bám lên sợi vải.",
+        "answer": "T",
+        "hint": "Cation Ca²⁺, Mg²⁺ tạo muối ít tan với anion RCOO⁻.",
+        "explanation": "Đúng. Ion Ca²⁺ và Mg²⁺ kết hợp với gốc RCOO⁻ của xà phòng tạo kết tủa (RCOO)₂Ca, (RCOO)₂Mg làm giảm bọt và gây ố cứng vải."
+      },
+      {
+        "id": "c",
+        "text": "Chất giặt rửa tổng hợp bị kết tủa hoàn toàn khi dùng với nước cứng giống như xà phòng.",
+        "answer": "F",
+        "hint": "Muối calcium và magnesium của gốc alkyl sulfate hoặc alkylbenzenesulfonate có tan trong nước không?",
+        "explanation": "Sai. Các muối Ca²⁺ và Mg²⁺ của chất giặt rửa tổng hợp đều dễ tan trong nước nên chất giặt rửa tổng hợp vẫn giữ được tác dụng tẩy rửa tốt trong nước cứng."
+      },
+      {
+        "id": "d",
+        "text": "Chất giặt rửa tổng hợp thường khó phân hủy sinh học hơn xà phòng tự nhiên nên sử dụng quá mức có thể gây ô nhiễm nguồn nước.",
+        "answer": "T",
+        "hint": "Đặc biệt các chất giặt rửa có nhánh hydrocarbon hoặc vòng benzene bền với vi sinh vật.",
+        "explanation": "Đúng. Xà phòng từ acid béo tự nhiên mạch thẳng dễ bị vi sinh vật phân hủy sinh học, còn nhiều chất giặt rửa tổng hợp tồn lưu lâu hơn trong môi trường nước."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_28",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Cấu trúc mạch vòng và phản ứng của Glucose – Fructose",
+    "context": "Glucose và fructose là hai đồng phân monosaccharide phổ biến nhất trong tự nhiên có cùng công thức C₆H₁₂O₆.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong dung dịch, dạng vòng α-glucose và β-glucose khác nhau ở cấu hình không gian của nhóm –OH hemiacetal tại nguyên tử carbon số 1.",
+        "answer": "T",
+        "hint": "Carbon số 1 là carbon anomeric sau khi đóng vòng.",
+        "explanation": "Đúng. Nhóm –OH ở vị trí C1 (–OH hemiacetal) hướng xuống (trans với –CH₂OH) ở dạng α-glucose và hướng lên (cis với –CH₂OH) ở dạng β-glucose."
+      },
+      {
+        "id": "b",
+        "text": "Cả glucose và fructose đều hòa tan được Cu(OH)₂ ở nhiệt độ thường tạo dung dịch màu xanh lam.",
+        "answer": "T",
+        "hint": "Cả hai chất đều có nhiều nhóm –OH liền kề.",
+        "explanation": "Đúng. Glucose và fructose đều là polyhydroxy có nhiều nhóm –OH kề nhau nên tạo phức đồng(II) màu xanh lam ở điều kiện thường."
+      },
+      {
+        "id": "c",
+        "text": "Fructose làm mất màu dung dịch nước bromine ở nhiệt độ thường tương tự glucose.",
+        "answer": "F",
+        "hint": "Trong môi trường trung tính/acid nhẹ của nước Br₂, fructose có chuyển hóa thành glucose không?",
+        "explanation": "Sai. Glucose có nhóm –CHO nên khử được nước Br₂ (làm mất màu dung dịch), còn fructose chứa nhóm ketone C=O và trong nước bromine không chuyển hóa sang glucose nên không làm mất màu nước Br₂."
+      },
+      {
+        "id": "d",
+        "text": "Trong môi trường kiềm (như dung dịch NH₃ của thuốc thử Tollens), fructose chuyển hóa cân bằng một phần thành glucose nên vẫn cho phản ứng tráng bạc.",
+        "answer": "T",
+        "hint": "Môi trường OH⁻ xúc tác sự đồng phân hóa enediol giữa fructose và glucose.",
+        "explanation": "Đúng. Trong môi trường kiềm, fructose đồng phân hóa một phần sang glucose có nhóm –CHO nên tham gia phản ứng tráng bạc tạo Ag."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_29",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Disaccharide: Saccharose và Maltose",
+    "context": "Saccharose và maltose đều là disaccharide có công thức phân tử C₁₂H₂₂O₁₁ nhưng cấu trúc liên kết glycoside khác nhau.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phân tử saccharose được cấu tạo từ một đơn vị α-glucose và một đơn vị β-fructose liên kết qua liên kết α-1,2-glycoside.",
+        "answer": "T",
+        "hint": "Liên kết qua cả hai nhóm –OH hemiacetal (C1 của glucose) và hemiketal (C2 của fructose).",
+        "explanation": "Đúng. Vì liên kết trực tiếp qua C1 của α-glucose và C2 của β-fructose nên saccharose không còn nhóm –OH hemiacetal tự do để mở vòng."
+      },
+      {
+        "id": "b",
+        "text": "Cả saccharose và maltose đều tham gia phản ứng với thuốc thử Tollens tạo lớp bạc sáng.",
+        "answer": "F",
+        "hint": "Saccharose có mở vòng tạo nhóm –CHO trong dung dịch không?",
+        "explanation": "Sai. Chỉ maltose còn một nhóm –OH hemiacetal tự do có thể mở vòng thành nhóm –CHO nên tráng bạc được; saccharose không mở vòng nên không tráng bạc."
+      },
+      {
+        "id": "c",
+        "text": "Thủy phân hoàn toàn saccharose trong môi trường acid thu được hỗn hợp gồm glucose và fructose; còn thủy phân hoàn toàn maltose chỉ thu được glucose.",
+        "answer": "T",
+        "hint": "Maltose được tạo bởi 2 đơn vị α-glucose.",
+        "explanation": "Đúng. C₁₂H₂₂O₁₁ (saccharose) + H₂O —(H⁺, t°)→ glucose + fructose; còn maltose thủy phân cho 2 phân tử glucose."
+      },
+      {
+        "id": "d",
+        "text": "Cả hai dung dịch saccharose và maltose đều hòa tan được Cu(OH)₂ ở nhiệt độ thường tạo dung dịch xanh lam.",
+        "answer": "T",
+        "hint": "Cả hai disaccharide đều có nhiều nhóm –OH kề nhau.",
+        "explanation": "Đúng. Nhờ có các nhóm –OH liền kề trên vòng đường, cả hai đều hòa tan Cu(OH)₂ tạo phức màu xanh lam."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_30",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Polysaccharide: Tinh bột và Cellulose",
+    "context": "Tinh bột và cellulose đều thuộc nhóm polysaccharide có công thức chung (C₆H₁₀O₅)ₙ nhưng có cấu trúc mạch và tính chất rất khác nhau.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Amylose có mạch không phân nhánh xoắn lò xo nhờ các đơn vị α-glucose liên kết α-1,4-glycoside; còn amylopectin có mạch phân nhánh nhờ có thêm liên kết α-1,6-glycoside.",
+        "answer": "T",
+        "hint": "Hai thành phần của tinh bột đều tạo từ các gốc α-glucose.",
+        "explanation": "Đúng. Amylose xoắn lò xo dễ bắt giữ phân tử I₂ tạo phức màu xanh tím; amylopectin có nhánh α-1,6-glycoside chiếm khoảng 70–80% tinh bột."
+      },
+      {
+        "id": "b",
+        "text": "Phân tử cellulose được cấu tạo từ các đơn vị β-glucose nối với nhau qua liên kết β-1,4-glycoside tạo mạch thẳng không phân nhánh rất bền chắc.",
+        "answer": "T",
+        "hint": "Các mạch cellulose xếp song song tạo nhiều liên kết hydrogen giữa các mạch.",
+        "explanation": "Đúng. Cấu trúc mạch thẳng kéo dài của các gốc β-glucose cùng mạng lưới liên kết hydrogen giúp sợi cellulose rất bền cơ học."
+      },
+      {
+        "id": "c",
+        "text": "Cả tinh bột và cellulose đều tác dụng với dung dịch I₂ tạo hợp chất có màu xanh tím.",
+        "answer": "F",
+        "hint": "Chỉ mạch xoắn của amylose trong tinh bột mới hấp phụ được I₂ vào lòng xoắn.",
+        "explanation": "Sai. Chỉ tinh bột (do có cấu trúc xoắn của amylose) mới cho màu xanh tím đặc trưng với I₂; cellulose mạch thẳng không có phản ứng này."
+      },
+      {
+        "id": "d",
+        "text": "Cho cellulose phản ứng hoàn toàn với hỗn hợp HNO₃ đặc / H₂SO₄ đặc thu được cellulose trinitrate dùng làm thuốc súng không khói.",
+        "answer": "T",
+        "hint": "Mỗi mắt xích C₆H₇O₂(OH)₃ có 3 nhóm –OH phản ứng với 3HNO₃.",
+        "explanation": "Đúng. [C₆H₇O₂(OH)₃]ₙ + 3nHNO₃ —(H₂SO₄ đặc, t°)→ [C₆H₇O₂(ONO₂)₃]ₙ + 3nH₂O."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_31",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Phân loại, danh pháp và tính chất của Amine",
+    "context": "Cho ba amine có công thức: CH₃NH₂ (X), CH₃NHCH₃ (Y) và (CH₃)₃N (Z).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Cả ba chất X, Y, Z đều là amine no, đơn chức, mạch hở và ở trạng thái khí ở điều kiện thường.",
+        "answer": "T",
+        "hint": "Bốn amine nhỏ nhất (methylamine, dimethylamine, trimethylamine, ethylamine) đều là chất khí mùi khai.",
+        "explanation": "Đúng. X, Y, Z có phân tử khối nhỏ (31, 45, 59) nên đều là chất khí có mùi khai khó chịu và tan rất tốt trong nước ở điều kiện thường."
+      },
+      {
+        "id": "b",
+        "text": "Bậc amine của X, Y, Z lần lượt là bậc I, bậc II và bậc III.",
+        "answer": "T",
+        "hint": "Bậc amine bằng số nguyên tử H trong phân tử NH₃ đã được thay thế bởi gốc hydrocarbon.",
+        "explanation": "Đúng. CH₃NH₂ thay 1 H (bậc I), (CH₃)₂NH thay 2 H (bậc II), (CH₃)₃N thay 3 H (bậc III)."
+      },
+      {
+        "id": "c",
+        "text": "Trong phân tử trimethylamine Z không tạo được liên kết hydrogen giữa các phân tử Z với nhau nên nhiệt độ sôi của Z thấp hơn Y.",
+        "answer": "T",
+        "hint": "Z không còn nguyên tử H nào gắn trực tiếp vào nguyên tử N.",
+        "explanation": "Đúng. Z là amine bậc III không có liên kết N–H nên không tạo được liên kết hydrogen liên phân tử, dẫn đến nhiệt độ sôi thấp hơn đồng phân bậc II (Y) và bậc I."
+      },
+      {
+        "id": "d",
+        "text": "Cả ba chất X, Y, Z đều phản ứng với nitrous acid (HNO₂) ở nhiệt độ thấp giải phóng khí N₂.",
+        "answer": "F",
+        "hint": "Chỉ amine bậc I mạch hở (R–NH₂) mới phản ứng với HNO₂ giải phóng N₂.",
+        "explanation": "Sai. Chỉ amine bậc I (X: CH₃NH₂) phản ứng với HNO₂ (tạo từ NaNO₂ + HCl) giải phóng khí N₂ và methanol; amine bậc II và III không giải phóng N₂."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_32",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Tính chất lưỡng tính và điện di của Amino acid",
+    "context": "Cho ba α-amino acid quen thuộc: glycine (Gly: H₂N–CH₂–COOH, pI ≈ 6,0), glutamic acid (Glu: HOOC–CH₂–CH₂–CH(NH₂)–COOH, pI ≈ 3,2) và lysine (Lys: H₂N–[CH₂]₄–CH(NH₂)–COOH, pI ≈ 9,7).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Ở trạng thái rắn, các amino acid tồn tại chủ yếu dưới dạng ion lưỡng cực (ví dụ H₃N⁺–CH₂–COO⁻) nên có nhiệt độ nóng chảy khá cao và dễ tan trong nước.",
+        "answer": "T",
+        "hint": "Proton H⁺ chuyển từ nhóm –COOH sang nhóm –NH₂.",
+        "explanation": "Đúng. Dạng ion lưỡng cực hút tĩnh điện mạnh giữa các phân tử làm amino acid là chất rắn kết tinh, nhiệt độ nóng chảy cao và tan tốt trong nước."
+      },
+      {
+        "id": "b",
+        "text": "Dung dịch glutamic acid làm quỳ tím hóa xanh, còn dung dịch lysine làm quỳ tím hóa đỏ.",
+        "answer": "F",
+        "hint": "Đếm số nhóm –NH₂ và nhóm –COOH trong phân tử Glu và Lys.",
+        "explanation": "Sai ngược chiều. Glu có 2 nhóm –COOH và 1 nhóm –NH₂ nên có môi trường acid làm quỳ tím hóa đỏ; Lys có 2 nhóm –NH₂ và 1 nhóm –COOH nên làm quỳ tím hóa xanh."
+      },
+      {
+        "id": "c",
+        "text": "Khi đặt hỗn hợp gồm Gly, Glu và Lys vào thiết bị điện di ở môi trường đệm có pH = 6,0: Glu di chuyển về cực dương (+), Lys di chuyển về cực âm (−), còn Gly hầu như đứng yên.",
+        "answer": "T",
+        "hint": "So sánh pH môi trường (6,0) với điểm đẳng điện pI của từng chất.",
+        "explanation": "Đúng. Ở pH = 6,0: pH ≈ pI(Gly) nên Gly tồn tại dạng ion lưỡng cực trung hòa điện (không dịch chuyển); pH > pI(Glu) nên Glu nhường H⁺ thành anion dịch chuyển về cực dương (+); pH < pI(Lys) nên Lys nhận H⁺ thành cation dịch chuyển về cực âm (−)."
+      },
+      {
+        "id": "d",
+        "text": "Cả Gly, Glu và Lys đều vừa tác dụng được với dung dịch HCl, vừa tác dụng được với dung dịch NaOH.",
+        "answer": "T",
+        "hint": "Mỗi amino acid đều có đồng thời nhóm –NH₂ (base) và nhóm –COOH (acid).",
+        "explanation": "Đúng. Các amino acid là hợp chất lưỡng tính nên phản ứng được với cả acid mạnh và base mạnh."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_33",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Thủy phân peptide và tính chất của protein",
+    "context": "Cho tetrapeptide mạch hở X có cấu tạo Ala–Gly–Val–Ala (biết M(Gly) = 75, M(Ala) = 89, M(Val) = 117).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Thủy phân không hoàn toàn tetrapeptide X có thể thu được tối đa 3 loại dipeptide khác nhau.",
+        "answer": "T",
+        "hint": "Cắt mạch 4 mắt xích Ala–Gly–Val–Ala thành các cặp 2 mắt xích kề nhau theo chiều N → C.",
+        "explanation": "Đúng. Các dipeptide có thể thu được gồm: Ala–Gly, Gly–Val và Val–Ala (3 loại dipeptide khác nhau)."
+      },
+      {
+        "id": "b",
+        "text": "Phân tử khối của tetrapeptide X bằng 316.",
+        "answer": "T",
+        "hint": "M(X) = 89 + 75 + 117 + 89 − 3 × 18.",
+        "explanation": "Đúng. M(Ala–Gly–Val–Ala) = 370 − 54 = 316."
+      },
+      {
+        "id": "c",
+        "text": "Thủy phân hoàn toàn 0,1 mol X trong dung dịch HCl dư cần dùng tối đa 0,3 mol HCl.",
+        "answer": "F",
+        "hint": "Mỗi mắt xích amino acid sau thủy phân có 1 nhóm –NH₂ sẽ kết hợp với 1 HCl.",
+        "explanation": "Sai. 1 mol tetrapeptide thủy phân hoàn toàn trong HCl dư cộng thêm 3 mol H₂O và cần 4 mol HCl để tạo 4 mol muối amino acid hydrochloride; do đó 0,1 mol X cần 0,4 mol HCl."
+      },
+      {
+        "id": "d",
+        "text": "Nhỏ dung dịch HNO₃ đặc vào ống nghiệm chứa lòng trắng trứng (albumin) thấy xuất hiện kết tủa màu vàng.",
+        "answer": "T",
+        "hint": "Phản ứng màu đặc trưng giữa HNO₃ đặc với các gốc α-amino acid chứa vòng thơm trong protein.",
+        "explanation": "Đúng. Albumin bị đông tụ bởi HNO₃ đặc và có phản ứng nitro hóa vòng thơm tạo kết tủa màu vàng đặc trưng."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_34",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Chất dẻo và mã số tái chế nhựa",
+    "context": "Các loại nhựa nhiệt dẻo phổ biến như PE, PP, PVC, PS và PET được sử dụng rộng rãi trong bao bì, xây dựng và gia dụng, thường có kí hiệu phân loại tái chế từ 1 đến 6.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nhựa PET (poly(ethylene terephthalate)) được điều chế từ phản ứng trùng ngưng giữa ethylene glycol và terephthalic acid.",
+        "answer": "T",
+        "hint": "PET thuộc nhóm polyester dùng làm chai nước khoáng và sợi dệt.",
+        "explanation": "Đúng. Trùng ngưng HO–CH₂–CH₂–OH với p-HOOC–C₆H₄–COOH tạo nhựa PET (kí hiệu số 1)."
+      },
+      {
+        "id": "b",
+        "text": "Poly(vinyl chloride) (PVC) được điều chế bằng phản ứng trùng hợp vinyl chloride (CH₂=CHCl).",
+        "answer": "T",
+        "hint": "Phản ứng nCH₂=CHCl —(t°, p, xt)→ (–CH₂–CHCl–)ₙ.",
+        "explanation": "Đúng. PVC được tổng hợp từ phản ứng trùng hợp vinyl chloride."
+      },
+      {
+        "id": "c",
+        "text": "Polypropylene (PP) có cấu tạo mắt xích là –CH₂–CH₂–CH₂–.",
+        "answer": "F",
+        "hint": "Propene là CH₂=CH–CH₃; trùng hợp chỉ mở liên kết đôi C=C.",
+        "explanation": "Sai. Trùng hợp propene tạo mạch chính gồm 2 carbon và nhóm –CH₃ rẽ nhánh: (–CH₂–CH(CH₃)–)ₙ."
+      },
+      {
+        "id": "d",
+        "text": "Thủy tinh hữu cơ (PMMA) và nhựa polypropylene (PP) đều là polymer được điều chế bằng phản ứng trùng hợp.",
+        "answer": "T",
+        "hint": "Kiểm tra monomer của PMMA (methyl methacrylate) và PP (propene).",
+        "explanation": "Đúng. Cả hai monomer đều chứa liên kết đôi C=C tham gia phản ứng trùng hợp cộng."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_35",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Tơ hóa học, cao su thiên nhiên và cao su tổng hợp",
+    "context": "Tơ sợi và cao su là hai nhóm vật liệu polymer có ý nghĩa chiến lược trong công nghiệp dệt may và chế tạo lốp xe.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tơ nylon-6,6 và tơ capron đều thuộc loại tơ polyamide vì có chứa nhóm –CO–NH– trong mạch polymer.",
+        "answer": "T",
+        "hint": "Nhóm –CO–NH– là liên kết amide.",
+        "explanation": "Đúng. Nylon-6,6 (từ hexamethylenediamine + adipic acid) và tơ capron (từ caprolactam) đều chứa nhiều nhóm amide –CO–NH– nên kém bền trong môi trường kiềm và acid mạnh."
+      },
+      {
+        "id": "b",
+        "text": "Tơ nitron (olon) dùng để dệt vải ấm được tổng hợp bằng phản ứng trùng hợp vinyl cyanide (acrylonitrile, CH₂=CH–CN).",
+        "answer": "T",
+        "hint": "Cấu tạo polyacrylonitrile: (–CH₂–CH(CN)–)ₙ.",
+        "explanation": "Đúng. Trùng hợp acrylonitrile tạo tơ nitron (tơ olon) bền nhiệt, giữ nhiệt tốt."
+      },
+      {
+        "id": "c",
+        "text": "Quá trình lưu hóa cao su thiên nhiên sử dụng sulfur để cắt ngắn mạch polyisoprene giúp cao su mềm dẻo hơn.",
+        "answer": "F",
+        "hint": "Lưu hóa tạo cầu nối disulfide –S–S– nối ngang giữa các mạch polymer.",
+        "explanation": "Sai. Lưu hóa cao su tạo các cầu nối –S–S– khâu mạch các chuỗi polyisoprene thành mạng lưới không gian, làm cao su tăng tính đàn hồi, chịu nhiệt và bền cơ học hơn."
+      },
+      {
+        "id": "d",
+        "text": "Cao su buna-S được điều chế bằng phản ứng đồng trùng hợp giữa buta-1,3-diene và styrene.",
+        "answer": "T",
+        "hint": "Chữ 'S' trong buna-S viết tắt từ styrene.",
+        "explanation": "Đúng. Đồng trùng hợp CH₂=CH–CH=CH₂ và C₆H₅–CH=CH₂ (xúc tác Na) thu được cao su buna-S có độ bền cao dùng làm lốp ô tô."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_36",
+    "source": "Biên soạn mới",
+    "topic": "amine-protein-polymer",
+    "title": "Keo dán tổng hợp và sự thủy phân polymer",
+    "context": "Trong công nghiệp và đời sống, nhiều polymer được dùng làm keo dán (như keo dán epoxy, keo poly(urea-formaldehyde), nhựa vá săm) hoặc chịu tác dụng của môi trường hóa chất.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Keo dán poly(urea-formaldehyde) được điều chế từ phản ứng trùng ngưng giữa urea ((NH₂)₂CO) và formaldehyde (HCHO).",
+        "answer": "T",
+        "hint": "Phản ứng tương tự trùng ngưng phenol – formaldehyde nhưng thay phenol bằng urea.",
+        "explanation": "Đúng. Urea và formaldehyde tham gia phản ứng trùng ngưng tạo nhựa keo dán gỗ poly(urea-formaldehyde)."
+      },
+      {
+        "id": "b",
+        "text": "Tơ tằm, len lông cừu và tơ nylon-6,6 đều không nên giặt bằng xà phòng có độ kiềm quá cao hoặc ngâm trong nước nóng lâu.",
+        "answer": "T",
+        "hint": "Protein (tơ tằm, len) và polyamide (nylon-6,6) đều có liên kết –CO–NH–.",
+        "explanation": "Đúng. Các liên kết peptide/amide –CO–NH– bị thủy phân trong môi trường kiềm mạnh hoặc acid mạnh làm mục sợi vải."
+      },
+      {
+        "id": "c",
+        "text": "Nhựa vá săm xe thường là dung dịch cao su thiên nhiên hòa tan trong dung môi hữu cơ (như xăng, toluene).",
+        "answer": "T",
+        "hint": "Khi dung môi bay hơi, lớp cao su kết dính chặt bề mặt cao su của săm xe.",
+        "explanation": "Đúng. Nhựa vá săm là dung dịch keo của cao su hòa tan trong dung môi hữu cơ dễ bay hơi."
+      },
+      {
+        "id": "d",
+        "text": "Ống nhựa PVC chịu kiềm rất kém vì bị thủy phân đứt mạch ngay trong dung dịch NaOH loãng ở nhiệt độ thường.",
+        "answer": "F",
+        "hint": "Mạch chính của PVC toàn các liên kết C–C bền vững.",
+        "explanation": "Sai. Mạch carbon –CH₂–CHCl– của PVC khá trơ với dung dịch acid, kiềm loãng ở điều kiện thường (chỉ các polymer có nhóm ester hoặc amide như PET, nylon mới dễ bị thủy phân mạch)."
+      }
+    ]
+  }
+]

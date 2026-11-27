@@ -1,0 +1,472 @@
+[
+  {
+    "id": "p3_new_31",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Dãy thế điện cực chuẩn và dự đoán chiều phản ứng",
+    "instruction": "Ghép mỗi cặp hoặc phản ứng ở Cột A (1–4) với nhận định đúng ở Cột B (A–F) dựa vào thế điện cực chuẩn: E°(Zn²⁺/Zn) = −0,76 V; E°(Fe²⁺/Fe) = −0,44 V; E°(Cu²⁺/Cu) = +0,34 V; E°(Fe³⁺/Fe²⁺) = +0,77 V; E°(Ag⁺/Ag) = +0,80 V.",
+    "table": null,
+    "options": {
+      "A": "Zn + Cu²⁺ → Zn²⁺ + Cu (vì Zn có tính khử mạnh hơn Cu).",
+      "B": "Cu + 2Fe³⁺ → Cu²⁺ + 2Fe²⁺ (vì E°(Fe³⁺/Fe²⁺) > E°(Cu²⁺/Cu)).",
+      "C": "Fe²⁺ + Ag⁺ → Fe³⁺ + Ag↓ (vì E°(Ag⁺/Ag) > E°(Fe³⁺/Fe²⁺)).",
+      "D": "Không phản ứng ở điều kiện chuẩn (vì E°(Cu²⁺/Cu) > E°(Fe²⁺/Fe)).",
+      "E": "2Ag + Cu²⁺ → 2Ag⁺ + Cu.",
+      "F": "Cu + Fe²⁺ → Cu²⁺ + Fe."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Nhúng thanh kẽm vào dung dịch CuSO₄",
+        "answer": "A",
+        "hint": "E°(Zn²⁺/Zn) < E°(Cu²⁺/Cu) nên Zn đẩy được Cu²⁺ ra khỏi dung dịch.",
+        "explanation": "Vì E°(Zn²⁺/Zn) = −0,76 V < E°(Cu²⁺/Cu) = +0,34 V nên Zn khử được Cu²⁺ thành Cu kim loại."
+      },
+      {
+        "id": 2,
+        "text": "Cho bột đồng dư vào dung dịch FeCl₃",
+        "answer": "B",
+        "hint": "Cặp Fe³⁺/Fe²⁺ (+0,77 V) đứng sau cặp Cu²⁺/Cu (+0,34 V).",
+        "explanation": "Ion Fe³⁺ có tính oxi hóa mạnh hơn Cu²⁺ nên oxi hóa được Cu theo phương trình Cu + 2Fe³⁺ → Cu²⁺ + 2Fe²⁺."
+      },
+      {
+        "id": 3,
+        "text": "Nhỏ dung dịch AgNO₃ vào dung dịch Fe(NO₃)₂",
+        "answer": "C",
+        "hint": "Cặp Ag⁺/Ag (+0,80 V) cao hơn cặp Fe³⁺/Fe²⁺ (+0,77 V).",
+        "explanation": "Ion Ag⁺ oxi hóa Fe²⁺ lên Fe³⁺ và tạo kết tủa kim loại Ag."
+      },
+      {
+        "id": 4,
+        "text": "Cho lá đồng nguyên chất vào dung dịch FeSO₄ ở 25 °C",
+        "answer": "D",
+        "hint": "Kim loại Cu yếu hơn Fe không đẩy được Fe²⁺.",
+        "explanation": "Vì E°(Cu²⁺/Cu) > E°(Fe²⁺/Fe) nên Cu không khử được ion Fe²⁺."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E và F đều là các phản ứng viết ngược quy tắc alpha (không tự diễn biến ở điều kiện chuẩn)."
+  },
+  {
+    "id": "p3_new_32",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Cấu tạo và cơ chế hoạt động của Pin Galvani",
+    "instruction": "Ghép mỗi bộ phận hoặc đại lượng của Pin Galvani Zn – Cu ở Cột A (1–4) với vai trò đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Điện cực âm (anode), nơi xảy ra quá trình oxi hóa Zn → Zn²⁺ + 2e.",
+      "B": "Điện cực dương (cathode), nơi xảy ra quá trình khử Cu²⁺ + 2e → Cu.",
+      "C": "Khép kín mạch điện và trung hòa điện tích hai dung dịch bằng dòng ion di chuyển.",
+      "D": "E°(pin) = E°(cathode) − E°(anode) = +0,34 − (−0,76) = 1,10 V.",
+      "E": "Nơi xảy ra quá trình khử Zn²⁺ + 2e → Zn.",
+      "F": "Dẫn electron từ cực dương sang cực âm qua dung dịch."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Vai trò của thanh kẽm (Zn) trong pin Zn – Cu",
+        "answer": "A",
+        "hint": "Kim loại hoạt động mạnh hơn bị oxi hóa ở cực âm.",
+        "explanation": "Thanh Zn đóng vai trò anode (cực âm), bị oxi hóa nhường electron đi ra mạch ngoài."
+      },
+      {
+        "id": 2,
+        "text": "Vai trò của thanh đồng (Cu) trong pin Zn – Cu",
+        "answer": "B",
+        "hint": "Kim loại kém hoạt động hơn làm cực dương, tiếp nhận electron khử Cu²⁺.",
+        "explanation": "Thanh Cu đóng vai trò cathode (cực dương), tại bề mặt diễn ra sự khử ion Cu²⁺ thành Cu bám vào điện cực."
+      },
+      {
+        "id": 3,
+        "text": "Chức năng của cầu muối (chứa dung dịch KCl hoặc KNO₃ bão hòa)",
+        "answer": "C",
+        "hint": "Cầu muối không dẫn electron mà cho các cation và anion di chuyển qua lại giữa hai cốc.",
+        "explanation": "Cầu muối giúp trung hòa điện tích dương/âm dư thừa ở mỗi bán pin và khép kín mạch điện."
+      },
+      {
+        "id": 4,
+        "text": "Suất điện động chuẩn của pin Galvani Zn – Cu",
+        "answer": "D",
+        "hint": "Hiệu thế giữa cathode và anode ở nồng độ 1 M, 25 °C.",
+        "explanation": "E°(pin) = E°(Cu²⁺/Cu) − E°(Zn²⁺/Zn) = 0,34 − (−0,76) = 1,10 V."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (ngược quá trình ở cực Zn) và F (electron chỉ chạy qua dây dẫn kim loại ngoài từ anode sang cathode, không đi trong dung dịch)."
+  },
+  {
+    "id": "p3_new_33",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Thứ tự và sản phẩm Điện phân dung dịch – nóng chảy",
+    "instruction": "Ghép mỗi quá trình điện phân (điện cực trơ) ở Cột A (1–4) với sản phẩm thu được ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Kim loại Na ở cathode và khí Cl₂ ở anode.",
+      "B": "Kim loại Cu ở cathode và khí O₂ (kèm dung dịch H₂SO₄) ở anode.",
+      "C": "Khí H₂ (kèm NaOH) ở cathode và khí Cl₂ ở anode.",
+      "D": "Kim loại Ag ở cathode và khí O₂ (kèm HNO₃) ở anode.",
+      "E": "Kim loại Na ở cathode và khí O₂ ở anode khi điện phân dung dịch NaCl.",
+      "F": "Khí H₂ ở cathode và khí SO₂ ở anode khi điện phân dung dịch CuSO₄."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Điện phân nóng chảy muối NaCl",
+        "answer": "A",
+        "hint": "Không có nước tham gia điện phân.",
+        "explanation": "2NaCl —(đpnc)→ 2Na + Cl₂↑."
+      },
+      {
+        "id": 2,
+        "text": "Điện phân dung dịch NaCl bão hòa có màng ngăn xốp",
+        "answer": "C",
+        "hint": "Nước bị khử ở cathode tạo H₂ + OH⁻ thay cho Na⁺; Cl⁻ bị oxi hóa ở anode.",
+        "explanation": "2NaCl + 2H₂O —(đpdd, mn)→ 2NaOH + H₂↑ + Cl₂↑."
+      },
+      {
+        "id": 3,
+        "text": "Điện phân dung dịch CuSO₄ (giai đoạn Cu²⁺ chưa hết)",
+        "answer": "B",
+        "hint": "Cu²⁺ bị khử ở cathode; H₂O bị oxi hóa ở anode tạo O₂ và H⁺.",
+        "explanation": "2CuSO₄ + 2H₂O —(đpdd)→ 2Cu + O₂↑ + 2H₂SO₄."
+      },
+      {
+        "id": 4,
+        "text": "Điện phân dung dịch AgNO₃",
+        "answer": "D",
+        "hint": "Ag⁺ bị khử ở cathode; NO₃⁻ không bị oxi hóa nên H₂O bị oxi hóa ở anode.",
+        "explanation": "4AgNO₃ + 2H₂O —(đpdd)→ 4Ag + O₂↑ + 4HNO₃."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (Na⁺ không điện phân trong dung dịch nước) và F (SO₄²⁻ không bị oxi hóa thành SO₂ trong dung dịch) đều sai thứ tự điện phân."
+  },
+  {
+    "id": "p3_new_34",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Phương pháp điều chế và tách kim loại từ quặng",
+    "instruction": "Ghép mỗi kim loại cần điều chế ở Cột A (1–4) với phương pháp công nghiệp phù hợp ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Điện phân nóng chảy muối chloride (MgCl₂).",
+      "B": "Điện phân nóng chảy oxide (Al₂O₃ hòa tan trong cryolite).",
+      "C": "Nhiệt luyện bằng khí CO khử quặng oxide ở nhiệt độ cao.",
+      "D": "Thủy luyện (hòa tan quặng đồng rồi dùng Fe đẩy Cu²⁺) hoặc điện phân dung dịch CuSO₄.",
+      "E": "Dùng khí H₂ khử Na₂O ở nhiệt độ cao.",
+      "F": "Điện phân dung dịch AlCl₃."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Sản xuất kim loại Magnesium (Mg)",
+        "answer": "A",
+        "hint": "Mg là kim loại kiềm thổ hoạt động mạnh, điều chế bằng điện phân nóng chảy muối halide.",
+        "explanation": "MgCl₂ —(đpnc)→ Mg + Cl₂↑."
+      },
+      {
+        "id": 2,
+        "text": "Sản xuất kim loại Nhôm (Al) từ quặng bauxite",
+        "answer": "B",
+        "hint": "Dùng Al₂O₃ nóng chảy với cryolite Na₃AlF₆ để hạ nhiệt độ nóng chảy.",
+        "explanation": "2Al₂O₃ —(đpnc, cryolite)→ 4Al + 3O₂↑."
+      },
+      {
+        "id": 3,
+        "text": "Sản xuất Sắt (gang) từ quặng hematit Fe₂O₃",
+        "answer": "C",
+        "hint": "Phương pháp luyện kim trong lò cao.",
+        "explanation": "Dùng khí CO sinh ra từ than cốc khử Fe₂O₃ ở nhiệt độ cao trong lò cao."
+      },
+      {
+        "id": 4,
+        "text": "Tách Đồng (Cu) từ quặng nghèo hoặc làm sạch đồng thô",
+        "answer": "D",
+        "hint": "Kim loại trung bình – yếu có thể dùng thủy luyện hoặc điện phân dung dịch.",
+        "explanation": "Đồng được tách bằng thủy luyện (Fe đẩy Cu²⁺) hoặc tinh luyện bằng điện phân dung dịch CuSO₄."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (H₂ không khử được Na₂O) và F (điện phân dung dịch AlCl₃ không tạo Al kim loại ở cathode)."
+  },
+  {
+    "id": "p3_new_35",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Phân biệt Ăn mòn hóa học và Ăn mòn điện hóa học",
+    "instruction": "Ghép mỗi hiện tượng ở Cột A (1–4) với bản chất ăn mòn tương ứng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Ăn mòn hóa học (electron chuyển trực tiếp từ kim loại sang chất oxi hóa, không sinh dòng điện).",
+      "B": "Ăn mòn điện hóa học (Fe làm anode bị ăn mòn nhanh, C làm cathode).",
+      "C": "Ăn mòn điện hóa học (Zn làm anode hy sinh bảo vệ bề mặt Fe).",
+      "D": "Ăn mòn điện hóa học (Fe làm anode bị gỉ nhanh hơn ở lớp tiếp xúc khi lớp mạ Sn bị trầy xước).",
+      "E": "Ăn mòn hóa học xảy ra ở 0 °C không cần chất oxi hóa.",
+      "F": "Vật liệu tự tái tạo thành kim loại ban đầu."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Thanh sắt ở gần lò đốt tiếp xúc trực tiếp với hơi nước nóng và khí oxygen khô ở nhiệt độ cao",
+        "answer": "A",
+        "hint": "Không có dung dịch chất điện li và không phát sinh dòng electron qua vật dẫn thứ hai.",
+        "explanation": "Kim loại phản ứng hóa học trực tiếp với khí O₂, hơi nước ở nhiệt độ cao là ăn mòn hóa học."
+      },
+      {
+        "id": 2,
+        "text": "Cửa sắt hoặc miếng gang (hợp kim Fe–C) để lâu ngoài trời mưa ẩm bị gỉ sét nhanh chóng",
+        "answer": "B",
+        "hint": "Hợp kim Fe–C tiếp xúc nước mưa chứa khí hòa tan tạo vô số pin điện hóa nhỏ.",
+        "explanation": "Fe và C tiếp xúc trực tiếp trong môi trường điện li ẩm gây ăn mòn điện hóa, trong đó Fe (anode) bị oxi hóa."
+      },
+      {
+        "id": 3,
+        "text": "Tôn mạ kẽm (sắt tráng kẽm) khi bị xước sâu để lộ lớp sắt trong không khí ẩm",
+        "answer": "C",
+        "hint": "Zn có tính khử mạnh hơn Fe nên đóng vai trò anode.",
+        "explanation": "Hình thành pin Zn–Fe; kẽm bị ăn mòn điện hóa trước, giúp sắt không bị gỉ."
+      },
+      {
+        "id": 4,
+        "text": "Sắt tây (sắt tráng thiếc Sn) khi bị trầy xước sâu đến lớp sắt bên trong trong môi trường ẩm",
+        "answer": "D",
+        "hint": "Fe hoạt động mạnh hơn Sn (E°(Fe²⁺/Fe) = −0,44 V < E°(Sn²⁺/Sn) = −0,14 V).",
+        "explanation": "Khi lớp Sn bị trầy, hình thành pin Fe–Sn trong đó Fe là anode nên sắt bị ăn mòn điện hóa rất nhanh."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E và F không đúng với quy luật nhiệt động và điện hóa học."
+  },
+  {
+    "id": "p3_new_36",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Thành phần và ứng dụng của các Hợp kim thông dụng",
+    "instruction": "Ghép mỗi hợp kim ở Cột A (1–4) với thành phần và ứng dụng đặc trưng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Hợp kim nền Al (chứa Cu, Mg, Mn) — nhẹ và bền, dùng chế tạo vỏ máy bay, tàu vũ trụ.",
+      "B": "Hợp kim Fe với Cr, Ni và ít C — chống gỉ tốt, dùng làm dụng cụ y tế, đồ gia dụng.",
+      "C": "Hợp kim Fe chứa 2–5% carbon — cứng, giòn, đúc bệ máy và đường ống.",
+      "D": "Hợp kim nền Cu chứa Zn (đồng thau) hoặc Sn (đồng thanh) — đúc tượng, chi tiết máy, nhạc cụ.",
+      "E": "Hợp kim của Hg với kim loại kiềm dùng làm dây tóc bóng đèn.",
+      "F": "Hợp kim chứa 95% lưu huỳnh dùng làm đường ray."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Hợp kim Duralumin",
+        "answer": "A",
+        "hint": "Nhẹ như nhôm nhưng cứng hơn nhôm nguyên chất nhiều lần.",
+        "explanation": "Duralumin là hợp kim của Al với Cu, Mg, Mn chuyên dùng trong ngành hàng không."
+      },
+      {
+        "id": 2,
+        "text": "Thép không gỉ (Inox)",
+        "answer": "B",
+        "hint": "Chứa thêm Cr và Ni tạo màng bảo vệ chống ăn mòn.",
+        "explanation": "Inox chứa Fe, C (< 2%), Cr (≥ 10,5%), Ni rất bền với ăn mòn, dùng trong y tế và gia dụng."
+      },
+      {
+        "id": 3,
+        "text": "Gang xám / Gang trắng",
+        "answer": "C",
+        "hint": "Hàm lượng carbon 2–5%, nhiệt độ nóng chảy thấp hơn thép nên dễ đúc.",
+        "explanation": "Gang là hợp kim Fe–C (2–5% C), giòn hơn thép nhưng đúc khuôn rất tốt."
+      },
+      {
+        "id": 4,
+        "text": "Đồng thau (Brass) và Đồng thanh (Bronze)",
+        "answer": "D",
+        "hint": "Nền đồng pha kẽm hoặc thiếc có màu vàng đẹp và chống mài mòn.",
+        "explanation": "Hợp kim Cu–Zn (đồng thau) và Cu–Sn (đồng thanh) có màu đẹp, dễ đúc, dùng làm chuông, tượng, van nước."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (dây tóc bóng đèn làm bằng tungsten W nguyên chất) và F (không có hợp kim nào chứa 95% S)."
+  },
+  {
+    "id": "p3_new_37",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Hợp chất quan trọng của Kim loại kiềm (Nhóm IA)",
+    "instruction": "Ghép mỗi hợp chất nhóm IA ở Cột A (1–4) với tính chất và ứng dụng đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Xút ăn da (NaOH) — chất rắn hút ẩm mạnh, dùng sản xuất xà phòng, giấy, tinh chế quặng bauxite.",
+      "B": "Soda (Na₂CO₃) — dung dịch có môi trường kiềm, dùng nấu thủy tinh, làm mềm nước cứng.",
+      "C": "Baking soda (NaHCO₃) — kém bền nhiệt, dùng làm bột nở, thuốc giảm đau dạ dày, bình chữa cháy.",
+      "D": "Potassium nitrate (KNO₃) — cung cấp đồng thời cả đạm và kali, dùng làm phân bón và thuốc nổ đen.",
+      "E": "Sodium chloride (NaCl) — chất kết tủa trắng không tan trong nước.",
+      "F": "Lithium hydroxide — acid mạnh ăn mòn thủy tinh."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Sodium hydroxide (NaOH)",
+        "answer": "A",
+        "hint": "Base mạnh, công nghiệp hóa chất xút – clo.",
+        "explanation": "NaOH (xút ăn da) có tính kiềm mạnh, ứng dụng rộng rãi trong công nghiệp xà phòng, nhôm và giấy."
+      },
+      {
+        "id": 2,
+        "text": "Sodium carbonate (Na₂CO₃)",
+        "answer": "B",
+        "hint": "Muối carbonate tan, bền với nhiệt, thủy phân tạo OH⁻.",
+        "explanation": "Na₂CO₃ (soda) làm mềm toàn phần nước cứng và là nguyên liệu nấu thủy tinh."
+      },
+      {
+        "id": 3,
+        "text": "Sodium hydrogencarbonate (NaHCO₃)",
+        "answer": "C",
+        "hint": "2NaHCO₃ —(t°)→ Na₂CO₃ + CO₂↑ + H₂O.",
+        "explanation": "NaHCO₃ (baking soda) giải phóng CO₂ khi đun nóng hoặc gặp acid nhẹ nên dùng làm bột nở và thuốc kháng acid dạ dày."
+      },
+      {
+        "id": 4,
+        "text": "Potassium nitrate (KNO₃)",
+        "answer": "D",
+        "hint": "Chứa cả hai nguyên tố dinh dưỡng K và N.",
+        "explanation": "KNO₃ là loại phân bón kép giàu đạm – kali và là thành phần oxi hóa trong thuốc súng đen."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (NaCl tan tốt trong nước) và F (LiOH là base, không phải acid)."
+  },
+  {
+    "id": "p3_new_38",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Kim loại kiềm thổ (Nhóm IIA) và Phản ứng đặc trưng",
+    "instruction": "Ghép mỗi chất ở Cột A (1–4) với tính chất hoặc ứng dụng phù hợp ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Không tác dụng với nước kể cả khi đun sôi do lớp oxide BeO bảo vệ bền.",
+      "B": "Phản ứng chậm với nước lạnh, phản ứng nhanh hơn với hơi nước nóng; cháy sáng chói trong không khí.",
+      "C": "Gây hiện tượng tạo thạch nhũ trong hang động đá vôi (CaCO₃ + CO₂ + H₂O ⇌ Ca(HCO₃)₂).",
+      "D": "Thạch cao nung (CaSO₄·H₂O) đông cứng nhanh khi trộn với nước, dùng bó bột và đúc tượng.",
+      "E": "Cho màu ngọn lửa vàng tươi đặc trưng.",
+      "F": "Tạo kết tủa đỏ máu khi cho tác dụng với H₂SO₄ loãng."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Kim loại Beryllium (Be)",
+        "answer": "A",
+        "hint": "Be đứng đầu nhóm IIA, có tính chất riêng khác hẳn Ca, Sr, Ba.",
+        "explanation": "Be không phản ứng với nước ở mọi nhiệt độ nhờ màng oxide BeO rất bền che phủ."
+      },
+      {
+        "id": 2,
+        "text": "Kim loại Magnesium (Mg)",
+        "answer": "B",
+        "hint": "Mg cháy phát ra ánh sáng trắng rất mạnh dùng làm pháo sáng.",
+        "explanation": "Mg hầu như không phản ứng với nước lạnh nhưng khử được hơi nước nóng và cháy sáng chói trong O₂, thậm chí trong CO₂."
+      },
+      {
+        "id": 3,
+        "text": "Cặp muối CaCO₃ / Ca(HCO₃)₂ trong tự nhiên",
+        "answer": "C",
+        "hint": "Phản ứng thuận nghịch giải thích sự xâm thực đá vôi và kết tụ thạch nhũ.",
+        "explanation": "Nước mưa chứa CO₂ hòa tan đá vôi thành Ca(HCO₃)₂ chảy xuống trần hang; khi mất CO₂, CaCO₃ kết tủa lại tạo thạch nhũ."
+      },
+      {
+        "id": 4,
+        "text": "Ứng dụng của Thạch cao nung",
+        "answer": "D",
+        "hint": "CaSO₄·0,5H₂O (hoặc CaSO₄·H₂O) hút nước kết tinh trở lại thành thạch cao sống cứng chắc.",
+        "explanation": "Thạch cao nung kết hợp với nước tạo khối rắn giãn nở nhẹ nên bó bột gãy xương và đúc tượng rất sắc nét."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (màu vàng tươi là của Na⁺; Ca²⁺ cho màu đỏ cam, Ba²⁺ màu lục vàng) và F (SO₄²⁻ với Ba²⁺ tạo kết tủa trắng BaSO₄)."
+  },
+  {
+    "id": "p3_new_39",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Hợp chất của Kim loại chuyển tiếp dãy thứ nhất",
+    "instruction": "Ghép mỗi dung dịch hoặc phản ứng ở Cột A (1–4) với màu sắc hoặc hiện tượng quan sát được ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Kết tủa trắng xanh Fe(OH)₂ nhanh chóng hóa nâu đỏ thành Fe(OH)₃ trong không khí.",
+      "B": "Kết tủa màu nâu đỏ Fe(OH)₃ không tan trong kiềm dư.",
+      "C": "Dung dịch KMnO₄ mất màu tím và chuyển sang không màu (hoặc hồng rất nhạt khi dư).",
+      "D": "Dung dịch màu da cam của Cr₂O₇²⁻ chuyển sang màu vàng của CrO₄²⁻ khi thêm kiềm OH⁻.",
+      "E": "Kết tủa màu đen tuyền Cu(OH)₂ tan trong nước cất.",
+      "F": "Khí không màu Cr₂ thoát ra."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Nhỏ dung dịch NaOH vào dung dịch muối FeSO₄ rồi để ngoài không khí",
+        "answer": "A",
+        "hint": "4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃.",
+        "explanation": "Ban đầu tạo kết tủa trắng xanh Fe(OH)₂, sau đó bị O₂ và hơi ẩm oxi hóa nhanh thành Fe(OH)₃ nâu đỏ."
+      },
+      {
+        "id": 2,
+        "text": "Nhỏ dung dịch NaOH vào dung dịch muối FeCl₃",
+        "answer": "B",
+        "hint": "Fe³⁺ + 3OH⁻ → Fe(OH)₃↓.",
+        "explanation": "Tạo ngay kết tủa Fe(OH)₃ màu nâu đỏ đặc trưng."
+      },
+      {
+        "id": 3,
+        "text": "Chuẩn độ dung dịch FeSO₄ trong H₂SO₄ loãng bằng dung dịch KMnO₄",
+        "answer": "C",
+        "hint": "Ion MnO₄⁻ (tím) bị khử thành Mn²⁺ (gần như không màu).",
+        "explanation": "Các giọt KMnO₄ đầu tiên bị mất màu tím tức thì cho tới khi Fe²⁺ phản ứng hết."
+      },
+      {
+        "id": 4,
+        "text": "Cân bằng giữa ion dichromate và chromate: Cr₂O₇²⁻ + 2OH⁻ ⇌ 2CrO₄²⁻ + H₂O",
+        "answer": "D",
+        "hint": "Cr₂O₇²⁻ có màu da cam (bền trong môi trường acid), CrO₄²⁻ có màu vàng (bền trong môi trường kiềm).",
+        "explanation": "Thêm dung dịch NaOH làm cân bằng chuyển sang phải, dung dịch chuyển từ màu da cam sang màu vàng."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (Cu(OH)₂ màu xanh lam không tan trong nước) và F (không tồn tại khí Cr₂)."
+  },
+  {
+    "id": "p3_new_40",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Khái niệm, thành phần và hình học Phức chất",
+    "instruction": "Ghép mỗi phức chất ở Cột A (1–4) với mô tả cấu tạo chính xác ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Nguyên tử trung tâm Cu²⁺, số phối trí 6, dạng hình học bát diện, màu xanh lam.",
+      "B": "Nguyên tử trung tâm Ag⁺, số phối trí 2, dạng hình học đường thẳng.",
+      "C": "Nguyên tử trung tâm Pt²⁺, số phối trí 4, dạng hình học vuông phẳng.",
+      "D": "Nguyên tử trung tâm Fe³⁺, số phối trí 6, có 3 phối tử Cl⁻ và 3 phối tử H₂O.",
+      "E": "Cầu nội mang điện tích dương, số phối trí 8.",
+      "F": "Phức chất không chứa liên kết cho – nhận."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Phức chất aqua [Cu(OH₂)₆]²⁺",
+        "answer": "A",
+        "hint": "Sáu phân tử nước liên kết xung quanh ion Cu²⁺ theo 6 đỉnh bát diện.",
+        "explanation": "[Cu(OH₂)₆]²⁺ có ion trung tâm Cu²⁺, 6 phối tử H₂O nên số phối trí 6, hình học bát diện."
+      },
+      {
+        "id": 2,
+        "text": "Phức chất [Ag(NH₃)₂]⁺ (trong thuốc thử Tollens)",
+        "answer": "B",
+        "hint": "Hai phối tử NH₃ nằm đối diện nhau qua ion Ag⁺ (góc liên kết 180°).",
+        "explanation": "[Ag(NH₃)₂]⁺ có ion trung tâm Ag⁺, số phối trí 2 và cấu trúc đường thẳng."
+      },
+      {
+        "id": 3,
+        "text": "Phức chất [PtCl₂(NH₃)₂]",
+        "answer": "C",
+        "hint": "Phức của Pt(II) có số phối trí 4 thường mang hình học vuông phẳng.",
+        "explanation": "[PtCl₂(NH₃)₂] có ion trung tâm Pt²⁺, tổng số phối tử = 4 và dạng hình học vuông phẳng."
+      },
+      {
+        "id": 4,
+        "text": "Phức chất trung hòa [FeCl₃(OH₂)₃]",
+        "answer": "D",
+        "hint": "Tổng số phối tử = 3 Cl⁻ + 3 H₂O = 6; mỗi Cl⁻ mang điện tích −1.",
+        "explanation": "Phức [FeCl₃(OH₂)₃] có ion trung tâm Fe³⁺ (vì x + 3×(−1) + 0 = 0 → x = +3) và số phối trí 6."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (số phối trí 8 không gặp trong phức phổ thông) và F (mọi phức chất đều có liên kết cho – nhận giữa phối tử và nguyên tử trung tâm)."
+  }
+]

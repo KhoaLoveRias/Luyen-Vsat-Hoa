@@ -1,0 +1,443 @@
+[
+  {
+    "id": "p2_new_21",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Nguyên lí hoạt động của pin nhiên liệu Hydrogen – Oxygen",
+    "context": "Pin nhiên liệu hydrogen – oxygen (H₂ – O₂) sử dụng chất điện li kiềm KOH là nguồn năng lượng sạch đầy triển vọng cho ô tô điện và tàu vũ trụ. Hai điện cực trơ xốp chứa xúc tác Pt được cung cấp liên tục khí H₂ ở cực âm và khí O₂ ở cực dương:\n• Tại cực âm (anode): 2H₂(g) + 4OH⁻(aq) → 4H₂O(l) + 4e\n• Tại cực dương (cathode): O₂(g) + 2H₂O(l) + 4e → 4OH⁻(aq)\nBiết ở điều kiện chuẩn (25 °C), suất điện động của pin đạt E°(pin) = 1,23 V và nhiệt tạo thành chuẩn của nước lỏng ΔfH°₂₉₈(H₂O, l) = −285,8 kJ/mol.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Phản ứng tổng cộng xảy ra trong pin nhiên liệu H₂ – O₂ khi hoạt động là",
+        "options": {
+          "A": "2H₂O(l) → 2H₂(g) + O₂(g).",
+          "B": "2H₂(g) + O₂(g) → 2H₂O(l).",
+          "C": "H₂(g) + 2OH⁻(aq) → 2H₂O(l).",
+          "D": "O₂(g) + 4H⁺(aq) → 2H₂O(l)."
+        },
+        "answer": "B",
+        "hint": "Cộng đại số hai bán phản ứng ở anode và cathode để triệt tiêu 4e và 4OH⁻.",
+        "explanation": "Cộng hai bán phản ứng ta được phản ứng tổng cộng: 2H₂(g) + O₂(g) → 2H₂O(l)."
+      },
+      {
+        "id": 2,
+        "question": "Trong mạch ngoài khi pin hoạt động, dòng electron di chuyển theo chiều nào?",
+        "options": {
+          "A": "Từ cực cung cấp khí O₂ sang cực cung cấp khí H₂.",
+          "B": "Từ cực cung cấp khí H₂ (anode) sang cực cung cấp khí O₂ (cathode).",
+          "C": "Đi qua dung dịch KOH từ cathode sang anode.",
+          "D": "Không có dòng electron chạy qua dây dẫn ngoài."
+        },
+        "answer": "B",
+        "hint": "Electron luôn được giải phóng tại anode (nơi oxi hóa H₂) và chuyển qua dây dẫn tới cathode.",
+        "explanation": "Electron sinh ra từ quá trình oxi hóa H₂ ở anode theo dây dẫn mạch ngoài đi tới cathode để khử O₂."
+      },
+      {
+        "id": 3,
+        "question": "Một xe buýt chạy pin nhiên liệu tiêu thụ hết 10 mol khí H₂. Giả sử hiệu suất chuyển hóa hóa năng của phản ứng tạo H₂O(l) thành điện năng của pin đạt 60%. Tổng điện năng mà pin cung cấp được gần nhất với giá trị nào sau đây?",
+        "options": {
+          "A": "1429 kJ.",
+          "B": "1715 kJ.",
+          "C": "2858 kJ.",
+          "D": "3430 kJ."
+        },
+        "answer": "B",
+        "hint": "1 mol H₂ cháy tạo 1 mol H₂O(l) giải phóng 285,8 kJ; nhân với 10 mol H₂ và hiệu suất 60%.",
+        "explanation": "Tổng hóa năng giải phóng khi oxi hóa 10 mol H₂ = 10 × 285,8 = 2858 kJ.\nĐiện năng hữu ích thu được = 2858 × 60% = 1714,8 kJ ≈ 1715 kJ."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_22",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Quá trình phóng điện và nạp điện của ắc quy chì",
+    "context": "Ắc quy chì được sử dụng rộng rãi làm nguồn điện khởi động trên ô tô, xe máy. Mỗi ngăn của ắc quy gồm bản cực âm bằng chì (Pb) và bản cực dương phủ chì(IV) oxide (PbO₂) cùng nhúng trong dung dịch điện li sulfuric acid (H₂SO₄). Khi ắc quy phóng điện (cung cấp điện), tại hai điện cực xảy ra các quá trình:\n• Anode (−): Pb(s) + SO₄²⁻(aq) → PbSO₄(s) + 2e\n• Cathode (+): PbO₂(s) + 4H⁺(aq) + SO₄²⁻(aq) + 2e → PbSO₄(s) + 2H₂O(l)",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Khi ắc quy chì đang phóng điện, khối lượng riêng và nồng độ của dung dịch H₂SO₄ thay đổi như thế nào?",
+        "options": {
+          "A": "Nồng độ H₂SO₄ tăng lên vì nước bị điện phân hết.",
+          "B": "Nồng độ và khối lượng riêng của dung dịch H₂SO₄ giảm dần vì H₂SO₄ bị tiêu thụ tạo PbSO₄ kết tủa và sinh thêm H₂O.",
+          "C": "Nồng độ H₂SO₄ không đổi suốt quá trình sử dụng.",
+          "D": "Dung dịch chuyển thành môi trường kiềm NaOH."
+        },
+        "answer": "B",
+        "hint": "Cộng hai bán phản ứng để thấy lượng H₂SO₄ mất đi và lượng H₂O sinh ra.",
+        "explanation": "Phản ứng tổng khi phóng điện là Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄↓ + 2H₂O. H₂SO₄ giảm và H₂O tăng nên nồng độ và tỉ trọng acid giảm dần."
+      },
+      {
+        "id": 2,
+        "question": "Trong phản ứng tổng cộng khi ắc quy chì phóng điện, nguyên tử Pb trong PbO₂ đóng vai trò gì?",
+        "options": {
+          "A": "Chất khử (bị oxi hóa từ +4 lên +6).",
+          "B": "Chất oxi hóa (bị khử từ +4 xuống +2).",
+          "C": "Môi trường trung tính không đổi số oxi hóa.",
+          "D": "Chất xúc tác."
+        },
+        "answer": "B",
+        "hint": "Tính số oxi hóa của Pb trong PbO₂ và trong PbSO₄.",
+        "explanation": "Pb⁺⁴ trong PbO₂ nhận 2 electron để giảm xuống Pb⁺² trong PbSO₄ nên PbO₂ đóng vai trò chất oxi hóa."
+      },
+      {
+        "id": 3,
+        "question": "Trong quá trình ắc quy phóng điện, giả sử tổng khối lượng PbSO₄ kết tủa tạo thành trên cả hai bản cực là 60,6 gam (M(PbSO₄) = 303). Lượng H₂SO₄ đã bị tiêu thụ trong dung dịch là bao nhiêu gam?",
+        "options": {
+          "A": "9,8 gam.",
+          "B": "19,6 gam.",
+          "C": "29,4 gam.",
+          "D": "39,2 gam."
+        },
+        "answer": "B",
+        "hint": "Theo phương trình tổng: Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O, tỉ lệ mol H₂SO₄ : PbSO₄ là 1 : 1.",
+        "explanation": "n(PbSO₄) = 60,6 / 303 = 0,20 mol.\nTheo phương trình tổng cộng, n(H₂SO₄ tiêu thụ) = n(PbSO₄) = 0,20 mol → m(H₂SO₄) = 0,20 × 98 = 19,6 gam."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_23",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Công nghiệp xút – clo bằng điện phân màng trao đổi ion",
+    "context": "Trong công nghiệp hóa chất cơ bản, xút (NaOH) và khí chlorine (Cl₂) được sản xuất bằng cách điện phân dung dịch muối ăn NaCl bão hòa trong bể điện phân có màng ngăn trao đổi cation (chỉ cho ion Na⁺ đi từ ngăn anode sang ngăn cathode, ngăn không cho OH⁻ và Cl₂ trộn lẫn vào nhau):\n2NaCl(aq) + 2H₂O(l) —(đpdd, mn)→ 2NaOH(aq) + H₂(g) + Cl₂(g)",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Nếu không có màng ngăn giữa hai điện cực thì sản phẩm chính thu được trong thùng điện phân sẽ là",
+        "options": {
+          "A": "kim loại Na và khí O₂.",
+          "B": "nước Javel (chứa NaCl và NaClO) và khí H₂.",
+          "C": "dung dịch HCl và NaOH tinh khiết.",
+          "D": "muối NaClO₃ tinh thể."
+        },
+        "answer": "B",
+        "hint": "Khí Cl₂ sinh ra ở anode sẽ phản ứng ngay với NaOH tạo thành ở cathode ở nhiệt độ thường.",
+        "explanation": "Khi bỏ màng ngăn, Cl₂ tác dụng trực tiếp với NaOH theo phương trình Cl₂ + 2NaOH → NaCl + NaClO + H₂O tạo nước Javel."
+      },
+      {
+        "id": 2,
+        "question": "Tại sao trước khi đưa nước muối bão hòa vào thùng điện phân, nhà máy phải loại bỏ triệt để các tạp chất ion Ca²⁺ và Mg²⁺?",
+        "options": {
+          "A": "Vì Ca²⁺ và Mg²⁺ phản ứng nổ với khí H₂.",
+          "B": "Vì Ca²⁺ và Mg²⁺ tạo kết tủa hydroxide (Ca(OH)₂, Mg(OH)₂) làm tắc nghẽn màng trao đổi ion.",
+          "C": "Vì Ca²⁺ và Mg²⁺ làm tăng nhiệt độ nóng chảy của nước.",
+          "D": "Vì Ca²⁺ và Mg²⁺ oxi hóa hoàn toàn khí Cl₂."
+        },
+        "answer": "B",
+        "hint": "Khi gặp môi trường kiềm NaOH ở gần màng ngăn, các ion kim loại kiềm thổ sẽ tạo chất không tan.",
+        "explanation": "Các ion Ca²⁺, Mg²⁺ khi tiếp xúc với OH⁻ tạo kết tủa Mg(OH)₂, Ca(OH)₂ bám bít các lỗ xốp của màng trao đổi ion, làm tăng điện trở và hỏng màng."
+      },
+      {
+        "id": 3,
+        "question": "Điện phân dung dịch chứa 117 kg NaCl với hiệu suất chuyển hóa đạt 80%. Lượng NaOH thu được đem pha chế thành dung dịch NaOH thương phẩm 32%. Khối lượng dung dịch NaOH 32% thu được là",
+        "options": {
+          "A": "64 kg.",
+          "B": "160 kg.",
+          "C": "200 kg.",
+          "D": "250 kg."
+        },
+        "answer": "C",
+        "hint": "n(NaCl) = 117 / 58,5 = 2 kmol; nhân hiệu suất 80% để ra n(NaOH), rồi chia cho nồng độ 32%.",
+        "explanation": "n(NaCl ban đầu) = 117 / 58,5 = 2,0 kmol → n(NaOH thu được) = 2,0 × 80% = 1,6 kmol → m(NaOH) = 1,6 × 40 = 64 kg.\nKhối lượng dung dịch NaOH 32% = 64 / 0,32 = 200 kg."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_24",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Phương pháp mạ đồng bằng điện phân với anode tan",
+    "context": "Để mạ một lớp đồng (Cu) mỏng, bám chắc lên một chi tiết máy bằng sắt, người ta lắp đặt bình điện phân chứa dung dịch CuSO₄:\n• Chi tiết sắt cần mạ được gắn vào một cực của nguồn điện một chiều.\n• Thanh đồng nguyên chất được gắn vào cực còn lại của nguồn điện.\nKhi đóng mạch, lớp đồng tan dần từ thanh đồng và bám đều lên chi tiết sắt.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Trong sơ đồ bình mạ điện trên, chi tiết sắt và thanh đồng nguyên chất lần lượt được nối với cực nào của nguồn điện một chiều?",
+        "options": {
+          "A": "Chi tiết sắt nối cực dương (anode), thanh đồng nối cực âm (cathode).",
+          "B": "Chi tiết sắt nối cực âm (cathode), thanh đồng nối cực dương (anode).",
+          "C": "Cả hai đều nối vào cực âm của nguồn điện.",
+          "D": "Nối với nguồn điện xoay chiều để đổi cực liên tục."
+        },
+        "answer": "B",
+        "hint": "Ion Cu²⁺ trong dung dịch cần di chuyển về phía vật cần mạ để nhận electron khử thành Cu kim loại.",
+        "explanation": "Vật cần mạ (chi tiết sắt) nối cực âm (cathode) để ion Cu²⁺ + 2e → Cu bám lên bề mặt; thanh Cu nguyên chất nối cực dương (anode) bị oxi hóa Cu → Cu²⁺ + 2e (hiện tượng dương cực tan)."
+      },
+      {
+        "id": 2,
+        "question": "Trong suốt quá trình mạ điện trên (hiệu suất 100%, không có phản ứng phụ), nồng độ ion Cu²⁺ trong dung dịch điện phân thay đổi như thế nào?",
+        "options": {
+          "A": "Tăng lên liên tục theo thời gian.",
+          "B": "Giảm dần về 0.",
+          "C": "Hầu như không đổi vì lượng Cu²⁺ tan ra ở anode bằng lượng Cu²⁺ bị khử bám vào cathode.",
+          "D": "Chuyển hết thành kết tủa Cu(OH)₂."
+        },
+        "answer": "C",
+        "hint": "So sánh số mol Cu bị oxi hóa ở anode và số mol Cu²⁺ bị khử ở cathode cho cùng một lượng điện lượng.",
+        "explanation": "Nhờ hiện tượng dương cực tan, số mol Cu tan vào dung dịch ở anode đúng bằng số mol Cu²⁺ kết tủa ở cathode nên nồng độ CuSO₄ trong bể mạ hầu như không đổi."
+      },
+      {
+        "id": 3,
+        "question": "Thực hiện quá trình mạ đồng trên với cường độ dòng điện không đổi I = 4 A trong thời gian t = 4825 giây (F = 96500 C/mol, hiệu suất dòng 100%). Khối lượng đồng bám lên chi tiết sắt bằng bao nhiêu gam?",
+        "options": {
+          "A": "3,2 gam.",
+          "B": "6,4 gam.",
+          "C": "9,6 gam.",
+          "D": "12,8 gam."
+        },
+        "answer": "B",
+        "hint": "Tính n(e) = (I × t) / F = (4 × 4825) / 96500; với Cu²⁺ + 2e → Cu thì n(Cu) = n(e) / 2.",
+        "explanation": "n(e) = (4 × 4825) / 96500 = 19300 / 96500 = 0,20 mol.\nSuy ra n(Cu) = 0,20 / 2 = 0,10 mol → m(Cu) = 0,10 × 64 = 6,4 gam."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_25",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Luyện gang trong lò cao từ quặng hematit",
+    "context": "Gang được sản xuất trong lò cao bằng phương pháp nhiệt luyện từ quặng sắt (chủ yếu là quặng hematit chứa Fe₂O₃), than cốc và đá vôi (CaCO₃). Trong lò cao, than cốc cháy với không khí nóng sinh nhiệt và tạo khí CO; khí CO đi lên khử dần các oxide sắt thành sắt lỏng chảy xuống nồi lò. Đá vôi bị nhiệt phân thành CaO kết hợp với tạp chất SiO₂ trong quặng tạo xỉ CaSiO₃ nhẹ hơn nổi trên gang lỏng.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Chất khử trực tiếp chủ yếu khử Fe₂O₃ thành Fe trong lò cao và phản ứng tạo xỉ loại bỏ tạp chất SiO₂ lần lượt là",
+        "options": {
+          "A": "CO₂ và CaCO₃ → CaO + CO₂.",
+          "B": "CO và CaO + SiO₂ —(t°)→ CaSiO₃.",
+          "C": "H₂ và Fe + SiO₂ → FeSiO₃.",
+          "D": "Al và Al₂O₃ + SiO₂ → Al₂(SiO₃)₃."
+        },
+        "answer": "B",
+        "hint": "C + CO₂ —(t°)→ 2CO tạo khí khử chủ lực; CaO có tính base kết hợp với oxide acid SiO₂ tạo xỉ.",
+        "explanation": "Khí CO là tác nhân khử chủ yếu trong lò cao (Fe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂); CaO từ đá vôi kết hợp với SiO₂ tạo xỉ CaSiO₃."
+      },
+      {
+        "id": 2,
+        "question": "Sự khác biệt cơ bản về thành phần hóa học để phân biệt gang và thép là",
+        "options": {
+          "A": "gang có hàm lượng carbon từ 2% đến 5%, còn thép có hàm lượng carbon dưới 2%.",
+          "B": "gang chỉ chứa sắt nguyên chất, còn thép chứa thêm đồng.",
+          "C": "thép có hàm lượng carbon cao hơn gang nên giòn hơn gang.",
+          "D": "gang không chứa nguyên tố phi kim nào."
+        },
+        "answer": "A",
+        "hint": "Quá trình luyện thép là oxi hóa bớt C và tạp chất Si, Mn, P, S trong gang lỏng.",
+        "explanation": "Gang chứa 2–5% carbon (cứng và giòn); luyện thép thực chất là giảm hàm lượng carbon xuống dưới 2% (và giảm tạp chất S, P)."
+      },
+      {
+        "id": 3,
+        "question": "Từ 1 tấn quặng hematit chứa 80% Fe₂O₃ (còn lại tạp chất không chứa sắt), với hiệu suất quá trình luyện gang đạt 90%, thu được loại gang chứa 96% sắt về khối lượng. Khối lượng gang thu được bằng bao nhiêu kg?",
+        "options": {
+          "A": "483,8 kg.",
+          "B": "504,0 kg.",
+          "C": "525,0 kg.",
+          "D": "560,0 kg."
+        },
+        "answer": "C",
+        "hint": "n(Fe₂O₃) = 800 / 160 = 5 kmol → m(Fe thực tế) = 10 × 56 × 0,90 → m(gang) = m(Fe) / 0,96.",
+        "explanation": "m(Fe₂O₃) = 1000 × 80% = 800 kg → n(Fe₂O₃) = 800 / 160 = 5 kmol.\nTheo bảo toàn Fe với H = 90%: n(Fe) = 2 × 5 × 0,90 = 9 kmol → m(Fe) = 9 × 56 = 504 kg.\nVì gang chứa 96% Fe nên m(gang) = 504 / 0,96 = 525 kg."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_26",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Ăn mòn kim loại và bảo vệ catot bằng điện cực hy sinh",
+    "context": "Đường ống dẫn dầu bằng thép chôn ngầm trong đất ẩm dễ bị ăn mòn điện hóa nghiêm trọng. Để chống ăn mòn, các kĩ sư nối đường ống thép bằng dây dẫn đồng với những khối kim loại magnesium (Mg) hoặc kẽm (Zn) chôn bên cạnh ở độ sâu tương tự.\nCho biết thế điện cực chuẩn: E°(Mg²⁺/Mg) = −2,356 V; E°(Zn²⁺/Zn) = −0,763 V; E°(Fe²⁺/Fe) = −0,440 V; E°(Cu²⁺/Cu) = +0,340 V.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Trong hệ thống bảo vệ đường ống thép bằng khối kim loại Mg ở trên, quá trình hóa học xảy ra ở khối Mg (cực âm – anode) là",
+        "options": {
+          "A": "Mg²⁺ + 2e → Mg.",
+          "B": "Mg → Mg²⁺ + 2e.",
+          "C": "Fe → Fe²⁺ + 2e.",
+          "D": "O₂ + 2H₂O + 4e → 4OH⁻."
+        },
+        "answer": "B",
+        "hint": "Mg có E° âm nhất nên tính khử mạnh nhất, đóng vai trò điện cực hy sinh bị oxi hóa.",
+        "explanation": "Mg đóng vai trò anode (cực âm) bị oxi hóa: Mg → Mg²⁺ + 2e; dòng electron truyền sang đường ống thép (cathode) giúp sắt không bị mất electron."
+      },
+      {
+        "id": 2,
+        "question": "Nếu thay khối kim loại Mg bằng khối đồng (Cu) để nối với đường ống thép thì điều gì sẽ xảy ra?",
+        "options": {
+          "A": "Đường ống thép được bảo vệ tốt hơn vì Cu rất bền.",
+          "B": "Không có hiện tượng gì xảy ra với cả hai kim loại.",
+          "C": "Đường ống thép trở thành anode và bị ăn mòn điện hóa nhanh hơn trước.",
+          "D": "Khối đồng sẽ bị hòa tan thay cho thép."
+        },
+        "answer": "C",
+        "hint": "So sánh E°(Fe²⁺/Fe) = −0,440 V và E°(Cu²⁺/Cu) = +0,340 V.",
+        "explanation": "Vì Fe hoạt động mạnh hơn Cu (E° nhỏ hơn) nên khi nối với Cu trong đất ẩm, thép trở thành anode và bị ăn mòn điện hóa khốc liệt hơn."
+      },
+      {
+        "id": 3,
+        "question": "Người ta gắn một số tấm kẽm (Zn) tổng khối lượng 32,5 kg lên vỏ một tàu thép để bảo vệ ăn mòn. Sau một năm vận hành, 80% khối lượng kẽm đã bị oxi hóa hết thành Zn²⁺. Tổng số mol electron đã chuyển từ các tấm kẽm sang bảo vệ vỏ thép là",
+        "options": {
+          "A": "400 mol.",
+          "B": "500 mol.",
+          "C": "800 mol.",
+          "D": "1000 mol."
+        },
+        "answer": "C",
+        "hint": "M(Zn) = 65; tính n(Zn bị oxi hóa) = (32500 × 0,80) / 65, rồi nhân với 2 (do Zn → Zn²⁺ + 2e).",
+        "explanation": "m(Zn đã phản ứng) = 32,5 × 80% = 26,0 kg = 26000 g → n(Zn) = 26000 / 65 = 400 mol.\nMỗi mol Zn nhường 2 mol electron nên n(e) = 2 × 400 = 800 mol."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_27",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Xử lí nước cứng bằng nhựa trao đổi ion và hóa chất",
+    "context": "Một mẫu nước giếng khoan có chứa các ion với nồng độ như sau: Ca²⁺ 0,002 M; Mg²⁺ 0,001 M; HCO₃⁻ 0,003 M; Cl⁻ 0,001 M và SO₄²⁻ 0,001 M (bỏ qua các ion khác). Sử dụng nước này đun sôi lâu ngày dễ tạo lớp cặn trắng dày bám ở đáy ấm và đường ống nồi hơi.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Thành phần chính của lớp cặn trắng bám ở đáy ấm khi đun sôi mẫu nước giếng khoan trên là",
+        "options": {
+          "A": "CaCl₂ và MgSO₄.",
+          "B": "CaCO₃ và MgCO₃.",
+          "C": "Na₂CO₃ và NaHCO₃.",
+          "D": "CaSO₄ và MgCl₂."
+        },
+        "answer": "B",
+        "hint": "Khi đun nóng, ion HCO₃⁻ bị nhiệt phân tạo ion CO₃²⁻ kết tủa với Ca²⁺ và Mg²⁺.",
+        "explanation": "2HCO₃⁻ —(t°)→ CO₃²⁻ + CO₂↑ + H₂O; sau đó Ca²⁺ và Mg²⁺ kết hợp với CO₃²⁻ tạo kết tủa CaCO₃ và MgCO₃ bám thành lớp cặn trắng."
+      },
+      {
+        "id": 2,
+        "question": "Khi cho 1 m³ (1000 lít) mẫu nước giếng khoan trên đi qua cột nhựa trao đổi cation (dạng R–Na, hoạt động theo cơ chế 2R–Na + M²⁺ → R₂M + 2Na⁺), tổng số mol ion Na⁺ được giải phóng vào nước khi toàn bộ Ca²⁺ và Mg²⁺ bị giữ lại là",
+        "options": {
+          "A": "3 mol.",
+          "B": "4 mol.",
+          "C": "6 mol.",
+          "D": "8 mol."
+        },
+        "answer": "C",
+        "hint": "Tính tổng số mol Ca²⁺ và Mg²⁺ trong 1000 lít nước, chú ý cứ 1 ion M²⁺ bị giữ lại sẽ giải phóng 2 ion Na⁺.",
+        "explanation": "Trong 1000 L: n(Ca²⁺) = 1000 × 0,002 = 2 mol; n(Mg²⁺) = 1000 × 0,001 = 1 mol → tổng n(M²⁺) = 3 mol.\nTheo bảo toàn điện tích: n(Na⁺ giải phóng) = 2 × 3 = 6 mol."
+      },
+      {
+        "id": 3,
+        "question": "Nếu làm mềm hoàn toàn 1 m³ mẫu nước trên bằng cách thêm lượng vừa đủ muối Na₂CO₃ khan (giả sử CaCO₃ và MgCO₃ kết tủa hoàn toàn), khối lượng Na₂CO₃ tối thiểu cần dùng là",
+        "options": {
+          "A": "159 gam.",
+          "B": "212 gam.",
+          "C": "318 gam.",
+          "D": "424 gam."
+        },
+        "answer": "C",
+        "hint": "n(Na₂CO₃) = n(CO₃²⁻) = n(Ca²⁺) + n(Mg²⁺) = 3 mol; M(Na₂CO₃) = 106.",
+        "explanation": "Tổng số mol Ca²⁺ và Mg²⁺ trong 1 m³ là 2 + 1 = 3 mol → cần tối thiểu 3 mol Na₂CO₃.\nm(Na₂CO₃) = 3 × 106 = 318 gam."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_28",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Thí nghiệm tạo phức chất của Cu²⁺ trong dung dịch",
+    "context": "Một học sinh tiến hành thí nghiệm về sự chuyển hóa phức chất của đồng(II) như sau:\n• Ống nghiệm A: Hòa tan tinh thể CuSO₄·5H₂O vào nước cất thu được dung dịch màu xanh lam chứa phức chất X.\n• Nhỏ từ từ dung dịch NH₃ 10% vào ống nghiệm A cho đến dư: ban đầu xuất hiện kết tủa màu xanh lam nhạt, sau đó kết tủa tan dần tạo dung dịch màu xanh lam thẫm chứa phức chất Y.\n• Ống nghiệm B: Cho dung dịch chứa phức chất X tác dụng với dung dịch HCl đặc dư thấy dung dịch chuyển sang màu vàng (hoặc xanh lục) do tạo phức chất Z có cấu trúc tứ diện.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Công thức hóa học của các phức chất X, Y và Z trong thí nghiệm trên lần lượt là",
+        "options": {
+          "A": "[Cu(OH₂)₆]²⁺, [Cu(NH₃)₄(OH₂)₂]²⁺ và [CuCl₄]²⁻.",
+          "B": "[Cu(OH₂)₄]²⁺, [Cu(NH₃)₂]⁺ và [CuCl₂]⁻.",
+          "C": "[Cu(OH)₄]²⁻, [Cu(NH₃)₆]²⁺ và [CuCl₆]⁴⁻.",
+          "D": "[Cu(OH₂)₆]²⁺, [Cu(NH₃)₃]⁺ và CuCl₂."
+        },
+        "answer": "A",
+        "hint": "Phức aqua của Cu²⁺ có số phối trí 6; NH₃ thế 4 phối tử H₂O ở mặt phẳng xích đạo; Cl⁻ thế cả 6 phối tử tạo phức tứ diện.",
+        "explanation": "X là phức bát diện [Cu(OH₂)₆]²⁺ (xanh lam); Y là [Cu(NH₃)₄(OH₂)₂]²⁺ (xanh lam thẫm); Z là phức tứ diện [CuCl₄]²⁻ (vàng)."
+      },
+      {
+        "id": 2,
+        "question": "Dấu hiệu thực nghiệm rõ ràng nhất chứng tỏ đã xảy ra phản ứng thế phối tử tạo phức chất Y và Z trong hai ống nghiệm là",
+        "options": {
+          "A": "có khí mùi khai thoát ra mạnh.",
+          "B": "sự thay đổi màu sắc đặc trưng của dung dịch và sự hòa tan kết tủa Cu(OH)₂.",
+          "C": "ống nghiệm tỏa nhiệt làm sôi dung dịch.",
+          "D": "xuất hiện kết tủa kim loại Cu màu đỏ."
+        },
+        "answer": "B",
+        "hint": "Mỗi phức chất có phổ hấp thụ ánh sáng nhìn thấy khác nhau nên màu sắc thay đổi rõ rệt.",
+        "explanation": "Phản ứng tạo phức chất được nhận biết trực quan qua sự hòa tan kết tủa (Cu(OH)₂ tan trong NH₃ dư) và sự đổi màu dung dịch (xanh lam → xanh thẫm hoặc vàng)."
+      },
+      {
+        "id": 3,
+        "question": "Số oxi hóa của nguyên tử trung tâm đồng (Cu) và tổng số phối tử quanh ion trung tâm trong phức chất Z ([CuCl₄]²⁻) lần lượt là",
+        "options": {
+          "A": "+1 và 4.",
+          "B": "+2 và 4.",
+          "C": "+2 và 6.",
+          "D": "−2 và 4."
+        },
+        "answer": "B",
+        "hint": "Mỗi phối tử Cl⁻ mang điện tích −1; ion phức mang điện tích 2−.",
+        "explanation": "Gọi số oxi hóa của Cu là x: x + 4×(−1) = −2 → x = +2. Có 4 phối tử Cl⁻ liên kết quanh ion Cu²⁺ nên số phối trí bằng 4."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_29",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Chuẩn độ xác định hàm lượng FeSO₄·7H₂O bằng dung dịch KMnO₄",
+    "context": "Để xác định hàm lượng muối iron(II) sulfate ngậm nước (FeSO₄·7H₂O, M = 278 g/mol) trong một mẫu thuốc bổ sung sắt (chỉ chứa FeSO₄·7H₂O và tá dược trơ không phản ứng với KMnO₄), người ta cân 3,475 gam mẫu hòa tan hoàn toàn vào nước cất có thêm dung dịch H₂SO₄ loãng, rồi định mức thành đúng 100,0 mL dung dịch X.\nLấy chính xác 20,0 mL dung dịch X cho vào bình tam giác, thêm 10 mL dung dịch H₂SO₄ 2 M rồi chuẩn độ bằng dung dịch chuẩn KMnO₄ 0,020 M đến khi xuất hiện màu hồng nhạt bền trong 30 giây. Thể tích dung dịch KMnO₄ tiêu tốn trung bình là 20,0 mL.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Trong phép chuẩn độ trên, cần thêm dung dịch H₂SO₄ loãng dư vào bình tam giác trước khi chuẩn độ nhằm mục đích gì?",
+        "options": {
+          "A": "Để kết tủa hết ion SO₄²⁻.",
+          "B": "Tạo môi trường acid mạnh H⁺ để MnO₄⁻ bị khử hoàn toàn về Mn²⁺ không màu (tránh tạo kết tủa nâu đen MnO₂ gây đục và sai số).",
+          "C": "Để oxi hóa trước Fe²⁺ thành Fe³⁺ trước khi nhỏ KMnO₄.",
+          "D": "Làm chất chỉ thị màu hồng cho điểm tương đương."
+        },
+        "answer": "B",
+        "hint": "Nếu thiếu H⁺ (môi trường trung tính/kiềm), MnO₄⁻ chỉ bị khử thành kết tủa MnO₂ màu nâu đen.",
+        "explanation": "Môi trường H₂SO₄ cung cấp đủ ion H⁺ cho bán phản ứng MnO₄⁻ + 8H⁺ + 5e → Mn²⁺ + 4H₂O; nếu dùng HCl sẽ bị MnO₄⁻ oxi hóa thành Cl₂ còn HNO₃ có tính oxi hóa mạnh làm sai lệch kết quả."
+      },
+      {
+        "id": 2,
+        "question": "Số mol Fe²⁺ có trong 100,0 mL dung dịch X ban đầu bằng",
+        "options": {
+          "A": "0,002 mol.",
+          "B": "0,004 mol.",
+          "C": "0,010 mol.",
+          "D": "0,020 mol."
+        },
+        "answer": "C",
+        "hint": "Theo phương trình 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O, n(Fe²⁺ trong 20 mL) = 5 × n(MnO₄⁻); nhớ nhân 5 để quy về 100 mL dung dịch X.",
+        "explanation": "n(KMnO₄) = 0,020 × 0,020 = 4×10⁻⁴ mol → n(Fe²⁺ trong 20 mL X) = 5 × 4×10⁻⁴ = 0,002 mol.\nTrong 100 mL dung dịch X có n(Fe²⁺) = 0,002 × (100 / 20) = 0,010 mol."
+      },
+      {
+        "id": 3,
+        "question": "Phần trăm khối lượng của FeSO₄·7H₂O trong mẫu ban đầu bằng bao nhiêu?",
+        "options": {
+          "A": "60,0%.",
+          "B": "75,0%.",
+          "C": "80,0%.",
+          "D": "90,0%."
+        },
+        "answer": "C",
+        "hint": "Tính m(FeSO₄·7H₂O) = 0,010 × 278 gam, rồi chia cho khối lượng mẫu 3,475 gam.",
+        "explanation": "m(FeSO₄·7H₂O) = 0,010 × 278 = 2,78 gam.\nHàm lượng phần trăm = (2,78 / 3,475) × 100% = 80,0%."
+      }
+    ]
+  }
+]

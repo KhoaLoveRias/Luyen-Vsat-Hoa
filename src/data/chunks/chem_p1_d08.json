@@ -1,0 +1,344 @@
+[
+  {
+    "id": "p1_d08_01",
+    "source": "Đề 08 – Câu 1",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Tính chất và ứng dụng của Cr, Al và Ag",
+    "context": "Xét các tính chất vật lí, tính chất hóa học và ứng dụng thực tiễn của một số kim loại phổ biến như chromium (Cr), aluminium (Al) và silver (Ag).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Chromium thường được mạ bên ngoài một số đồ vật là do kim loại này cứng và có khả năng chống mài mòn tốt.",
+        "answer": "T",
+        "hint": "Nhớ lại tính chất cơ học nổi bật của kim loại Cr.",
+        "explanation": "Đúng. Chromium là kim loại cứng nhất trong các kim loại, lại có lớp màng oxide mỏng bền bảo vệ nên thường được mạ lên sắt thép để chống gỉ và chống mài mòn."
+      },
+      {
+        "id": "b",
+        "text": "Nhôm được sử dụng nhiều trong sản xuất máy bay là do nhôm có ánh kim phản xạ các tia cực tím từ mặt trời.",
+        "answer": "F",
+        "hint": "Ưu điểm quyết định của hợp kim nhôm (duralumin) trong ngành hàng không là gì?",
+        "explanation": "Sai. Nhôm và hợp kim nhôm được dùng chế tạo vỏ máy bay chủ yếu vì có khối lượng riêng nhỏ (nhẹ), độ bền cơ học cao và chống ăn mòn tốt."
+      },
+      {
+        "id": "c",
+        "text": "Bạc được dùng phổ biến làm dây dẫn điện vì là kim loại có độ dẫn điện tốt nhất.",
+        "answer": "F",
+        "hint": "Kim loại dẫn điện tốt nhất là Ag, nhưng thực tế dây dẫn điện dân dụng dùng kim loại nào?",
+        "explanation": "Sai. Dù bạc dẫn điện tốt nhất nhưng giá thành quá đắt nên trong thực tế người ta dùng đồng (Cu) và nhôm (Al) để làm dây dẫn điện."
+      },
+      {
+        "id": "d",
+        "text": "Bạc được dùng để tráng gương là do bạc là kim loại dẫn nhiệt rất tốt.",
+        "answer": "F",
+        "hint": "Lớp bạc mỏng trên kính dùng để phản xạ ánh sáng tạo ảnh.",
+        "explanation": "Sai. Bạc dùng để tráng gương là do bề mặt bạc sáng bóng có khả năng phản xạ ánh sáng cực tốt (được tạo ra từ phản ứng tráng bạc), không phải do tính dẫn nhiệt."
+      }
+    ]
+  },
+  {
+    "id": "p1_d08_02",
+    "source": "Đề 08 – Câu 2",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Ứng dụng thực tiễn hợp chất kim loại kiềm",
+    "context": "Hợp chất của kim loại kiềm có nhiều ứng dụng quan trọng trong công nghiệp, y tế và đời sống hằng ngày.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Sodium carbonate khan (Na₂CO₃, còn gọi là soda) được dùng trong công nghiệp thủy tinh, đồ gốm, bột giặt,…",
+        "answer": "T",
+        "hint": "Soda là nguyên liệu cơ bản trong công nghiệp silicat và chất tẩy rửa.",
+        "explanation": "Đúng. Na₂CO₃ (soda) được sử dụng rộng rãi để sản xuất thủy tinh, xà phòng, bột giặt, giấy và xử lí nước."
+      },
+      {
+        "id": "b",
+        "text": "Sodium hydrogencarbonate (NaHCO₃) được dùng trong công nghiệp thực phẩm. NaHCO₃ còn được dùng làm thuốc giảm triệu chứng đau dạ dày.",
+        "answer": "T",
+        "hint": "NaHCO₃ là thành phần bột nở và có tính kiềm yếu trung hòa bớt HCl dư trong dạ dày.",
+        "explanation": "Đúng. NaHCO₃ (baking soda) dùng làm bột nở trong thực phẩm và dùng làm thuốc kháng acid trung hòa bớt dịch vị HCl dư trong dạ dày."
+      },
+      {
+        "id": "c",
+        "text": "Dung dịch NaCl có nồng độ 0,9% dùng để vệ sinh, sát khuẩn.",
+        "answer": "T",
+        "hint": "Đây là nồng độ của dung dịch nước muối sinh lí.",
+        "explanation": "Đúng. Dung dịch NaCl 0,9% là nước muối sinh lí đẳng trương với dịch cơ thể, dùng súc miệng, rửa vết thương, nhỏ mắt/mũi."
+      },
+      {
+        "id": "d",
+        "text": "Chất được gọi là xút ăn da là KOH.",
+        "answer": "F",
+        "hint": "Tên gọi 'xút ăn da' (caustic soda) gắn với kim loại kiềm nào?",
+        "explanation": "Sai. Xút ăn da là tên thông thường của sodium hydroxide (NaOH), không phải KOH."
+      }
+    ]
+  },
+  {
+    "id": "p1_d08_03",
+    "source": "Đề 08 – Câu 3",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Màu sắc và phản ứng trao đổi phối tử của phức chất aqua",
+    "context": "Trong dung dịch nước, các ion kim loại chuyển tiếp dãy thứ nhất thường tồn tại dưới dạng phức chất aqua bát diện [M(OH₂)₆]ⁿ⁺ và có thể tham gia phản ứng thế phối tử tạo phức chất mới có màu sắc đặc trưng.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dung dịch muối CuSO₄ loãng có màu xanh lam do sự có mặt của phức chất aqua [Cu(OH₂)₆]²⁺.",
+        "answer": "T",
+        "hint": "Ion Cu²⁺ trong nước tạo phức aqua bát diện màu xanh lam đặc trưng.",
+        "explanation": "Đúng. Khi hòa tan CuSO₄ vào nước, ion Cu²⁺ tạo phức chất [Cu(OH₂)₆]²⁺ làm dung dịch có màu xanh lam."
+      },
+      {
+        "id": "b",
+        "text": "Nhỏ từ từ đến dư dung dịch NH₃ vào dung dịch CuSO₄ thu được kết tủa xanh lam, sau đó kết tủa tan tạo dung dịch màu xanh thẫm chứa phức chất [Cu(NH₃)₄(OH₂)₂]²⁺.",
+        "answer": "T",
+        "hint": "Phối tử NH₃ thế chỗ 4 phối tử H₂O trong phức aqua của Cu²⁺.",
+        "explanation": "Đúng. Ban đầu NH₃ + H₂O tạo Cu(OH)₂ kết tủa xanh lam; khi NH₃ dư, xảy ra phản ứng thế phối tử tạo phức [Cu(NH₃)₄(OH₂)₂]²⁺ màu xanh thẫm tan trong nước."
+      },
+      {
+        "id": "c",
+        "text": "Thêm HCl đặc vào dung dịch chứa phức chất [Cu(OH₂)₆]²⁺ sẽ làm dung dịch chuyển từ màu xanh lam sang màu vàng do tạo phức chất [CuCl₄]²⁻.",
+        "answer": "T",
+        "hint": "Ion Cl⁻ từ HCl đặc thay thế toàn bộ 6 phối tử H₂O tạo phức tứ diện.",
+        "explanation": "Đúng. Phản ứng [Cu(OH₂)₆]²⁺ (xanh lam) + 4Cl⁻ ⇌ [CuCl₄]²⁻ (vàng) + 6H₂O làm dung dịch chuyển sang màu vàng (hoặc xanh lục khi chuyển hóa chưa hoàn toàn)."
+      },
+      {
+        "id": "d",
+        "text": "Trong phức chất [Cu(NH₃)₄(OH₂)₂]²⁺, nguyên tử trung tâm Cu²⁺ có số phối trí bằng 4.",
+        "answer": "F",
+        "hint": "Đếm tổng số phối tử đơn càng (cả NH₃ và H₂O) liên kết với ion trung tâm Cu²⁺.",
+        "explanation": "Sai. Trong phức chất [Cu(NH₃)₄(OH₂)₂]²⁺ có 4 phối tử NH₃ và 2 phối tử H₂O liên kết trực tiếp với ion Cu²⁺ nên số phối trí là 4 + 2 = 6."
+      }
+    ]
+  },
+  {
+    "id": "p1_d08_04",
+    "source": "Đề 08 – Câu 4",
+    "topic": "hoa-dai-cuong",
+    "title": "Thí nghiệm phản ứng oxi hóa – khử của Na, Zn, Cu",
+    "context": "Cho 3 thí nghiệm sau:\n• Thí nghiệm 1: Cho một mẩu sodium vào nước đã thêm vài giọt dung dịch phenolphthalein.\n• Thí nghiệm 2: Cho một mẩu kẽm vào dung dịch hydrochloric acid loãng.\n• Thí nghiệm 3: Cho một mẩu đồng vào dung dịch sulfuric acid đặc (đun nóng).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Các kim loại bị oxi hóa trong cả ba thí nghiệm trên.",
+        "answer": "T",
+        "hint": "Xác định sự thay đổi số oxi hóa của Na, Zn và Cu trong 3 phản ứng.",
+        "explanation": "Đúng. Cả ba kim loại Na → Na⁺, Zn → Zn²⁺, Cu → Cu²⁺ đều tăng số oxi hóa (đóng vai trò chất khử nên bị oxi hóa)."
+      },
+      {
+        "id": "b",
+        "text": "Cả ba dung dịch đều đổi màu trong quá trình phản ứng.",
+        "answer": "F",
+        "hint": "Kiểm tra màu của dung dịch muối ZnCl₂ ở Thí nghiệm 2.",
+        "explanation": "Sai. Thí nghiệm 1 chuyển không màu → hồng (NaOH + phenolphthalein), Thí nghiệm 3 chuyển không màu → xanh lam (Cu²⁺), nhưng Thí nghiệm 2 tạo ZnCl₂ không màu nên dung dịch không đổi màu."
+      },
+      {
+        "id": "c",
+        "text": "Thí nghiệm 3 có sinh ra khí Z. Tỉ khối hơi của khí Z so với khí X thoát ra ở Thí nghiệm 1 là 32.",
+        "answer": "T",
+        "hint": "Xác định khí X (H₂) ở TN1 và khí Z (SO₂) ở TN3.",
+        "explanation": "Đúng. TN1 sinh ra khí X là H₂ (M = 2); TN3 sinh ra khí Z là SO₂ (M = 64). Tỉ khối d(Z/X) = 64 / 2 = 32."
+      },
+      {
+        "id": "d",
+        "text": "Tổng hệ số tối giản của các chất trong phương trình hóa học ở Thí nghiệm 3 là 6.",
+        "answer": "F",
+        "hint": "Cân bằng phương trình Cu + H₂SO₄(đặc) → CuSO₄ + SO₂ + H₂O rồi cộng tất cả hệ số.",
+        "explanation": "Sai. Phương trình: Cu + 2H₂SO₄(đặc) → CuSO₄ + SO₂↑ + 2H₂O. Tổng hệ số cân bằng tối giản = 1 + 2 + 1 + 1 + 2 = 7 (không phải 6)."
+      }
+    ]
+  },
+  {
+    "id": "p1_d08_05",
+    "source": "Đề 08 – Câu 5",
+    "topic": "ester-lipid-carb",
+    "title": "Xác định hàm lượng glucose trong mẫu máu",
+    "context": "Glucose cung cấp nguồn năng lượng thiết yếu giúp duy trì sự sống của cơ thể. Hàm lượng glucose trong máu người bình thường khoảng 0,1% (khoảng 0,8 g/L). Một người bị đường huyết cao khi hàm lượng glucose > 1,2 g/L và thấp khi < 0,8 g/L. Để xác định hàm lượng glucose trong mẫu máu, người ta cho 1 mL máu vào ống nghiệm chứa dung dịch AgNO₃ trong NH₃ dư, đun nóng nhẹ thấy thu được 1,62 mg Ag kết tủa.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Glucose có công thức phân tử là C₆H₁₀O₅.",
+        "answer": "F",
+        "hint": "Phân biệt công thức của monosaccharide glucose với mắt xích tinh bột/cellulose.",
+        "explanation": "Sai. Glucose có công thức phân tử là C₆H₁₂O₆ (C₆H₁₀O₅ là đơn vị mắt xích của tinh bột và cellulose)."
+      },
+      {
+        "id": "b",
+        "text": "Trong phản ứng với dung dịch AgNO₃ trong NH₃ dư, glucose đóng vai trò là chất oxi hóa.",
+        "answer": "F",
+        "hint": "Ion Ag⁺ (+1) bị khử xuống Ag (0).",
+        "explanation": "Sai. Trong phản ứng tráng bạc, nhóm –CHO của glucose bị oxi hóa thành –COONH₄ nên glucose là chất khử."
+      },
+      {
+        "id": "c",
+        "text": "Với những bệnh nhân bị suy nhược cơ thể, bác sĩ sẽ tiếp đường cho bệnh nhân bằng cách truyền dịch glucose thẳng vào tĩnh mạch.",
+        "answer": "T",
+        "hint": "Glucose được tế bào hấp thu và chuyển hóa trực tiếp tạo năng lượng.",
+        "explanation": "Đúng. Glucose là đường đơn hấp thu trực tiếp vào máu, được dùng làm dịch truyền tĩnh mạch cung cấp năng lượng nhanh cho bệnh nhân."
+      },
+      {
+        "id": "d",
+        "text": "Kết quả xác định hàm lượng glucose trong mẫu máu của người này là 1,3 g/L.",
+        "answer": "F",
+        "hint": "Tính n(Ag) từ 1,62 mg → n(glucose) trong 1 mL → quy đổi ra g/L.",
+        "explanation": "Sai. n(Ag) = 1,62 × 10⁻³ / 108 = 1,5 × 10⁻⁵ mol → n(glucose trong 1 mL) = 0,75 × 10⁻⁵ mol → m(glucose trong 1 L) = 0,75 × 10⁻⁵ × 1000 × 180 = 1,35 g/L (không phải 1,3 g/L)."
+      }
+    ]
+  },
+  {
+    "id": "p1_d08_06",
+    "source": "Đề 08 – Câu 6",
+    "topic": "ester-lipid-carb",
+    "title": "Thí nghiệm phản ứng xà phòng hóa chất béo",
+    "context": "Tiến hành thí nghiệm phản ứng xà phòng hóa chất béo:\n• Chuẩn bị: Dầu ăn (hoặc mỡ động vật), dung dịch NaOH 40%, dung dịch NaCl bão hòa; bát sứ trên kiềng sắt đun bằng đèn cồn, cốc thủy tinh, đũa thủy tinh.\n• Tiến hành: Cho khoảng 2 g chất béo và 4 mL dung dịch NaOH 40% vào bát sứ. Đun sôi nhẹ hỗn hợp trong khoảng 10 phút và liên tục khuấy bằng đũa thủy tinh; thỉnh thoảng thêm vài giọt nước để giữ thể tích hỗn hợp không đổi. Kết thúc phản ứng, đổ hỗn hợp vào cốc chứa 30 mL dung dịch NaCl bão hòa, khuấy nhẹ rồi để nguội và tách lấy khối xà phòng nổi lên trên.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phải dùng đũa thủy tinh khuấy đều hỗn hợp trong bát sứ để phản ứng xảy ra nhanh hơn; việc cho thêm vài giọt nước nhằm giữ hỗn hợp không bị cạn khô (giữ thể tích) để phản ứng thủy phân diễn ra thuận lợi.",
+        "answer": "T",
+        "hint": "Chất béo không tan trong nước nên cần khuấy đều để tăng tiếp xúc pha và bổ sung nước bù lượng bay hơi.",
+        "explanation": "Đúng. Khuấy liên tục giúp hai pha dầu ăn và dung dịch NaOH tiếp xúc tốt hơn, còn việc bổ sung vài giọt nước giúp hỗn hợp không bị cạn cháy khi đun 10 phút."
+      },
+      {
+        "id": "b",
+        "text": "Việc thêm NaCl bão hòa để tách xà phòng ra khỏi glycerol do xà phòng tan nhiều trong NaCl bão hòa và nhẹ hơn nên nổi lên trên.",
+        "answer": "F",
+        "hint": "Xà phòng tan nhiều hay ít tan trong dung dịch NaCl bão hòa?",
+        "explanation": "Sai. Muối sodium của acid béo (xà phòng) rất ít tan (bị kết tủa tách lớp) trong dung dịch NaCl bão hòa và có khối lượng riêng nhỏ hơn nên nổi lên trên."
+      },
+      {
+        "id": "c",
+        "text": "Sau phản ứng khi chưa thêm NaCl bão hòa thì hỗn hợp đồng nhất; sau khi thêm NaCl bão hòa thì sản phẩm tách lớp: phần xà phòng rắn ở trên, phần lỏng ở dưới gồm NaCl bão hòa và glycerol.",
+        "answer": "T",
+        "hint": "Glycerol và NaCl bão hòa đều tan vào nhau tạo lớp dung dịch phía dưới.",
+        "explanation": "Đúng. Khi phản ứng xà phòng hóa hoàn tất, hỗn hợp sản phẩm tạo dung dịch keo đồng nhất; thêm NaCl bão hòa làm muối xà phòng tách ra nổi lên trên, lớp dưới chứa glycerol và NaCl."
+      },
+      {
+        "id": "d",
+        "text": "Phương trình phản ứng xà phòng hóa chất béo tripalmitin là: C₃H₅(OCOC₁₇H₃₁)₃ + 3NaOH —(t°)→ C₃H₅(OH)₃ + 3C₁₇H₃₁COONa.",
+        "answer": "F",
+        "hint": "Kiểm tra gốc hydrocarbon của acid palmitic (C₁₅H₃₁COOH) so với gốc C₁₇H₃₁– trong phương trình trên.",
+        "explanation": "Sai. Gốc C₁₇H₃₁COO– là gốc linoleate (trilinolein), còn tripalmitin có công thức là C₃H₅(OCOC₁₅H₃₁)₃."
+      }
+    ]
+  },
+  {
+    "id": "p1_d08_07",
+    "source": "Đề 08 – Câu 7",
+    "topic": "ester-lipid-carb",
+    "title": "Tính chất và cấu trúc của glucose và fructose",
+    "context": "Glucose và fructose thuộc nhóm monosaccharide, có công thức phân tử C₆H₁₂O₆ và không bị thủy phân.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Glucose là chất rắn, vị ngọt, dễ tan trong nước, glucose có trong nhiều loại trái cây chín.",
+        "answer": "T",
+        "hint": "Nho chín có hàm lượng glucose cao nên còn gọi là đường nho.",
+        "explanation": "Đúng. Ở điều kiện thường, glucose là chất rắn kết tinh, không màu, vị ngọt, dễ tan trong nước và có nhiều trong quả nho chín."
+      },
+      {
+        "id": "b",
+        "text": "Ở người trưởng thành, khỏe mạnh thì lượng glucose trong máu trước khi ăn khoảng 4,4 – 7,2 mmol/L.",
+        "answer": "T",
+        "hint": "Quy đổi 4,4 – 7,2 mmol/L nhân với 180 mg/mmol ra đơn vị g/L.",
+        "explanation": "Đúng. Nồng độ 4,4 – 7,2 mmol/L tương ứng khoảng 0,8 – 1,3 g/L là mức đường huyết lúc đói bình thường của người trưởng thành."
+      },
+      {
+        "id": "c",
+        "text": "Fructose là chất rắn, dễ tan trong nước, có vị ngọt hơn glucose, fructose có nhiều trong mật ong.",
+        "answer": "T",
+        "hint": "Fructose chiếm khoảng 40% mật ong và có độ ngọt cao hơn glucose và saccharose.",
+        "explanation": "Đúng. Fructose là chất rắn kết tinh dễ tan, có vị ngọt sắc hơn glucose và có nhiều trong mật ong, hoa quả ngọt."
+      },
+      {
+        "id": "d",
+        "text": "Trong dung dịch, glucose tồn tại chủ yếu ở dạng vòng 6 cạnh và fructose tồn tại chủ yếu ở dạng mạch hở.",
+        "answer": "F",
+        "hint": "Trong dung dịch nước, fructose tồn tại chủ yếu ở dạng mạch vòng hay mạch hở?",
+        "explanation": "Sai. Trong dung dịch nước, cả glucose và fructose đều tồn tại chủ yếu ở dạng mạch vòng (glucose chủ yếu vòng 6 cạnh, fructose chủ yếu vòng 5 cạnh và 6 cạnh; dạng mạch hở chỉ chiếm tỉ lệ rất nhỏ)."
+      }
+    ]
+  },
+  {
+    "id": "p1_d08_08",
+    "source": "Đề 08 – Câu 8",
+    "topic": "ester-lipid-carb",
+    "title": "Thí nghiệm phản ứng tráng bạc của glucose",
+    "context": "Một học sinh tiến hành thí nghiệm tráng bạc của glucose theo hai bước:\n• Bước 1: Cho vào ống nghiệm sạch 1 mL dung dịch AgNO₃ 1%, sau đó nhỏ tiếp từng giọt dung dịch NH₃ vào cho đến khi kết tủa vừa xuất hiện lại tan hết.\n• Bước 2: Thêm tiếp 1 mL dung dịch glucose 1% vào ống nghiệm trên rồi đun nóng nhẹ.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phản ứng hóa học xảy ra ở bước 2 là: CH₂OH–[CHOH]₄–CHO + 2AgNO₃ + 3NH₃ + H₂O —(t°)→ CH₂OH–[CHOH]₄–COONH₄ + 2Ag + 3NH₄NO₃.",
+        "answer": "T",
+        "hint": "Kiểm tra hệ số cân bằng của AgNO₃, NH₃ và sản phẩm ammonium gluconate.",
+        "explanation": "Đúng. Phản ứng oxi hóa nhóm –CHO của glucose bởi thuốc thử Tollens [Ag(NH₃)₂]OH tạo muối ammonium gluconate và Ag kim loại đúng theo hệ số trên."
+      },
+      {
+        "id": "b",
+        "text": "Hiện tượng hóa học quan sát được ở bước 2 là có xuất hiện kết tủa màu đen.",
+        "answer": "F",
+        "hint": "Khi đun nóng nhẹ trong ống nghiệm sạch, kim loại Ag bám vào đâu và có màu gì?",
+        "explanation": "Sai. Bạc sinh ra bám đều lên thành ống nghiệm tạo thành lớp gương bạc sáng bóng, không phải kết tủa đen."
+      },
+      {
+        "id": "c",
+        "text": "Ở bước 2, chất oxi hóa là glucose, chất khử là AgNO₃.",
+        "answer": "F",
+        "hint": "Xác định chất tăng số oxi hóa (glucose) và chất giảm số oxi hóa (Ag⁺ → Ag).",
+        "explanation": "Sai. Trong phản ứng này, glucose bị oxi hóa nên là chất khử; ion Ag⁺ (trong [Ag(NH₃)₂]⁺ / AgNO₃) bị khử thành Ag nên là chất oxi hóa."
+      },
+      {
+        "id": "d",
+        "text": "Trong công nghiệp, người ta dùng saccharose làm nguyên liệu để tráng ruột phích mà không dùng glucose là vì saccharose có lượng nhiều trong tự nhiên, giá thành thấp, đồng thời khi thủy phân sinh ra glucose và fructose đều có phản ứng tráng bạc còn glucose có giá thành cao hơn.",
+        "answer": "T",
+        "hint": "Saccharose từ mía được thủy phân nhẹ bằng acid cho hỗn hợp glucose + fructose đều tráng bạc được.",
+        "explanation": "Đúng. Saccharose rẻ và sẵn có hơn glucose tinh khiết; sau thủy phân cho cả glucose và fructose đều tham gia phản ứng tráng bạc trong môi trường kiềm."
+      }
+    ]
+  },
+  {
+    "id": "p1_d08_09",
+    "source": "Đề 08 – Câu 9",
+    "topic": "amine-protein-polymer",
+    "title": "Enzyme papain và tính chất thủy phân protein",
+    "context": "Papain là enzyme có tác dụng thủy phân protein, được tách từ nhựa quả đu đủ xanh. Papain giúp tiêu hóa thức ăn giàu protein dễ dàng hơn và được ứng dụng trong y học, thực phẩm. Ngoài ra, hình minh họa phân tử sinh học đính kèm trong đề có công thức cấu tạo thu gọn: H₂N–CH₂–CH₂–CO–NH–CH(COOH)–CH₂–(C₃H₃N₂) (vòng imidazole chứa 2 nguyên tử N).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Thịt được ướp với nước ép đu đủ thì khi nấu sẽ nhanh mềm hơn.",
+        "answer": "T",
+        "hint": "Nhựa/nước ép đu đủ chứa enzyme papain cắt mạch protein.",
+        "explanation": "Đúng. Enzyme papain trong đu đủ xúc tác thủy phân các sợi protein trong thịt thành các đoạn peptide ngắn hơn giúp thịt nhanh mềm."
+      },
+      {
+        "id": "b",
+        "text": "Do enzyme có nhiều trong quả đu đủ có tác dụng phân giải protein có trong thịt nên khiến cho thịt khi nấu cùng sẽ nhanh mềm hơn.",
+        "answer": "T",
+        "hint": "Liên hệ cơ chế xúc tác sinh học phân giải liên kết peptide của papain.",
+        "explanation": "Đúng. Cơ chế làm mềm thịt là do papain thủy phân một phần liên kết peptide của protein cơ thịt."
+      },
+      {
+        "id": "c",
+        "text": "Từ quả đu đủ xanh có thể chiết xuất được bromelain.",
+        "answer": "F",
+        "hint": "Bromelain là enzyme thủy phân protein đặc trưng có trong loại quả nào?",
+        "explanation": "Sai. Từ đu đủ xanh chiết xuất được papain; còn bromelain là enzyme thủy phân protein được chiết xuất từ quả dứa (thơm)."
+      },
+      {
+        "id": "d",
+        "text": "Papain có công thức phân tử C₉H₁₅N₄O₃.",
+        "answer": "F",
+        "hint": "Enzyme papain là protein khối lượng phân tử lớn; đồng thời kiểm tra số H của cấu trúc minh họa H₂N–CH₂–CH₂–CO–NH–CH(COOH)–CH₂–C₃H₃N₂.",
+        "explanation": "Sai. Enzyme papain là phân tử protein có khối lượng phân tử rất lớn (hàng chục nghìn amu), ngay cả phân tử dipeptide minh họa cũng chỉ có CTPT là C₉H₁₄N₄O₃."
+      }
+    ]
+  }
+]

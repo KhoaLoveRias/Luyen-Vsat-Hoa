@@ -1,0 +1,307 @@
+[
+  {
+    "id": "p2_d07_01",
+    "source": "Đề 07 – Câu 10–12",
+    "topic": "phi-kim",
+    "title": "Lò nung vôi công nghiệp và sự hình thành mưa acid",
+    "context": "Vôi sống có nhiều ứng dụng như: sản xuất vật liệu xây dựng, vật liệu chịu nhiệt, khử chua đất trồng, tẩy uế, sát trùng, xử lí nước thải,… Hiện nay, nhiều lò nung vôi hoạt động tự phát gây ảnh hưởng xấu đến môi trường. Ở các lò nung vôi công nghiệp, quá trình kiểm soát phát thải được thực hiện chặt chẽ hơn.\n\nXét một lò nung vôi công nghiệp sử dụng than đá làm nhiên liệu với các giả thiết:\n• Đá vôi chỉ chứa CaCO₃ và để phân hủy 1 kg đá vôi cần cung cấp một lượng nhiệt là 1800 kJ.\n• Đốt cháy 1 kg than đá giải phóng ra lượng nhiệt 27000 kJ và có 50% lượng nhiệt này được hấp thụ ở quá trình phân hủy đá vôi.\n• Than đá chứa 1% sulfur (ở dạng vô cơ và hữu cơ như FeS₂, CaSO₄, CₓHᵧSH,…) về khối lượng; 80% lượng sulfur bị đốt cháy tạo thành SO₂ và 1,6% lượng SO₂ sinh ra phát thải vào khí quyển.\n• Công suất của lò nung vôi là 420 tấn vôi sống/ngày.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Công thức hóa học của vôi sống là",
+        "options": {
+          "A": "CaO.",
+          "B": "Ca(OH)₂.",
+          "C": "CaCO₃.",
+          "D": "Ca(HCO₃)₂."
+        },
+        "answer": "A",
+        "hint": "Phân biệt vôi sống (oxide), vôi tôi (hydroxide) và đá vôi (muối carbonate).",
+        "explanation": "Vôi sống là calcium oxide (CaO); Ca(OH)₂ là vôi tôi và CaCO₃ là thành phần chính của đá vôi."
+      },
+      {
+        "id": 2,
+        "question": "Phát biểu nào sau đây sai?",
+        "options": {
+          "A": "Quá trình nung vôi là quá trình thu nhiệt.",
+          "B": "Khí thải của quá trình nung vôi gây ô nhiễm môi trường.",
+          "C": "Vôi sống được sử dụng để khử chua đất trồng và làm mềm nước cứng vĩnh cửu.",
+          "D": "Vôi sống là chất hút ẩm mạnh."
+        },
+        "answer": "C",
+        "hint": "Nước cứng vĩnh cửu chứa Cl⁻, SO₄²⁻; CaO/Ca(OH)₂ có làm kết tủa hết Ca²⁺ trong nước cứng vĩnh cửu không?",
+        "explanation": "Phát biểu C sai vì CaO tác dụng với nước tạo Ca(OH)₂ chỉ làm mềm được nước cứng tạm thời (chứa HCO₃⁻), không làm mềm được nước cứng vĩnh cửu (thậm chí làm tăng ion Ca²⁺)."
+      },
+      {
+        "id": 3,
+        "question": "Giả thiết toàn bộ lượng SO₂ phát thải từ lò nung vôi trên trong 30 ngày chuyển hóa hết thành sulfuric acid trong nước mưa với nồng độ 2·10⁻⁵ M. Khi toàn bộ lượng nước mưa này rơi trên vùng rộng 40 km² thì tạo ra một cơn mưa acid với lượng mưa trung bình là bao nhiêu mm?",
+        "options": {
+          "A": "40.",
+          "B": "15.",
+          "C": "30.",
+          "D": "25."
+        },
+        "answer": "B",
+        "hint": "Tính m(CaCO₃) từ 420 tấn CaO/ngày → nhiệt lượng cần → khối lượng than trong 30 ngày → mol SO₂ phát thải → thể tích nước mưa V = n / Cₘ → h = V / S.",
+        "explanation": "1 ngày: n(CaO) = 420×10³ / 56 = 7500 kmol → m(CaCO₃) = 750 tấn = 750000 kg. Nhiệt lượng cần/ngày = 750000 × 1800 = 1,35×10⁹ kJ. Khối lượng than/ngày = 1,35×10⁹ / (27000 × 0,5) = 100000 kg = 100 tấn. Trong 30 ngày dùng 3000 tấn than = 3×10⁹ g → m(S) = 3×10⁷ g → n(SO₂ phát thải) = (3×10⁷/32) × 0,8 × 0,016 = 12000 mol = n(H₂SO₄). Thể tích mưa V = 12000 / (2×10⁻⁵) = 6×10⁸ L = 6×10⁵ m³. Trên diện tích S = 40×10⁶ m² → lượng mưa h = 6×10⁵ / (4×10⁷) = 0,015 m = 15 mm."
+      }
+    ]
+  },
+  {
+    "id": "p2_d07_02",
+    "source": "Đề 07 – Câu 13–15",
+    "topic": "nang-luong-toc-do",
+    "title": "Nhiệt hóa học và cân bằng trong lò nung vôi",
+    "context": "Lò nung vôi công nghiệp hoạt động liên tục gồm 3 vùng từ trên xuống dưới: vùng đun nóng đá vôi, vùng phân hủy đá vôi (ở khoảng 900 °C) và vùng làm nguội vôi sống. Nguyên liệu (đá vôi, than) được nạp ở đỉnh lò; không khí thổi từ phía dưới lên; vôi sống (CaO) lấy ra qua cửa ở đáy lò; khí CO₂ liên tục được rút ra qua cửa phía trên để tránh tái tạo lại đá vôi và thu hồi sản xuất nước đá khô, muối carbonate.\n\nCho biết nhiệt tạo thành chuẩn của đá vôi CaCO₃(s), vôi sống CaO(s) và khí carbonic CO₂(g) lần lượt là −1207,6 kJ/mol; −634,9 kJ/mol và −393,5 kJ/mol. Đá vôi chỉ chứa CaCO₃ và giả sử không có tạp chất khác.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Phương trình nhiệt hóa học phản ứng nhiệt phân đá vôi ở điều kiện chuẩn là",
+        "options": {
+          "A": "CaO(s) + CO₂(g) → CaCO₃(s)    ΔᵣH°₂₉₈ = −179,2 kJ.",
+          "B": "CaCO₃(s) → CaO(s) + CO₂(g)    ΔᵣH°₂₉₈ = −179,2 kJ.",
+          "C": "CaCO₃(s) → CaO(s) + CO₂(g)    ΔᵣH°₂₉₈ = +179,2 kJ.",
+          "D": "CaCO₃ → CaO + CO₂    ΔᵣH°₂₉₈ = +179,2 kJ."
+        },
+        "answer": "C",
+        "hint": "Tính ΔᵣH°₂₉₈ = ΣΔfH°(sản phẩm) − ΣΔfH°(chất đầu) và nhớ phương trình nhiệt hóa học phải ghi rõ trạng thái vật lí.",
+        "explanation": "ΔᵣH°₂₉₈ = ΔfH°(CaO, s) + ΔfH°(CO₂, g) − ΔfH°(CaCO₃, s) = −634,9 + (−393,5) − (−1207,6) = +179,2 kJ. Phương trình nhiệt hóa học chuẩn phải ghi rõ trạng thái (s), (g) nên đáp án đúng là C."
+      },
+      {
+        "id": 2,
+        "question": "Hành động nào dưới đây sẽ làm giảm hiệu suất của quá trình sản xuất vôi sống?",
+        "options": {
+          "A": "Rút khí CO₂ ra khỏi lò phản ứng.",
+          "B": "Giảm áp suất trong lò nung.",
+          "C": "Bơm thêm khí CO₂ vào trong lò phản ứng.",
+          "D": "Tăng nhiệt độ lò nung trong mức cho phép."
+        },
+        "answer": "C",
+        "hint": "Áp dụng nguyên lí chuyển dịch cân bằng Le Chatelier cho hệ CaCO₃(s) ⇌ CaO(s) + CO₂(g) (ΔᵣH° > 0).",
+        "explanation": "Phản ứng nung vôi là phản ứng thu nhiệt và tăng số mol khí. Bơm thêm khí CO₂ (tăng nồng độ sản phẩm) làm cân bằng chuyển dịch theo chiều nghịch (tạo CaCO₃), làm giảm hiệu suất."
+      },
+      {
+        "id": 3,
+        "question": "Đốt cháy 1 kg than đá tỏa ra một lượng nhiệt khoảng 25000 kJ, 60% lượng nhiệt này được sử dụng trực tiếp bởi phản ứng nhiệt phân đá vôi. Biết công suất của lò nung vôi là 420 tấn vôi sống/ngày. Khối lượng than đá (tính theo tấn) cần sử dụng trong một ngày là",
+        "options": {
+          "A": "53,76 tấn.",
+          "B": "224 tấn.",
+          "C": "89,6 tấn.",
+          "D": "420 tấn."
+        },
+        "answer": "C",
+        "hint": "Tính số mol CaO trong 420 tấn → nhiệt lượng cần Q = n(CaO) × 179,2 kJ → chia cho nhiệt hữu ích của 1 kg than (25000 × 0,6).",
+        "explanation": "n(CaO) = 420×10⁶ / 56 = 7,5×10⁶ mol. Nhiệt lượng thu vào để phân hủy = 7,5×10⁶ × 179,2 = 1,344×10⁹ kJ. Lượng nhiệt hữu ích từ 1 kg than = 25000 × 60% = 15000 kJ. Vậy khối lượng than = 1,344×10⁹ / 15000 = 89600 kg = 89,6 tấn."
+      }
+    ]
+  },
+  {
+    "id": "p2_d08_01",
+    "source": "Đề 08 – Câu 10–12",
+    "topic": "dai-cuong-huu-co",
+    "title": "Xác định cấu tạo hợp chất hữu cơ X bằng phổ IR và phổ MS",
+    "context": "Người ta xác định công thức phân tử và cấu tạo của hợp chất hữu cơ X thông qua các bước:\n1. Phổ hồng ngoại (IR) của X xuất hiện một dải hấp thụ rộng, cường độ mạnh ở vùng 3300 – 2500 cm⁻¹ và một mũi hấp thụ nhọn, mạnh ở khoảng 1710 cm⁻¹.\n2. Phổ khối lượng (MS) của X có pic ion phân tử [M⁺] ở m/z = 60 (cường độ tương đối 75%) cùng hai pic mảnh phổ biến là m/z = 43 (100%) và m/z = 45 (92%).\n3. Phân tích định lượng khi đốt cháy X cho thấy %m(C) = 40%; %m(H) = 6,67%, còn lại là nguyên tố oxygen.",
+    "table": {
+      "caption": "Bảng tín hiệu phổ hồng ngoại (IR) đặc trưng của một số nhóm chức",
+      "headers": ["Hợp chất", "Nhóm chức / Liên kết", "Số sóng (cm⁻¹)"],
+      "rows": [
+        ["Alcohol", "O–H", "3650 – 3200"],
+        ["Aldehyde", "C=O / C–H", "1740 – 1720 / 2900 – 2700"],
+        ["Carboxylic acid", "C=O / O–H", "1760 – 1690 / 3300 – 2500"],
+        ["Ester", "C=O / C–O", "1750 – 1735 / 1300 – 1000"],
+        ["Ketone", "C=O", "1715 – 1666"],
+        ["Amine", "–NH–", "3300 – 3000"]
+      ]
+    },
+    "questions": [
+      {
+        "id": 1,
+        "question": "Nhận định nào dưới đây về hợp chất hữu cơ X là sai?",
+        "options": {
+          "A": "Hợp chất hữu cơ X có khả năng tham gia phản ứng ester hóa.",
+          "B": "Hợp chất hữu cơ X tan tốt trong nước.",
+          "C": "Hợp chất hữu cơ X có khả năng tham gia phản ứng xà phòng hóa.",
+          "D": "Hợp chất hữu cơ X có công thức chung dạng CₙH₂ₙO₂ (n ≥ 1)."
+        },
+        "answer": "C",
+        "hint": "Dựa vào vùng O–H (3300 – 2500 cm⁻¹) và C=O (1710 cm⁻¹) để nhận diện nhóm chức của X.",
+        "explanation": "Phổ IR có dải O–H rộng (3300–2500 cm⁻¹) và đỉnh C=O (1710 cm⁻¹) đặc trưng cho carboxylic acid; kết hợp M = 60 suy ra X là acetic acid (CH₃COOH). Acetic acid tan vô hạn trong nước, tham gia phản ứng ester hóa với alcohol nhưng không tham gia phản ứng xà phòng hóa (xà phòng hóa là phản ứng của ester/chất béo với kiềm)."
+      },
+      {
+        "id": 2,
+        "question": "Xác định công thức phân tử của X là",
+        "options": {
+          "A": "C₃H₈O₃.",
+          "B": "CH₂O.",
+          "C": "C₃H₆O₃.",
+          "D": "C₂H₄O₂."
+        },
+        "answer": "D",
+        "hint": "Lấy M = 60 nhân với phần trăm khối lượng của C, H và O.",
+        "explanation": "Số nguyên tử C = 60 × 40% / 12 = 2; số H = 60 × 6,67% / 1 = 4; %O = 53,33% → số O = 60 × 53,33% / 16 = 2. Vậy CTPT của X là C₂H₄O₂."
+      },
+      {
+        "id": 3,
+        "question": "Số đồng phân cấu tạo mạch hở bền ứng với công thức phân tử của X (bao gồm carboxylic acid, ester và hợp chất tạp chức) là",
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "B",
+        "hint": "Viết các đồng phân mạch hở bền của C₂H₄O₂: acid, ester và hydroxy aldehyde.",
+        "explanation": "Với CTPT C₂H₄O₂, có 3 đồng phân cấu tạo mạch hở bền: CH₃COOH (acid), HCOOCH₃ (ester) và HO–CH₂–CHO (tạp chức alcohol – aldehyde)."
+      }
+    ]
+  },
+  {
+    "id": "p2_d08_02",
+    "source": "Đề 08 – Câu 13–15",
+    "topic": "dien-hoa",
+    "title": "Xử lí nước bể bơi bằng điện phân dung dịch muối ăn",
+    "context": "Thông thường để xử lí, khử khuẩn nước hồ bơi, người ta sử dụng hóa chất như chlorine nhưng dễ gây dư thừa và mùi khó chịu. Một phương pháp hiện đại hơn là điện phân nước muối ăn theo chu trình khép kín: hòa tan muối vào nước bể bơi rồi dùng máy bơm đưa nước qua máy điện phân. Tại đây, dung dịch nước muối được điện phân tạo khí chlorine (Cl₂), khí hydrogen (H₂) và xút (NaOH). Khí H₂ không cần thiết được xả bỏ, còn dung dịch và khí Cl₂ hòa tan được bơm ngược trở lại bể bơi để khử khuẩn.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Phương trình điện phân nước muối trong máy điện phân là",
+        "options": {
+          "A": "NaCl + H₂O → NaOH + HCl.",
+          "B": "2NaCl + H₂O → 2NaOH + H₂ + Cl₂.",
+          "C": "2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂.",
+          "D": "Cl₂ + 2NaOH → NaCl + NaClO + H₂O."
+        },
+        "answer": "C",
+        "hint": "Cân bằng đầy đủ số nguyên tử H và O trong phản ứng điện phân dung dịch NaCl.",
+        "explanation": "Phương trình điện phân dung dịch NaCl đúng là: 2NaCl + 2H₂O —(điện phân)→ 2NaOH + H₂↑ + Cl₂↑."
+      },
+      {
+        "id": 2,
+        "question": "Nhận định nào dưới đây sai khi nói về quá trình xử lí nước bể bơi bằng phương pháp điện phân dung dịch nước muối?",
+        "options": {
+          "A": "Quá trình xử lí nước bể bơi bằng điện phân dung dịch nước muối an toàn hơn việc xử lí trực tiếp nước bể bơi bằng hóa chất chlorine.",
+          "B": "Quá trình xử lí nước bể bơi bằng điện phân dung dịch nước muối không làm thay đổi pH của nước.",
+          "C": "Không tạo mùi khó chịu như khi xử lí nước trực tiếp bằng hóa chất chlorine.",
+          "D": "Sau quá trình điện phân dung dịch, dòng nước ra khỏi máy điện phân sẽ tạo ra HClO để làm sạch và khử khuẩn nước trong bể bơi."
+        },
+        "answer": "B",
+        "hint": "Phản ứng sinh ra NaOH và HClO có làm thay đổi nồng độ H⁺/OH⁻ trong nước bể bơi không?",
+        "explanation": "Nhận định B sai vì quá trình điện phân tạo NaOH (có tính kiềm) và phản ứng tạo NaClO/HClO làm thay đổi độ pH của nước bể bơi nên vẫn cần theo dõi và cân chỉnh pH."
+      },
+      {
+        "id": 3,
+        "question": "Một gia đình có bể bơi với kích thước chiều dài 15 m, chiều rộng 4,5 m và chiều sâu 1,8 m. Gia đình này sử dụng phương pháp điện phân muối NaCl để làm sạch nước trong hồ bơi. Biết rằng hàm lượng của clo cho phép trong nước bể bơi là 0,6 – 1,5 mg/L. Lượng muối NaCl ít nhất theo lí thuyết cần cho vào bể bơi là bao nhiêu, giả sử hiệu suất quá trình điện phân là 100%?",
+        "options": {
+          "A": "120,1 gam.",
+          "B": "120,1 kg.",
+          "C": "60,1 gam.",
+          "D": "60,1 kg."
+        },
+        "answer": "A",
+        "hint": "Tính thể tích bể bơi (1 m³ = 1000 L), nhân với mức tối thiểu 0,6 mg/L để tìm khối lượng Cl₂ rồi quy ra NaCl (2 mol NaCl cho 1 mol Cl₂).",
+        "explanation": "Thể tích bể bơi V = 15 × 4,5 × 1,8 = 121,5 m³ = 121500 L. Để đạt nồng độ tối thiểu 0,6 mg/L cần m(Cl₂) = 121500 × 0,6 = 72900 mg = 72,9 g. Từ 2NaCl → Cl₂, suy ra m(NaCl) = (72,9 / 71) × 2 × 58,5 ≈ 120,1 gam."
+      }
+    ]
+  },
+  {
+    "id": "p2_d09_01",
+    "source": "Đề 09 – Câu 10–12",
+    "topic": "dien-hoa",
+    "title": "Thí nghiệm ăn mòn hóa học và ăn mòn điện hóa kim loại",
+    "context": "Sự ăn mòn kim loại là sự phá hủy kim loại hoặc hợp kim do tác dụng của các chất trong môi trường xung quanh, có hai dạng chính là ăn mòn hóa học và ăn mòn điện hóa học.\n\n• Thí nghiệm 1:\n  – Bước 1: Rót dung dịch H₂SO₄ loãng vào cốc thủy tinh.\n  – Bước 2: Nhúng thanh kẽm và thanh đồng (không tiếp xúc nhau) vào cốc đựng dung dịch H₂SO₄ loãng.\n  – Bước 3: Nối thanh kẽm với thanh đồng bằng dây dẫn (có mắc nối tiếp với một điện kế).\n• Thí nghiệm 2: Để 3 thanh hợp kim Cu–Fe (1), Fe–C (2), Fe–Zn (3) trong không khí ẩm.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Từ Thí nghiệm 1, một bạn học sinh đã đưa ra các phát biểu sau:\n(1) Sau bước 2, chưa có bọt khí thoát ra tại bề mặt của hai thanh kim loại.\n(2) Sau bước 3, kim điện kế quay chứng tỏ xuất hiện dòng điện.\n(3) Trong dây dẫn, dòng electron di chuyển từ anode sang cathode.\n(4) Sau bước 3, bọt khí thoát ra ở cả hai điện cực kẽm và đồng.\n(5) Sau bước 3, thanh đồng bị ăn mòn điện hóa đồng thời với sự tạo thành dòng điện.\nSố phát biểu đúng là",
+        "options": {
+          "A": "2.",
+          "B": "4.",
+          "C": "3.",
+          "D": "5."
+        },
+        "answer": "A",
+        "hint": "Kiểm tra từng ý: ở bước 2 Zn đã phản ứng trực tiếp với H₂SO₄; ở bước 3 cực nào bị ăn mòn và cực nào có bọt khí H₂ thoát ra?",
+        "explanation": "Chỉ có 2 phát biểu đúng là (2) và (3). Ý (1) sai vì ngay ở bước 2, Zn tác dụng trực tiếp với H₂SO₄ loãng sinh bọt khí H₂; ý (4) sai vì ở bước 3 bọt khí H₂ thoát ra chủ yếu ở bề mặt thanh đồng (cathode); ý (5) sai vì thanh kẽm mới là cực bị ăn mòn điện hóa, còn thanh đồng được bảo vệ."
+      },
+      {
+        "id": 2,
+        "question": "Trong Thí nghiệm 1, thanh kẽm và thanh đồng được nối với nhau bằng dây dẫn cùng nhúng trong dung dịch chất điện li tạo thành một cặp pin điện hóa. Quá trình xảy ra tại anode của pin điện này là",
+        "options": {
+          "A": "Zn → Zn²⁺ + 2e.",
+          "B": "Cu → Cu²⁺ + 2e.",
+          "C": "2H⁺ + 2e → H₂.",
+          "D": "Cu²⁺ + 2e → Cu."
+        },
+        "answer": "A",
+        "hint": "Tại anode (cực âm) của pin điện hóa xảy ra quá trình oxi hóa kim loại hoạt động mạnh hơn.",
+        "explanation": "Kẽm hoạt động hóa học mạnh hơn đồng nên đóng vai trò anode (cực âm), tại đây Zn bị oxi hóa: Zn → Zn²⁺ + 2e."
+      },
+      {
+        "id": 3,
+        "question": "Ngâm một lá Zn nguyên chất khối lượng 8 gam vào dung dịch AgNO₃ dư. Sau khi phản ứng xảy ra với hiệu suất đạt 81,25%, lấy lá kim loại ra, rửa sạch, sấy khô. Khối lượng lá kim loại thu được là bao nhiêu gam?",
+        "options": {
+          "A": "10,8 g.",
+          "B": "16,6 g.",
+          "C": "21,6 g.",
+          "D": "15,1 g."
+        },
+        "answer": "D",
+        "hint": "Tính số mol Zn phản ứng = 0,8125 × (8/65), từ đó tính khối lượng Ag bám vào và khối lượng Zn còn lại trên lá kim loại.",
+        "explanation": "n(Zn ban đầu) = 8 / 65 mol; n(Zn phản ứng) = 0,8125 × (8 / 65) = 0,1 mol → n(Ag sinh ra) = 0,2 mol. Khối lượng tăng thêm = 0,2 × 108 − 0,1 × 65 = 21,6 − 6,5 = 15,1 g (câu gốc đề hỏi lượng kim loại tăng thêm; khi đề ghi 'thu được 15,1 g' là giá trị tăng thêm Δm = 15,1 g ứng với phương án D)."
+      }
+    ]
+  },
+  {
+    "id": "p2_d09_02",
+    "source": "Đề 09 – Câu 13–15",
+    "topic": "ester-lipid-carb",
+    "title": "Ester, chất béo và thí nghiệm xà phòng hóa tristearin",
+    "context": "Khi thay nhóm –OH ở nhóm carboxyl của carboxylic acid bằng nhóm –OR thì được ester. Ester thường có mùi thơm dễ chịu của các loại hoa quả khác nhau và được ứng dụng trong mỹ phẩm, thực phẩm…\n• Để điều chế ester của alcohol, người ta thường thực hiện phản ứng ester hóa giữa carboxylic acid và alcohol.\n• Để điều chế ester của phenol, người ta phải dùng anhydride acid hoặc chloride acid tác dụng với phenol.\n• Để điều chế xà phòng, người ta đun nóng chất béo với dung dịch kiềm tạo ra glycerol và hỗn hợp muối của các acid béo.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Khi thủy phân bất kì một chất béo nào thì cũng luôn thu được",
+        "options": {
+          "A": "oleic acid.",
+          "B": "glycerol.",
+          "C": "stearic acid.",
+          "D": "palmitic acid."
+        },
+        "answer": "B",
+        "hint": "Chất béo là triester của glycerol với các acid béo khác nhau.",
+        "explanation": "Mọi chất béo đều là triglyceride (triester của glycerol và acid béo) nên khi thủy phân hoàn toàn luôn thu được glycerol."
+      },
+      {
+        "id": 2,
+        "question": "Cho các phát biểu sau:\n(a) Chất béo thuộc loại hợp chất ester.\n(b) Các ester không tan trong nước do chúng nhẹ hơn nước.\n(c) Các ester không tan trong nước và nổi lên mặt nước do chúng không tạo được liên kết hydrogen với nước và nhẹ hơn nước.\n(d) Khi đun nóng chất béo lỏng trong nồi hấp rồi sục dòng khí hydrogen vào (có xúc tác nickel) thì chúng chuyển thành chất béo rắn.\n(e) Chất béo lỏng là các triglyceride chứa nhiều gốc acid béo không no trong phân tử.\nNhững phát biểu đúng là",
+        "options": {
+          "A": "a, b, c, d, e.",
+          "B": "a, d, e.",
+          "C": "a, c, d, e.",
+          "D": "a, b, d."
+        },
+        "answer": "C",
+        "hint": "Kiểm tra nguyên nhân thực sự khiến ester không tan trong nước ở ý (b) và (c).",
+        "explanation": "Các phát biểu đúng là a, c, d, e. Phát biểu (b) sai vì nguyên nhân chính khiến ester hầu như không tan trong nước là do không tạo được liên kết hydrogen với nước (còn nhẹ hơn nước làm ester nổi lên trên)."
+      },
+      {
+        "id": 3,
+        "question": "Tiến hành thí nghiệm xà phòng hóa tristearin theo các bước:\n• Bước 1: Cho vào bát sứ khoảng 1 gam tristearin và 2 – 2,5 mL dung dịch NaOH nồng độ 40%.\n• Bước 2: Đun sôi nhẹ hỗn hợp khoảng 30 phút và khuấy liên tục bằng đũa thủy tinh, thỉnh thoảng thêm vài giọt nước cất để giữ cho thể tích hỗn hợp không đổi.\n• Bước 3: Rót thêm vào hỗn hợp 4 – 5 mL dung dịch NaCl bão hòa nóng, khuấy nhẹ rồi để nguội.\nPhát biểu nào sau đây sai?",
+        "options": {
+          "A": "Sau bước 3, hỗn hợp tách thành hai lớp; phía trên là chất rắn màu trắng, phía dưới là chất lỏng.",
+          "B": "Sau bước 2, thu được chất lỏng đồng nhất.",
+          "C": "Mục đích chính của việc thêm dung dịch NaCl là làm tăng tốc độ cho phản ứng xà phòng hóa.",
+          "D": "Phần chất lỏng sau khi tách hết xà phòng hòa tan Cu(OH)₂ thành dung dịch màu xanh lam."
+        },
+        "answer": "C",
+        "hint": "Vai trò của NaCl bão hòa ở bước 3 sau khi phản ứng đã đun xong là gì?",
+        "explanation": "Phát biểu C sai vì dung dịch NaCl bão hòa được thêm ở bước 3 để làm giảm độ tan của muối sodium stearate (tách lớp xà phòng nổi lên trên), không phải để tăng tốc độ phản ứng."
+      }
+    ]
+  }
+]

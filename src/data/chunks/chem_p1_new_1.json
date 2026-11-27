@@ -1,0 +1,458 @@
+[
+  {
+    "id": "p1_new_01",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Cấu tạo nguyên tử và phổ khối lượng đồng vị",
+    "context": "Phổ khối lượng (MS) của nguyên tố chlorine tự nhiên cho thấy có hai đồng vị bền là ³⁵Cl (chiếm 75,77% số nguyên tử) và ³⁷Cl (chiếm 24,23% số nguyên tử). Cho Z(Cl) = 17.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hạt nhân của hai đồng vị ³⁵Cl và ³⁷Cl đều có chứa 17 proton.",
+        "answer": "T",
+        "hint": "Các đồng vị của cùng một nguyên tố có cùng số hiệu nguyên tử Z.",
+        "explanation": "Đúng. Số proton bằng số hiệu nguyên tử Z = 17 đối với mọi đồng vị của chlorine."
+      },
+      {
+        "id": "b",
+        "text": "Số neutron trong hạt nhân nguyên tử ³⁷Cl nhiều hơn trong ³⁵Cl là 2 hạt.",
+        "answer": "T",
+        "hint": "Số neutron N = A − Z.",
+        "explanation": "Đúng. ³⁵Cl có 35 − 17 = 18 neutron, ³⁷Cl có 37 − 17 = 20 neutron, chênh lệch 2 hạt."
+      },
+      {
+        "id": "c",
+        "text": "Nguyên tử khối trung bình của chlorine theo số liệu trên là 35,48.",
+        "answer": "T",
+        "hint": "Tính Ā = (35 × 75,77 + 37 × 24,23) / 100.",
+        "explanation": "Đúng. Ā(Cl) = (35 × 75,77 + 37 × 24,23) / 100 = 35,4846 ≈ 35,48."
+      },
+      {
+        "id": "d",
+        "text": "Ở trạng thái cơ bản, nguyên tử Cl có 3 electron độc thân ở phân lớp 3p.",
+        "answer": "F",
+        "hint": "Viết cấu hình electron của Cl (Z = 17): 1s²2s²2p⁶3s²3p⁵.",
+        "explanation": "Sai. Phân lớp 3p⁵ có 5 electron xếp vào 3 orbital, nên chỉ còn 1 electron độc thân (hai cặp ghép đôi và một electron độc thân)."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_02",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Orbital nguyên tử (AO) và quy tắc phân bố electron",
+    "context": "Xét hai nguyên tố X (Z = 11) và Y (Z = 16) trong bảng tuần hoàn các nguyên tố hóa học.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nguyên tử X thuộc loại nguyên tố s, nằm ở chu kì 3, nhóm IA.",
+        "answer": "T",
+        "hint": "Viết cấu hình electron của X (Z = 11): [Ne]3s¹.",
+        "explanation": "Đúng. X (Na, Z = 11) có cấu hình 1s²2s²2p⁶3s¹ nên là nguyên tố s, thuộc chu kì 3, nhóm IA."
+      },
+      {
+        "id": "b",
+        "text": "Ở trạng thái cơ bản, nguyên tử Y có 6 orbital chứa electron.",
+        "answer": "F",
+        "hint": "Đếm số orbital đã điền electron ở các phân lớp 1s, 2s, 2p, 3s, 3p của Y (Z = 16).",
+        "explanation": "Sai. Cấu hình của Y (S, Z = 16) là 1s²2s²2p⁶3s²3p⁴. Tổng số orbital chứa e = 1 (1s) + 1 (2s) + 3 (2p) + 1 (3s) + 3 (3p⁴ theo quy tắc Hund có 3 AO đều chứa e) = 9 orbital."
+      },
+      {
+        "id": "c",
+        "text": "Orbital 3s của X có dạng hình cầu, còn các orbital 3p của Y có dạng hình số 8 nổi.",
+        "answer": "T",
+        "hint": "Nhớ lại hình dạng đặc trưng của AO s và AO p.",
+        "explanation": "Đúng. Mọi AO s đều có dạng hình cầu đối xứng, còn các AO p (pₓ, pᵧ, p_z) có dạng hình số 8 nổi định hướng theo 3 trục tọa độ."
+      },
+      {
+        "id": "d",
+        "text": "Khi tạo thành hợp chất ion giữa X và Y, công thức phân tử của hợp chất là X₂Y.",
+        "answer": "T",
+        "hint": "X dễ nhường 1e tạo X⁺; Y dễ nhận 2e tạo Y²⁻.",
+        "explanation": "Đúng. Na nhường 1e thành Na⁺, S nhận 2e thành S²⁻, kết hợp tạo hợp chất ion Na₂S (X₂Y)."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_03",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Xu hướng biến đổi tính chất trong Bảng tuần hoàn",
+    "context": "Cho bốn nguyên tố thuộc chu kì 2 và 3: C (Z = 6), N (Z = 7), Si (Z = 14) và P (Z = 15).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Bán kính nguyên tử tăng dần theo thứ tự: N < C < P < Si.",
+        "answer": "T",
+        "hint": "Trong một chu kì từ trái sang phải R giảm; từ trên xuống dưới theo nhóm R tăng.",
+        "explanation": "Đúng. Chu kì 2: R(N) < R(C); chu kì 3: R(P) < R(Si); chu kì 3 có 3 lớp e nên lớn hơn chu kì 2 → N < C < P < Si."
+      },
+      {
+        "id": "b",
+        "text": "Độ âm điện của nguyên tử P lớn hơn độ âm điện của nguyên tử N.",
+        "answer": "F",
+        "hint": "Trong cùng nhóm VA, từ trên xuống dưới độ âm điện giảm dần.",
+        "explanation": "Sai. N và P cùng nhóm VA, N ở chu kì 2 có bán kính nhỏ hơn nên hút electron mạnh hơn, độ âm điện của N (3,04) lớn hơn P (2,19)."
+      },
+      {
+        "id": "c",
+        "text": "Hydroxide ứng với hóa trị cao nhất của P (H₃PO₄) có tính acid mạnh hơn hydroxide của Si (H₂SiO₃).",
+        "answer": "T",
+        "hint": "Trong cùng chu kì 3, từ trái sang phải tính phi kim tăng nên tính acid của hydroxide tương ứng tăng.",
+        "explanation": "Đúng. Theo chiều Si → P trong chu kì 3, tính phi kim tăng dẫn đến tính acid tăng: H₂SiO₃ < H₃PO₄."
+      },
+      {
+        "id": "d",
+        "text": "Oxide cao nhất của cả bốn nguyên tố trên đều có công thức dạng RO₂.",
+        "answer": "F",
+        "hint": "C và Si thuộc nhóm IVA, còn N và P thuộc nhóm VA.",
+        "explanation": "Sai. C và Si có oxide cao nhất dạng RO₂ (CO₂, SiO₂), còn N và P thuộc nhóm VA có oxide cao nhất dạng R₂O₅ (N₂O₅, P₂O₅)."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_04",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Liên kết hóa học, liên kết hydrogen và nhiệt độ sôi",
+    "context": "Cho giá trị nhiệt độ sôi ở áp suất 1 atm của các hợp chất: H₂O (100 °C), NH₃ (−33,3 °C), CH₄ (−161,5 °C), HF (19,5 °C) và HCl (−85,1 °C).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nhiệt độ sôi của H₂O, HF và NH₃ cao bất thường so với CH₄ là do giữa các phân tử chúng tạo được liên kết hydrogen liên phân tử.",
+        "answer": "T",
+        "hint": "Liên kết hydrogen hình thành khi H gắn với nguyên tử có độ âm điện lớn F, O, N.",
+        "explanation": "Đúng. Các phân tử HF, H₂O, NH₃ đều tạo được liên kết hydrogen liên phân tử làm tăng mạnh nhiệt độ sôi so với CH₄ (không có liên kết hydrogen)."
+      },
+      {
+        "id": "b",
+        "text": "Trong phân tử H₂O, liên kết giữa nguyên tử O và mỗi nguyên tử H là liên kết cộng hóa trị không phân cực.",
+        "answer": "F",
+        "hint": "So sánh độ âm điện của O (3,44) và H (2,20).",
+        "explanation": "Sai. Hiệu độ âm điện Δχ = 3,44 − 2,20 = 1,24 (nằm trong khoảng 0,4 đến < 1,7) nên liên kết O–H là liên kết cộng hóa trị phân cực."
+      },
+      {
+        "id": "c",
+        "text": "Nhiệt độ sôi của HF cao hơn HCl chủ yếu là do phân tử khối của HF lớn hơn HCl.",
+        "answer": "F",
+        "hint": "M(HF) = 20 < M(HCl) = 36,5.",
+        "explanation": "Sai. Phân tử khối của HF (20) nhỏ hơn HCl (36,5), nhưng HF có nhiệt độ sôi cao hơn nhiều (+19,5 °C so với −85,1 °C) nhờ liên kết hydrogen liên phân tử rất bền."
+      },
+      {
+        "id": "d",
+        "text": "NH₃ tan rất tốt trong nước một phần nhờ tạo được liên kết hydrogen với các phân tử nước.",
+        "answer": "T",
+        "hint": "Nguyên tử N của NH₃ và các nguyên tử H có thể tạo liên kết hydrogen với H₂O.",
+        "explanation": "Đúng. Giữa phân tử NH₃ và H₂O hình thành mạng lưới liên kết hydrogen (H₂N–H···OH₂ và H₃N···H–OH) giúp NH₃ tan rất nhiều trong nước."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_05",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Số oxi hóa và cân bằng phản ứng oxi hóa – khử",
+    "context": "Trong phòng thí nghiệm, khí chlorine có thể được điều chế bằng cách cho dung dịch HCl đặc tác dụng với tinh thể KMnO₄ theo sơ đồ phản ứng:\nKMnO₄(s) + HCl(aq) → KCl(aq) + MnCl₂(aq) + Cl₂(g) + H₂O(l)",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Số oxi hóa của nguyên tử Mn giảm từ +7 trong KMnO₄ xuống +2 trong MnCl₂.",
+        "answer": "T",
+        "hint": "Tính số oxi hóa của Mn từ tổng đại số bằng 0 với K(+1) và O(−2).",
+        "explanation": "Đúng. Trong KMnO₄, Mn có số oxi hóa +7; trong MnCl₂, Mn có số oxi hóa +2. KMnO₄ đóng vai trò chất oxi hóa."
+      },
+      {
+        "id": "b",
+        "text": "Trong phản ứng trên, toàn bộ lượng HCl tham gia đều đóng vai trò là chất khử.",
+        "answer": "F",
+        "hint": "Kiểm tra số mol HCl chuyển thành Cl₂ và số mol tạo muối KCl, MnCl₂.",
+        "explanation": "Sai. Trong phương trình cân bằng 2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O, có 10/16 phân tử HCl đóng vai trò chất khử (tạo 5Cl₂) và 6/16 phân tử HCl đóng vai trò môi trường tạo muối."
+      },
+      {
+        "id": "c",
+        "text": "Hệ số cân bằng nguyên, tối giản của KMnO₄ và Cl₂ trong phương trình lần lượt là 2 và 5.",
+        "answer": "T",
+        "hint": "Cân bằng electron: Mn⁺⁷ + 5e → Mn⁺² (×2) và 2Cl⁻¹ → Cl₂ + 2e (×5).",
+        "explanation": "Đúng. Phương trình cân bằng tối giản: 2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O."
+      },
+      {
+        "id": "d",
+        "text": "Nếu dùng 0,2 mol KMnO₄ tác dụng hoàn toàn với lượng dư HCl đặc thì thể tích khí Cl₂ thu được ở đkc (24,79 L/mol) là 12,395 lít.",
+        "answer": "T",
+        "hint": "Theo phương trình, n(Cl₂) = 2,5 × n(KMnO₄).",
+        "explanation": "Đúng. n(Cl₂) = (5/2) × 0,2 = 0,5 mol → V(Cl₂) = 0,5 × 24,79 = 12,395 lít."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_06",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Năng lượng hóa học và biến thiên enthalpy phản ứng",
+    "context": "Cho hai phương trình nhiệt hóa học sau ở điều kiện chuẩn:\n(1) CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)    ΔᵣH°₂₉₈ = −890,3 kJ\n(2) N₂(g) + O₂(g) → 2NO(g)    ΔᵣH°₂₉₈ = +180,6 kJ",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phản ứng (1) là phản ứng tỏa nhiệt và phản ứng (2) là phản ứng thu nhiệt.",
+        "answer": "T",
+        "hint": "Quy ước dấu: ΔᵣH° < 0 là tỏa nhiệt, ΔᵣH° > 0 là thu nhiệt.",
+        "explanation": "Đúng. Phản ứng (1) có ΔᵣH°₂₉₈ < 0 nên tỏa nhiệt; phản ứng (2) có ΔᵣH°₂₉₈ > 0 nên thu nhiệt."
+      },
+      {
+        "id": "b",
+        "text": "Trong phản ứng (1), tổng năng lượng của các chất tham gia phản ứng nhỏ hơn tổng năng lượng của các sản phẩm.",
+        "answer": "F",
+        "hint": "Phản ứng tỏa nhiệt giải phóng bớt năng lượng ra môi trường.",
+        "explanation": "Sai. Vì phản ứng (1) tỏa nhiệt (ΔᵣH° < 0) nên tổng enthalpy (năng lượng) của các chất đầu lớn hơn các sản phẩm."
+      },
+      {
+        "id": "c",
+        "text": "Nhiệt tạo thành chuẩn của khí NO(g) bằng +90,3 kJ/mol.",
+        "answer": "T",
+        "hint": "Phương trình (2) tạo ra 2 mol NO(g) từ các đơn chất bền N₂(g) và O₂(g).",
+        "explanation": "Đúng. ΔfH°₂₉₈(NO, g) = ΔᵣH°₂₉₈(2) / 2 = +180,6 / 2 = +90,3 kJ/mol."
+      },
+      {
+        "id": "d",
+        "text": "Khi đốt cháy hoàn toàn 4,0 gam khí methane theo phản ứng (1), lượng nhiệt giải phóng ra môi trường là 222,575 kJ.",
+        "answer": "T",
+        "hint": "n(CH₄) = 4,0 / 16 = 0,25 mol.",
+        "explanation": "Đúng. Nhiệt lượng tỏa ra = 0,25 × 890,3 = 222,575 kJ."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_07",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Tính biến thiên enthalpy từ năng lượng liên kết",
+    "context": "Phản ứng tổng hợp hydrogen chloride trong công nghiệp: H₂(g) + Cl₂(g) → 2HCl(g). Biết năng lượng liên kết (E_b) ở 298 K như sau: E_b(H–H) = 436 kJ/mol; E_b(Cl–Cl) = 243 kJ/mol; E_b(H–Cl) = 432 kJ/mol.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Biến thiên enthalpy chuẩn của phản ứng được tính theo công thức ΔᵣH°₂₉₈ = ΣE_b(chất đầu) − ΣE_b(sản phẩm).",
+        "answer": "T",
+        "hint": "Cần cung cấp năng lượng để phá vỡ liên kết chất đầu và thu được năng lượng khi hình thành liên kết sản phẩm.",
+        "explanation": "Đúng. Với các chất ở thể khí, ΔᵣH°₂₉₈ ≈ ΣE_b(cđ) − ΣE_b(sp)."
+      },
+      {
+        "id": "b",
+        "text": "Giá trị biến thiên enthalpy chuẩn của phản ứng trên là −185 kJ.",
+        "answer": "T",
+        "hint": "ΔᵣH°₂₉₈ = 436 + 243 − 2 × 432.",
+        "explanation": "Đúng. ΔᵣH°₂₉₈ = (436 + 243) − 2 × 432 = 679 − 864 = −185 kJ."
+      },
+      {
+        "id": "c",
+        "text": "Nhiệt tạo thành chuẩn của khí HCl(g) tính theo năng lượng liên kết là −185 kJ/mol.",
+        "answer": "F",
+        "hint": "Phương trình trên tạo ra 2 mol HCl(g).",
+        "explanation": "Sai. Nhiệt tạo thành chuẩn tính cho 1 mol HCl(g), nên ΔfH°₂₉₈(HCl, g) = −185 / 2 = −92,5 kJ/mol."
+      },
+      {
+        "id": "d",
+        "text": "Liên kết trong phân tử HCl bền hơn liên kết trong phân tử Cl₂.",
+        "answer": "T",
+        "hint": "So sánh E_b(H–Cl) = 432 kJ/mol và E_b(Cl–Cl) = 243 kJ/mol.",
+        "explanation": "Đúng. Năng lượng liên kết H–Cl (432 kJ/mol) lớn hơn nhiều so với Cl–Cl (243 kJ/mol) nên liên kết H–Cl bền vững hơn."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_08",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Các yếu tố ảnh hưởng đến tốc độ phản ứng",
+    "context": "Cho phản ứng hóa học đơn giản: 2NO(g) + O₂(g) → 2NO₂(g) có biểu thức tốc độ tức thời v = k·[NO]²·[O₂].",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nếu giữ nguyên nồng độ O₂ và tăng nồng độ NO lên 2 lần thì tốc độ phản ứng tăng lên 4 lần.",
+        "answer": "T",
+        "hint": "Thay [NO] mới = 2[NO] vào biểu thức v = k·[NO]²·[O₂].",
+        "explanation": "Đúng. Vì bậc của NO trong biểu thức tốc độ là 2 nên khi [NO] tăng 2 lần, tốc độ phản ứng tăng 2² = 4 lần."
+      },
+      {
+        "id": "b",
+        "text": "Hằng số tốc độ phản ứng k chỉ phụ thuộc vào bản chất chất phản ứng và nhiệt độ, không phụ thuộc vào nồng độ.",
+        "answer": "T",
+        "hint": "Nhớ lại ý nghĩa của hằng số tốc độ k trong định luật tác dụng khối lượng.",
+        "explanation": "Đúng. Hằng số tốc độ k đặc trưng cho từng phản ứng ở một nhiệt độ xác định (và xúc tác nếu có), không phụ thuộc vào nồng độ chất phản ứng."
+      },
+      {
+        "id": "c",
+        "text": "Khi giảm thể tích bình phản ứng đi 2 lần (ở nhiệt độ không đổi), tốc độ phản ứng tăng lên 8 lần.",
+        "answer": "T",
+        "hint": "Thể tích bình giảm 2 lần làm nồng độ cả NO và O₂ cùng tăng 2 lần.",
+        "explanation": "Đúng. Cả [NO] và [O₂] đều tăng 2 lần nên v' = k·(2[NO])²·(2[O₂]) = 8v."
+      },
+      {
+        "id": "d",
+        "text": "Chất xúc tác làm tăng tốc độ phản ứng bằng cách làm tăng năng lượng hoạt hóa của phản ứng.",
+        "answer": "F",
+        "hint": "Chất xúc tác tạo ra con đường phản ứng mới có hàng rào năng lượng thấp hơn hay cao hơn?",
+        "explanation": "Sai. Chất xúc tác làm tăng tốc độ phản ứng bằng cách làm GIẢM năng lượng hoạt hóa của phản ứng."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_09",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Hệ số nhiệt độ Van't Hoff trong bảo quản thực phẩm",
+    "context": "Một phản ứng oxi hóa làm hỏng thực phẩm có hệ số nhiệt độ Van't Hoff γ = 2. Ở 25 °C, tốc độ phản ứng làm hỏng là v₁ và thực phẩm giữ được tươi trong 2 ngày.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Công thức liên hệ tốc độ phản ứng theo nhiệt độ là v₂ / v₁ = γ^((T₂ − T₁)/10).",
+        "answer": "T",
+        "hint": "Nhắc lại quy tắc gần đúng Van't Hoff.",
+        "explanation": "Đúng. Theo quy tắc Van't Hoff, khi nhiệt độ tăng thêm 10 °C thì tốc độ phản ứng tăng lên γ lần."
+      },
+      {
+        "id": "b",
+        "text": "Nếu bảo quản thực phẩm trong tủ lạnh ở 5 °C, tốc độ phản ứng hỏng giảm đi 4 lần so với ở 25 °C.",
+        "answer": "T",
+        "hint": "Tính v(25)/v(5) = 2^((25 − 5)/10).",
+        "explanation": "Đúng. Độ chênh lệch nhiệt độ là 20 °C nên tốc độ giảm 2² = 4 lần."
+      },
+      {
+        "id": "c",
+        "text": "Với mức giảm tốc độ trên, thời gian giữ tươi thực phẩm ở 5 °C tăng lên gấp đôi (4 ngày).",
+        "answer": "F",
+        "hint": "Thời gian phản ứng tỉ lệ nghịch với tốc độ phản ứng.",
+        "explanation": "Sai. Tốc độ phản ứng giảm 4 lần thì thời gian giữ thực phẩm tăng lên 4 lần: 2 × 4 = 8 ngày."
+      },
+      {
+        "id": "d",
+        "text": "Nếu tăng nhiệt độ lên 45 °C, tốc độ phản ứng làm hỏng thực phẩm gấp 4 lần so với ở 25 °C.",
+        "answer": "T",
+        "hint": "Tính v(45)/v(25) = 2^((45 − 25)/10).",
+        "explanation": "Đúng. Từ 25 °C lên 45 °C tăng 20 °C nên tốc độ tăng 2² = 4 lần."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_10",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Tính chất vật lí và hóa học của các halogen",
+    "context": "Nhóm VIIA gồm các nguyên tố halogen: fluorine (F), chlorine (Cl), bromine (Br), iodine (I).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Ở điều kiện thường, F₂ và Cl₂ là chất khí, Br₂ là chất lỏng và I₂ là chất rắn.",
+        "answer": "T",
+        "hint": "Tương tác Van der Waals tăng dần từ F₂ đến I₂.",
+        "explanation": "Đúng. Khi phân tử khối và kích thước đám mây electron tăng từ F₂ → Cl₂ → Br₂ → I₂, tương tác Van der Waals tăng nên trạng thái chuyển từ khí → lỏng → rắn."
+      },
+      {
+        "id": "b",
+        "text": "Tính oxi hóa của các đơn chất halogen giảm dần theo chiều F₂ > Cl₂ > Br₂ > I₂.",
+        "answer": "T",
+        "hint": "Bán kính nguyên tử tăng dần làm khả năng nhận 1 electron giảm dần.",
+        "explanation": "Đúng. Từ F₂ đến I₂, độ âm điện giảm nên tính oxi hóa giảm dần."
+      },
+      {
+        "id": "c",
+        "text": "Sục khí Cl₂ vào dung dịch NaF sẽ đẩy được khí F₂ ra khỏi dung dịch muối.",
+        "answer": "F",
+        "hint": "Chỉ halogen có tính oxi hóa mạnh hơn mới đẩy được halogen yếu hơn ra khỏi dung dịch muối halide.",
+        "explanation": "Sai. Tính oxi hóa của Cl₂ yếu hơn F₂ (và F₂ còn phản ứng mãnh liệt với nước) nên Cl₂ không đẩy được F₂ ra khỏi dung dịch NaF."
+      },
+      {
+        "id": "d",
+        "text": "Trong phản ứng Cl₂ + H₂O ⇌ HCl + HClO, chlorine vừa đóng vai trò chất oxi hóa, vừa đóng vai trò chất khử.",
+        "answer": "T",
+        "hint": "Kiểm tra số oxi hóa của Cl trong Cl₂ (0), HCl (−1) và HClO (+1).",
+        "explanation": "Đúng. Nguyên tử Cl(0) vừa giảm xuống −1 (trong HCl) vừa tăng lên +1 (trong HClO) nên Cl₂ tự oxi hóa – khử."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_11",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Nước Javel và chloride vôi trong khử trùng",
+    "context": "Nước Javel được sản xuất bằng cách cho khí chlorine tác dụng với dung dịch sodium hydroxide nguội, được dùng phổ biến để tẩy trắng vải sợi và khử khuẩn.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Thành phần chất tan chính trong nước Javel gồm NaCl và NaClO.",
+        "answer": "T",
+        "hint": "Viết phương trình Cl₂ + 2NaOH → NaCl + NaClO + H₂O.",
+        "explanation": "Đúng. Phản ứng ở nhiệt độ thường tạo hỗn hợp muối NaCl và sodium hypochlorite (NaClO)."
+      },
+      {
+        "id": "b",
+        "text": "Tính tẩy màu và sát trùng của nước Javel là do tính khử mạnh của ion Cl⁻.",
+        "answer": "F",
+        "hint": "Tác nhân tẩy màu trong nước Javel là ion ClO⁻ chứa Cl(+1).",
+        "explanation": "Sai. Khả năng tẩy màu và sát khuẩn của nước Javel là do tính oxi hóa rất mạnh của sodium hypochlorite (NaClO, hay ion ClO⁻)."
+      },
+      {
+        "id": "c",
+        "text": "Không được trộn nước Javel với dung dịch hydrochloric acid (chất tẩy rửa chứa acid) vì có thể giải phóng khí chlorine độc hại.",
+        "answer": "T",
+        "hint": "Ion ClO⁻ tác dụng với H⁺ và Cl⁻ trong HCl sinh khí Cl₂.",
+        "explanation": "Đúng. Phản ứng NaClO + 2HCl → NaCl + Cl₂↑ + H₂O giải phóng khí Cl₂ rất độc, nguy hiểm cho người sử dụng."
+      },
+      {
+        "id": "d",
+        "text": "Trong công nghiệp, nước Javel được điều chế bằng cách điện phân dung dịch NaCl không có màng ngăn.",
+        "answer": "T",
+        "hint": "Khi không có màng ngăn, Cl₂ ở anode phản ứng ngay với NaOH tạo thành ở cathode.",
+        "explanation": "Đúng. Điện phân dung dịch NaCl không màng ngăn giúp Cl₂ khuếch tán và phản ứng trực tiếp với NaOH sinh ra NaClO."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_12",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Tính acid của dãy HX và nhận biết ion halide",
+    "context": "Cho bốn dung dịch riêng biệt chứa các chất tan: HF, HCl, NaBr và NaI.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong các hydrohalic acid, HF là acid yếu nhất còn HI là acid mạnh nhất.",
+        "answer": "T",
+        "hint": "Từ HF đến HI, độ dài liên kết H–X tăng dần nên khả năng phân li H⁺ tăng dần.",
+        "explanation": "Đúng. HF là acid yếu (vì liên kết H–F rất bền và có liên kết hydrogen), còn HCl, HBr, HI là các acid mạnh với lực acid tăng dần: HF < HCl < HBr < HI."
+      },
+      {
+        "id": "b",
+        "text": "Dung dịch HF được đựng trong lọ thủy tinh thông thường để bảo quản lâu dài.",
+        "answer": "F",
+        "hint": "HF có khả năng phản ứng với SiO₂ trong thủy tinh.",
+        "explanation": "Sai. HF ăn mòn thủy tinh theo phản ứng SiO₂ + 4HF → SiF₄↑ + 2H₂O nên phải đựng trong bình nhựa (PE, PTFE)."
+      },
+      {
+        "id": "c",
+        "text": "Dùng dung dịch AgNO₃ có thể phân biệt được ba dung dịch NaCl, NaBr và NaI dựa vào màu sắc kết tủa.",
+        "answer": "T",
+        "hint": "Nhớ lại màu sắc của AgCl, AgBr và AgI.",
+        "explanation": "Đúng. AgCl kết tủa trắng, AgBr kết tủa vàng nhạt, AgI kết tủa vàng đậm."
+      },
+      {
+        "id": "d",
+        "text": "Cho dung dịch H₂SO₄ đặc tác dụng với tinh thể NaBr đun nóng chỉ thu được khí HBr không màu.",
+        "answer": "F",
+        "hint": "Ion Br⁻ có tính khử đủ mạnh để khử S⁺⁶ trong H₂SO₄ đặc thành SO₂.",
+        "explanation": "Sai. H₂SO₄ đặc oxi hóa một phần HBr sinh ra hơi Br₂ màu nâu đỏ và khí SO₂: 2NaBr + 2H₂SO₄(đặc) → Na₂SO₄ + Br₂ + SO₂↑ + 2H₂O."
+      }
+    ]
+  }
+]

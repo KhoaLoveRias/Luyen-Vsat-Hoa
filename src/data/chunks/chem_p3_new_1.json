@@ -1,0 +1,472 @@
+[
+  {
+    "id": "p3_new_01",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Cấu hình electron và vị trí nguyên tố trong Bảng tuần hoàn",
+    "instruction": "Ghép mỗi nguyên tử/ion ở Cột A (1–4) với đặc điểm cấu hình electron đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "1s²2s²2p⁶3s²3p⁶ (có 8 electron lớp ngoài cùng).",
+      "B": "Thuộc chu kì 3, nhóm IIIA, có 1 electron độc thân ở phân lớp 3p.",
+      "C": "[Ar]3d⁶4s² (thuộc nhóm VIIIB, chu kì 4).",
+      "D": "Thuộc chu kì 3, nhóm VIA, có 2 electron độc thân.",
+      "E": "[Ar]3d⁵4s² (thuộc chu kì 3, nhóm VIIA).",
+      "F": "Có 5 electron ở phân lớp ngoài cùng 4s."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Nguyên tử Aluminium (Al, Z = 13) ở trạng thái cơ bản",
+        "answer": "B",
+        "hint": "Cấu hình của Al là 1s²2s²2p⁶3s²3p¹.",
+        "explanation": "Al (Z = 13) có 3 lớp e (chu kì 3), 3 electron hóa trị (nhóm IIIA) và 1 electron độc thân ở 3p¹."
+      },
+      {
+        "id": 2,
+        "text": "Nguyên tử Sulfur (S, Z = 16) ở trạng thái cơ bản",
+        "answer": "D",
+        "hint": "Phân lớp ngoài cùng 3p⁴ có 1 cặp ghép đôi và 2 electron độc thân.",
+        "explanation": "S (Z = 16) có cấu hình [Ne]3s²3p⁴ nên thuộc chu kì 3, nhóm VIA và có 2 electron độc thân ở 3p."
+      },
+      {
+        "id": 3,
+        "text": "Cation K⁺ (biết K có Z = 19)",
+        "answer": "A",
+        "hint": "Nguyên tử K ([Ar]4s¹) nhường 1 electron ở 4s¹.",
+        "explanation": "K⁺ còn 18 electron nên có cấu hình bền vững giống khí hiếm Ar: 1s²2s²2p⁶3s²3p⁶."
+      },
+      {
+        "id": 4,
+        "text": "Nguyên tử Iron (Fe, Z = 26) ở trạng thái cơ bản",
+        "answer": "C",
+        "hint": "Thứ tự điền mức năng lượng là 4s² trước rồi đến 3d⁶.",
+        "explanation": "Fe (Z = 26) có cấu hình [Ar]3d⁶4s², có 8 electron hóa trị nên thuộc chu kì 4, nhóm VIIIB."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (nhầm chu kì 3 với [Ar]3d⁵4s² của Mn chu kì 4) và F (phân lớp s tối đa chỉ chứa 2 electron) đều sai quy tắc lượng tử."
+  },
+  {
+    "id": "p3_new_02",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Quy luật biến đổi tính chất nguyên tố trong Bảng tuần hoàn",
+    "instruction": "Ghép mỗi đại lượng/tính chất ở Cột A (1–4) với nhận định đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Fluorine (F) là nguyên tố có độ âm điện lớn nhất trong bảng tuần hoàn.",
+      "B": "Giảm dần do điện tích hạt nhân tăng trong khi số lớp electron không đổi.",
+      "C": "Tăng dần do số lớp electron tăng nhanh qua từng chu kì.",
+      "D": "Tính kim loại tăng dần, đồng thời tính base của hydroxide tương ứng tăng dần.",
+      "E": "Tăng dần trong một chu kì từ trái sang phải.",
+      "F": "Độ âm điện tăng dần từ trên xuống dưới trong một nhóm A."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Biến đổi bán kính nguyên tử trong một chu kì (từ trái sang phải, trừ khí hiếm)",
+        "answer": "B",
+        "hint": "Số lớp electron giữ nguyên nhưng lực hút giữa hạt nhân và lớp vỏ tăng.",
+        "explanation": "Trong cùng chu kì từ trái sang phải, điện tích hạt nhân tăng dần hút lớp vỏ electron vào gần hơn nên bán kính nguyên tử giảm dần."
+      },
+      {
+        "id": 2,
+        "text": "Biến đổi bán kính nguyên tử trong một nhóm A (từ trên xuống dưới)",
+        "answer": "C",
+        "hint": "Mỗi bước xuống dưới thêm một lớp electron mới.",
+        "explanation": "Từ trên xuống dưới trong một nhóm A, số lớp electron tăng lên khiến bán kính nguyên tử tăng dần."
+      },
+      {
+        "id": 3,
+        "text": "Nguyên tố có khả năng hút cặp electron liên kết mạnh nhất",
+        "answer": "A",
+        "hint": "Nguyên tố đứng ở góc trên bên phải của các nguyên tố phi kim.",
+        "explanation": "Fluorine (χ = 3,98) có bán kính nhỏ và điện tích hạt nhân hiệu dụng lớn nên có độ âm điện lớn nhất."
+      },
+      {
+        "id": 4,
+        "text": "Biến đổi tính chất của các nguyên tố kim loại trong nhóm IA từ Li đến Cs",
+        "answer": "D",
+        "hint": "Bán kính tăng làm electron lớp ngoài cùng dễ tách khỏi nguyên tử hơn.",
+        "explanation": "Từ Li đến Cs, tính kim loại tăng dần và tính base của các hydroxide MOH tăng dần."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (ngược chiều với bán kính trong chu kì) và F (trong nhóm A độ âm điện giảm dần từ trên xuống dưới)."
+  },
+  {
+    "id": "p3_new_03",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Phân loại liên kết hóa học và tương tác liên phân tử",
+    "instruction": "Ghép mỗi chất hoặc hiện tượng ở Cột A (1–4) với bản chất liên kết phù hợp ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Liên kết ion được tạo thành bởi lực hút tĩnh điện giữa cation Na⁺ và anion Cl⁻.",
+      "B": "Liên kết cộng hóa trị không phân cực (hiệu độ âm điện bằng 0).",
+      "C": "Liên kết cộng hóa trị phân cực (cặp electron dùng chung lệch về phía nguyên tử có độ âm điện lớn hơn).",
+      "D": "Liên kết hydrogen liên phân tử giúp tăng mạnh nhiệt độ sôi.",
+      "E": "Liên kết cho – nhận giữa hai nguyên tử kim loại.",
+      "F": "Tinh thể nguyên tử kim cương chỉ chứa liên kết Van der Waals."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Bản chất liên kết trong tinh thể muối ăn NaCl",
+        "answer": "A",
+        "hint": "Na nhường 1e cho Cl tạo thành các ion trái dấu.",
+        "explanation": "Hiệu độ âm điện giữa Cl (3,16) và Na (0,93) lớn hơn 1,7 tạo hợp chất ion điển hình Na⁺Cl⁻."
+      },
+      {
+        "id": 2,
+        "text": "Liên kết trong phân tử khí N₂ hoặc Cl₂",
+        "answer": "B",
+        "hint": "Hai nguyên tử giống hệt nhau có độ âm điện bằng nhau.",
+        "explanation": "Cặp electron chung nằm chính giữa hai nguyên tử giống nhau nên liên kết cộng hóa trị không phân cực."
+      },
+      {
+        "id": 3,
+        "text": "Liên kết nội phân tử trong phân tử khí HCl",
+        "answer": "C",
+        "hint": "Hiệu độ âm điện giữa Cl (3,16) và H (2,20) là 0,96.",
+        "explanation": "Độ âm điện của Cl lớn hơn H kéo lệch cặp electron dùng chung về phía Cl nên HCl có liên kết cộng hóa trị phân cực."
+      },
+      {
+        "id": 4,
+        "text": "Nguyên nhân khiến nước (H₂O, M = 18) có nhiệt độ sôi 100 °C cao hơn nhiều so với H₂S (M = 34, Ts = −60 °C)",
+        "answer": "D",
+        "hint": "H₂O tạo mạng lưới liên kết liên phân tử rất bền nhờ nguyên tử O nhỏ và độ âm điện lớn.",
+        "explanation": "Giữa các phân tử H₂O hình thành liên kết hydrogen liên phân tử bền vững, còn H₂S thì không."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (giữa các nguyên tử kim loại là liên kết kim loại) và F (kim cương là mạng tinh thể cộng hóa trị cực bền)."
+  },
+  {
+    "id": "p3_new_04",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Xác định số oxi hóa và vai trò chất trong phản ứng oxi hóa – khử",
+    "instruction": "Ghép mỗi đối tượng ở Cột A (1–4) với thông tin chính xác ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Số oxi hóa của Cr là +6.",
+      "B": "Số oxi hóa của N là −3.",
+      "C": "Đóng vai trò chất khử (nhường electron).",
+      "D": "Đóng vai trò chất oxi hóa (nhận electron).",
+      "E": "Số oxi hóa của Cr là +3.",
+      "F": "Không phải phản ứng oxi hóa – khử."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Nguyên tử chromium trong ion dichromate Cr₂O₇²⁻",
+        "answer": "A",
+        "hint": "2x + 7×(−2) = −2.",
+        "explanation": "Trong Cr₂O₇²⁻, số oxi hóa của O là −2 nên Cr có số oxi hóa (14 − 2)/2 = +6."
+      },
+      {
+        "id": 2,
+        "text": "Nguyên tử nitrogen trong ion ammonium NH₄⁺",
+        "answer": "B",
+        "hint": "x + 4×(+1) = +1.",
+        "explanation": "Trong NH₄⁺, mỗi H có số oxi hóa +1 nên N có số oxi hóa +1 − 4 = −3."
+      },
+      {
+        "id": 3,
+        "text": "Vai trò của kim loại Zn trong phản ứng Zn + 2HCl → ZnCl₂ + H₂↑",
+        "answer": "C",
+        "hint": "Số oxi hóa của Zn tăng từ 0 lên +2.",
+        "explanation": "Zn nhường 2 electron (Zn → Zn²⁺ + 2e) nên đóng vai trò chất khử."
+      },
+      {
+        "id": 4,
+        "text": "Vai trò của HNO₃ trong phản ứng Cu + 4HNO₃(đặc) → Cu(NO₃)₂ + 2NO₂↑ + 2H₂O",
+        "answer": "D",
+        "hint": "Số oxi hóa của N giảm từ +5 xuống +4 trong NO₂.",
+        "explanation": "N⁺⁵ trong HNO₃ nhận electron tạo NO₂ (+4) nên HNO₃ đóng vai trò chất oxi hóa (đồng thời tạo môi trường)."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (+3 là số oxi hóa của Cr³⁺) và F (các phản ứng trên đều có sự thay đổi số oxi hóa)."
+  },
+  {
+    "id": "p3_new_05",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Nhiệt hóa học và biến thiên enthalpy chuẩn",
+    "instruction": "Ghép mỗi khái niệm hoặc giá trị nhiệt hóa học ở Cột A (1–4) với đáp án đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Phản ứng tỏa nhiệt (ΔᵣH°₂₉₈ < 0).",
+      "B": "Phản ứng thu nhiệt (ΔᵣH°₂₉₈ > 0).",
+      "C": "Bằng 0 kJ/mol ở điều kiện chuẩn (25 °C, 1 bar).",
+      "D": "−393,5 kJ/mol.",
+      "E": "+393,5 kJ/mol.",
+      "F": "−787,0 kJ."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Nhiệt tạo thành chuẩn ΔfH°₂₉₈ của các đơn chất ở dạng bền vững nhất như O₂(g), C(graphite, s), Fe(s)",
+        "answer": "C",
+        "hint": "Quy ước cơ bản của nhiệt động hóa học.",
+        "explanation": "Theo quy ước, nhiệt tạo thành chuẩn của mọi đơn chất ở trạng thái bền nhất tại 298 K, 1 bar đều bằng 0."
+      },
+      {
+        "id": 2,
+        "text": "Phản ứng tôi vôi sống: CaO(s) + H₂O(l) → Ca(OH)₂(aq) làm nước sôi nóng lên",
+        "answer": "A",
+        "hint": "Quá trình giải phóng nhiệt ra môi trường xung quanh.",
+        "explanation": "Phản ứng giải phóng nhiệt lượng làm nóng hỗn hợp là phản ứng tỏa nhiệt (ΔᵣH° < 0)."
+      },
+      {
+        "id": 3,
+        "text": "Phản ứng hòa tan viên C sủi hoặc nhiệt phân CaCO₃(s) → CaO(s) + CO₂(g) cần cung cấp nhiệt liên tục",
+        "answer": "B",
+        "hint": "Phản ứng hấp thụ nhiệt lượng từ bên ngoài.",
+        "explanation": "Phản ứng cần thu năng lượng nhiệt để xảy ra là phản ứng thu nhiệt (ΔᵣH° > 0)."
+      },
+      {
+        "id": 4,
+        "text": "Biết C(graphite, s) + O₂(g) → CO₂(g) có ΔᵣH°₂₉₈ = −393,5 kJ. Giá trị biến thiên enthalpy chuẩn khi đốt cháy hoàn toàn 2 mol C(graphite, s) thành CO₂(g) là",
+        "answer": "F",
+        "hint": "Nhân biến thiên enthalpy với hệ số 2 mol carbon.",
+        "explanation": "Đốt cháy 2 mol C(graphite, s) tỏa lượng nhiệt gấp đôi: 2 × (−393,5) = −787,0 kJ."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu D và E ứng với 1 mol CO₂ chứ không phải 2 mol carbon."
+  },
+  {
+    "id": "p3_new_06",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Yếu tố ảnh hưởng tốc độ phản ứng trong thực tiễn",
+    "instruction": "Ghép mỗi biện pháp thực tế ở Cột A (1–4) với yếu tố làm thay đổi tốc độ phản ứng tương ứng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Tăng diện tích bề mặt tiếp xúc của chất rắn.",
+      "B": "Tăng nồng độ chất tham gia phản ứng.",
+      "C": "Giảm nhiệt độ để làm chậm phản ứng phân hủy.",
+      "D": "Sử dụng chất xúc tác làm giảm năng lượng hoạt hóa.",
+      "E": "Tăng áp suất chất lỏng.",
+      "F": "Chuyển dịch cân bằng bằng cách thêm sản phẩm."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Chẻ nhỏ củi trước khi nhóm bếp hoặc nghiền mịn đá vôi trước khi nung",
+        "answer": "A",
+        "hint": "Chia nhỏ chất rắn tạo thêm nhiều bề mặt tiếp xúc với O₂ hoặc nhiệt.",
+        "explanation": "Chẻ nhỏ củi hoặc nghiền mịn chất rắn làm tăng diện tích bề mặt tiếp xúc, giúp phản ứng cháy xảy ra nhanh hơn."
+      },
+      {
+        "id": 2,
+        "text": "Thổi không khí nén giàu oxygen vào lò luyện thép hoặc đốt tàn đóm đỏ trong bình chứa O₂ nguyên chất",
+        "answer": "B",
+        "hint": "Thay không khí (21% O₂) bằng O₂ đậm đặc hơn.",
+        "explanation": "Tăng nồng độ khí O₂ làm tăng tần số va chạm hiệu quả, khiến que đóm bùng cháy mãnh liệt."
+      },
+      {
+        "id": 3,
+        "text": "Bảo quản thịt cá, rau quả tươi trong ngăn mát hoặc ngăn đông tủ lạnh",
+        "answer": "C",
+        "hint": "Hạ nhiệt độ làm chậm các phản ứng sinh hóa gây ôi thiu.",
+        "explanation": "Giảm nhiệt độ làm giảm tốc độ các phản ứng oxi hóa và phân hủy do vi khuẩn."
+      },
+      {
+        "id": 4,
+        "text": "Cho một ít bột MnO₂ vào ống nghiệm chứa dung dịch H₂O₂ làm khí O₂ thoát ra ồ ạt",
+        "answer": "D",
+        "hint": "MnO₂ không bị tiêu hao sau phản ứng phân hủy 2H₂O₂ → 2H₂O + O₂.",
+        "explanation": "MnO₂ đóng vai trò chất xúc tác hạ thấp năng lượng hoạt hóa giúp phản ứng phân hủy H₂O₂ tăng tốc mạnh."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (áp suất hầu như không ảnh hưởng tới phản ứng chỉ có chất lỏng/rắn) và F (không phải nguyên nhân tăng tốc phản ứng thuận)."
+  },
+  {
+    "id": "p3_new_07",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Tính chất các đơn chất Halogen và hợp chất Halide",
+    "instruction": "Ghép mỗi chất ở Cột A (1–4) với tính chất hoặc phản ứng đặc trưng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Chất khí màu vàng lục, rất độc, có tính oxi hóa mạnh.",
+      "B": "Chất lỏng màu nâu đỏ, dễ bay hơi, gây bỏng sâu khi dính vào da.",
+      "C": "Tinh thể màu tím đen, dễ thăng hoa và làm hồ tinh bột hóa xanh tím.",
+      "D": "Acid yếu nhưng ăn mòn được thủy tinh (SiO₂).",
+      "E": "Kết tủa trắng AgCl tan hết trong nước nóng.",
+      "F": "Đơn chất phi kim nhẹ nhất, không màu, không mùi."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Đơn chất Chlorine (Cl₂) ở điều kiện thường",
+        "answer": "A",
+        "hint": "Màu sắc và trạng thái đặc trưng của khí Cl₂.",
+        "explanation": "Cl₂ là chất khí màu vàng lục, mùi xốc, rất độc và tan một phần trong nước."
+      },
+      {
+        "id": 2,
+        "text": "Đơn chất Bromine (Br₂) ở điều kiện thường",
+        "answer": "B",
+        "hint": "Phi kim duy nhất tồn tại ở trạng thái lỏng tại 25 °C.",
+        "explanation": "Br₂ là chất lỏng sánh màu nâu đỏ, dễ bay hơi và gây bỏng nặng nếu tiếp xúc với da."
+      },
+      {
+        "id": 3,
+        "text": "Đơn chất Iodine (I₂) ở điều kiện thường",
+        "answer": "C",
+        "hint": "Dùng để nhận biết tinh bột.",
+        "explanation": "I₂ là chất rắn dạng tinh thể tím đen, khi đun nhẹ chuyển thẳng từ rắn sang hơi tím (thăng hoa) và nhuộm xanh tím hồ tinh bột."
+      },
+      {
+        "id": 4,
+        "text": "Dung dịch Hydrofluoric acid (HF)",
+        "answer": "D",
+        "hint": "Dùng để khắc chữ, hoa văn lên thủy tinh.",
+        "explanation": "HF là hydrohalic acid duy nhất hòa tan được SiO₂ theo phản ứng SiO₂ + 4HF → SiF₄↑ + 2H₂O."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (AgCl không tan trong nước dù đun nóng) và F (đặc điểm của khí H₂, không phải halogen)."
+  },
+  {
+    "id": "p3_new_08",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Ứng dụng của Halogen và muối Halide trong đời sống",
+    "instruction": "Ghép mỗi hóa chất ở Cột A (1–4) với ứng dụng thực tiễn đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Khử trùng nước sinh hoạt và sản xuất nhựa PVC.",
+      "B": "Muối i-ốt giúp phòng ngừa bệnh bướu cổ và suy giảm trí tuệ.",
+      "C": "Thành phần chính của thuốc tẩy trắng vải sợi và khử khuẩn nước Javel.",
+      "D": "Dùng làm chất tráng phim ảnh (nhạy sáng) và gây mưa nhân tạo.",
+      "E": "Dùng làm phân đạm cung cấp nitrogen cho cây trồng.",
+      "F": "Chất tạo màu xanh cho thủy tinh."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Khí Chlorine (Cl₂)",
+        "answer": "A",
+        "hint": "Cl₂ được sục liều lượng nhỏ vào hệ thống nước sạch và dùng tổng hợp vinyl chloride.",
+        "explanation": "Chlorine dùng để khử trùng nước sạch, sản xuất chất tẩy rửa và sản xuất monomer điều chế nhựa PVC."
+      },
+      {
+        "id": 2,
+        "text": "Sodium hypochlorite (NaClO)",
+        "answer": "C",
+        "hint": "Hoạt chất oxi hóa mạnh trong nước Javel.",
+        "explanation": "Dung dịch NaClO loãng (nước Javel) có tính oxi hóa mạnh nên dùng tẩy màu vết bẩn và sát khuẩn."
+      },
+      {
+        "id": 3,
+        "text": "Potassium iodide (KI) hoặc KIO₃ trộn vào muối ăn",
+        "answer": "B",
+        "hint": "Bổ sung vi chất iodine cho tuyến giáp.",
+        "explanation": "Trộn lượng nhỏ KI hoặc KIO₃ vào NaCl tạo muối i-ốt giúp cơ thể tổng hợp hormone tuyến giáp, phòng bệnh bướu cổ."
+      },
+      {
+        "id": 4,
+        "text": "Silver bromide (AgBr) và Silver iodide (AgI)",
+        "answer": "D",
+        "hint": "AgBr phân hủy dưới ánh sáng; tinh thể AgI làm hạt nhân ngưng tụ hơi nước.",
+        "explanation": "AgBr nhạy cảm với ánh sáng dùng tráng phim ảnh cổ điển, còn AgI được bắn lên mây để kích thích tạo mưa nhân tạo."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (phân đạm là muối NH₄⁺, NO₃⁻ hoặc urea) và F không liên quan đến hợp chất halogen."
+  },
+  {
+    "id": "p3_new_09",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Tính chất dung dịch và nồng độ phản ứng",
+    "instruction": "Ghép mỗi bài toán nồng độ – dung dịch ở Cột A (1–4) với kết quả tính toán chính xác ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "0,5 M",
+      "B": "20%",
+      "C": "10%",
+      "D": "1,0 M",
+      "E": "250 mL",
+      "F": "25%"
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Hòa tan 20 gam NaOH vào nước để được 500 mL dung dịch. Nồng độ mol của dung dịch NaOH thu được là",
+        "answer": "D",
+        "hint": "n(NaOH) = 20 / 40 = 0,5 mol; V = 0,5 L.",
+        "explanation": "C_M(NaOH) = n / V = 0,5 / 0,5 = 1,0 M."
+      },
+      {
+        "id": 2,
+        "text": "Hòa tan 20 gam NaCl vào 180 gam nước. Nồng độ phần trăm của dung dịch thu được là",
+        "answer": "C",
+        "hint": "m(dd) = m(chất tan) + m(dung môi) = 20 + 180 = 200 g.",
+        "explanation": "C% = (20 / (20 + 180)) × 100% = (20 / 200) × 100% = 10%."
+      },
+      {
+        "id": 3,
+        "text": "Pha loãng 100 mL dung dịch HCl 2,0 M bằng nước cất thành 400 mL dung dịch mới. Nồng độ mol dung dịch sau pha loãng là",
+        "answer": "A",
+        "hint": "Số mol chất tan không đổi: C₁·V₁ = C₂·V₂.",
+        "explanation": "C₂ = (2,0 × 100) / 400 = 0,5 M."
+      },
+      {
+        "id": 4,
+        "text": "Trộn 100 gam dung dịch đường 10% với 100 gam dung dịch đường 30%. Nồng độ phần trăm của dung dịch đường thu được là",
+        "answer": "B",
+        "hint": "Tổng m(đường) = 10 + 30 = 40 g; tổng m(dd) = 200 g.",
+        "explanation": "C% = (100×10% + 100×30%) / (100 + 100) × 100% = (40 / 200) × 100% = 20%."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (250 mL sai đơn vị) và F (25% là giá trị nhiễu) không khớp với phép tính nào."
+  },
+  {
+    "id": "p3_new_10",
+    "source": "Biên soạn mới",
+    "topic": "hoa-dai-cuong",
+    "title": "Định luật bảo toàn trong giải toán Hóa học",
+    "instruction": "Ghép mỗi bài toán ở Cột A (1–4) với kết quả tính toán đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "12,0 gam",
+      "B": "9,5 gam",
+      "C": "22,2 gam",
+      "D": "15,5 gam",
+      "E": "24,0 gam",
+      "F": "7,1 gam"
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Hòa tan hoàn toàn 2,4 gam Mg bằng dung dịch HCl dư, cô cạn dung dịch sau phản ứng thu được bao nhiêu gam muối MgCl₂ khan?",
+        "answer": "B",
+        "hint": "n(Mg) = 0,1 mol → n(MgCl₂) = 0,1 mol; M(MgCl₂) = 95.",
+        "explanation": "n(MgCl₂) = n(Mg) = 2,4 / 24 = 0,1 mol → m(MgCl₂) = 0,1 × 95 = 9,5 gam."
+      },
+      {
+        "id": 2,
+        "text": "Hòa tan hoàn toàn 8,0 gam hỗn hợp Mg và Fe vào dung dịch HCl dư, thu được 4,958 lít khí H₂ (đkc, Vₘ = 24,79 L/mol). Cô cạn dung dịch thu được bao nhiêu gam muối chloride khan?",
+        "answer": "C",
+        "hint": "n(H₂) = 0,2 mol → n(Cl⁻ trong muối) = 2 × n(H₂) = 0,4 mol; m(muối) = m(kim loại) + m(Cl⁻).",
+        "explanation": "n(H₂) = 4,958 / 24,79 = 0,2 mol → n(Cl⁻) = 2 × 0,2 = 0,4 mol.\nm(muối) = 8,0 + 0,4 × 35,5 = 8,0 + 14,2 = 22,2 gam."
+      },
+      {
+        "id": 3,
+        "text": "Oxi hóa hoàn toàn 5,6 gam bột Fe và 3,2 gam bột Cu bằng lượng dư khí O₂ nung nóng thu được hỗn hợp oxide gồm Fe₂O₃ và CuO có tổng khối lượng bằng",
+        "answer": "A",
+        "hint": "n(Fe) = 0,1 mol → n(Fe₂O₃) = 0,05 mol (8,0 g); n(Cu) = 0,05 mol → n(CuO) = 0,05 mol (4,0 g).",
+        "explanation": "m(Fe₂O₃) = 0,05 × 160 = 8,0 gam; m(CuO) = 0,05 × 80 = 4,0 gam → tổng khối lượng oxide = 8,0 + 4,0 = 12,0 gam."
+      },
+      {
+        "id": 4,
+        "text": "Đốt cháy hoàn toàn 6,4 gam bột Cu trong bình chứa khí Cl₂ vừa đủ thu được 13,5 gam muối CuCl₂. Khối lượng khí Cl₂ đã tham gia phản ứng bằng",
+        "answer": "F",
+        "hint": "Áp dụng định luật bảo toàn khối lượng: m(Cl₂) = m(CuCl₂) − m(Cu).",
+        "explanation": "Theo bảo toàn khối lượng: m(Cl₂) = 13,5 − 6,4 = 7,1 gam (ứng với 0,1 mol Cl₂)."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu D (15,5 gam) và E (24,0 gam) là các giá trị khối lượng sai lệch do nhầm hệ số mol hoặc khối lượng mol."
+  }
+]

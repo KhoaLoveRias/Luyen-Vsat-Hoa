@@ -1,0 +1,458 @@
+[
+  {
+    "id": "p1_new_37",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Thế điện cực chuẩn và chiều phản ứng oxi hóa – khử",
+    "context": "Cho bảng giá trị thế điện cực chuẩn (E°) ở 25 °C:\nE°(Mg²⁺/Mg) = −2,356 V; E°(Fe²⁺/Fe) = −0,440 V; E°(Cu²⁺/Cu) = +0,340 V; E°(Fe³⁺/Fe²⁺) = +0,771 V; E°(Ag⁺/Ag) = +0,799 V.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong các kim loại Mg, Fe, Cu, Ag, kim loại có tính khử mạnh nhất là Mg và yếu nhất là Ag.",
+        "answer": "T",
+        "hint": "Thế điện cực chuẩn E° càng nhỏ thì dạng khử có tính khử càng mạnh.",
+        "explanation": "Đúng. Vì E° tăng dần từ Mg²⁺/Mg (−2,356 V) < Fe²⁺/Fe (−0,440 V) < Cu²⁺/Cu (+0,340 V) < Ag⁺/Ag (+0,799 V) nên tính khử giảm dần: Mg > Fe > Cu > Ag."
+      },
+      {
+        "id": "b",
+        "text": "Ở điều kiện chuẩn, ion Fe³⁺ có thể oxi hóa được kim loại Cu thành Cu²⁺.",
+        "answer": "T",
+        "hint": "Áp dụng quy tắc alpha (α): chất oxi hóa của cặp có E° lớn hơn oxi hóa chất khử của cặp có E° nhỏ hơn.",
+        "explanation": "Đúng. Vì E°(Fe³⁺/Fe²⁺) = +0,771 V > E°(Cu²⁺/Cu) = +0,340 V nên xảy ra phản ứng: 2Fe³⁺ + Cu → 2Fe²⁺ + Cu²⁺."
+      },
+      {
+        "id": "c",
+        "text": "Ở điều kiện chuẩn, kim loại Ag tác dụng được với dung dịch FeCl₃ tạo kết tủa AgCl.",
+        "answer": "F",
+        "hint": "So sánh E°(Fe³⁺/Fe²⁺) = +0,771 V và E°(Ag⁺/Ag) = +0,799 V.",
+        "explanation": "Sai. Vì E°(Fe³⁺/Fe²⁺) < E°(Ag⁺/Ag) nên Fe³⁺ không oxi hóa được Ag (ở điều kiện chuẩn: Ag⁺ oxi hóa được Fe²⁺ thành Fe³⁺)."
+      },
+      {
+        "id": "d",
+        "text": "Pin Galvani thiết lập từ hai cặp Fe²⁺/Fe và Cu²⁺/Cu ở điều kiện chuẩn có sức điện động bằng 0,780 V.",
+        "answer": "T",
+        "hint": "Tính E°(pin) = E°(Cu²⁺/Cu) − E°(Fe²⁺/Fe).",
+        "explanation": "Đúng. E°(pin Fe–Cu) = +0,340 − (−0,440) = 0,780 V."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_38",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Ắc quy chì và Pin nhiên liệu Hydrogen – Oxygen",
+    "context": "Ắc quy chì (pin thứ cấp) và pin nhiên liệu hydrogen – oxygen là những nguồn điện hóa học quan trọng trong giao thông và công nghiệp hiện đại.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong pin nhiên liệu H₂ – O₂ dùng chất điện li kiềm, khí H₂ được cấp vào cực âm (anode) và bị oxi hóa, còn khí O₂ cấp vào cực dương (cathode) và bị khử.",
+        "answer": "T",
+        "hint": "Ở anode luôn xảy ra quá trình oxi hóa nhiên liệu (H₂), ở cathode xảy ra quá trình khử chất oxi hóa (O₂).",
+        "explanation": "Đúng. Ở anode: 2H₂ + 4OH⁻ → 4H₂O + 4e; ở cathode: O₂ + 2H₂O + 4e → 4OH⁻. Phản ứng tổng: 2H₂ + O₂ → 2H₂O."
+      },
+      {
+        "id": "b",
+        "text": "Ưu điểm nổi bật của pin nhiên liệu H₂ – O₂ là sản phẩm thải chỉ là nước tinh khiết, không phát thải CO₂ gây hiệu ứng nhà kính.",
+        "answer": "T",
+        "hint": "Nhìn vào sản phẩm của phản ứng 2H₂ + O₂ → 2H₂O.",
+        "explanation": "Đúng. Pin nhiên liệu H₂ – O₂ có hiệu suất chuyển hóa năng lượng cao và thân thiện môi trường do chỉ sinh ra nước."
+      },
+      {
+        "id": "c",
+        "text": "Ắc quy chì không thể nạp lại được sau khi phóng điện giống như pin Con Thỏ (pin khô Zn–MnO₂).",
+        "answer": "F",
+        "hint": "Phân biệt pin sơ cấp (dùng một lần) và pin thứ cấp (sạc lại được).",
+        "explanation": "Sai. Ắc quy chì là pin thứ cấp (ắc quy có thể sạc lại nhiều lần nhờ dòng điện một chiều biến đổi PbSO₄ trở lại thành Pb và PbO₂)."
+      },
+      {
+        "id": "d",
+        "text": "Trong quá trình phóng điện của ắc quy chì (Pb | H₂SO₄ | PbO₂), khối lượng dung dịch H₂SO₄ giảm dần do tạo kết tủa PbSO₄ trên cả hai điện cực.",
+        "answer": "T",
+        "hint": "Phản ứng tổng khi xả: Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄↓ + 2H₂O.",
+        "explanation": "Đúng. Acid H₂SO₄ bị tiêu thụ tạo PbSO₄ rắn bám lên hai bản cực nên nồng độ H₂SO₄ trong dung dịch giảm dần khi ắc quy phóng điện."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_39",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Điện phân dung dịch CuSO₄ với điện cực trơ",
+    "context": "Tiến hành điện phân 200 mL dung dịch CuSO₄ 0,5 M với hai điện cực graphite trơ bằng dòng điện một chiều cường độ I = 5 A trong thời gian 1930 giây (hiệu suất 100%, F = 96500 C/mol).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Số mol electron trao đổi trong thời gian điện phân trên là 0,1 mol.",
+        "answer": "T",
+        "hint": "Áp dụng công thức Faraday: n(e) = (I × t) / F.",
+        "explanation": "Đúng. n(e) = (5 × 1930) / 96500 = 9650 / 96500 = 0,1 mol."
+      },
+      {
+        "id": "b",
+        "text": "Tại cathode thu được 6,4 gam kim loại Cu bám lên điện cực.",
+        "answer": "F",
+        "hint": "n(CuSO₄ ban đầu) = 0,2 × 0,5 = 0,1 mol; n(e) = 0,1 mol → n(Cu) = n(e) / 2.",
+        "explanation": "Sai. Vì Cu²⁺ + 2e → Cu nên từ 0,1 mol electron chỉ khử được 0,05 mol Cu²⁺ (còn dư 0,05 mol Cu²⁺). Khối lượng Cu thu được = 0,05 × 64 = 3,2 gam."
+      },
+      {
+        "id": "c",
+        "text": "Tại anode xảy ra quá trình oxi hóa nước giải phóng khí O₂: 2H₂O → O₂↑ + 4H⁺ + 4e.",
+        "answer": "T",
+        "hint": "Ion SO₄²⁻ không bị oxi hóa trong dung dịch nước.",
+        "explanation": "Đúng. Ion SO₄²⁻ bền nên H₂O bị oxi hóa tại anode tạo khí O₂ và ion H⁺."
+      },
+      {
+        "id": "d",
+        "text": "Sau điện phân, dung dịch thu được có pH < 7 và vẫn còn màu xanh lam nhạt.",
+        "answer": "T",
+        "hint": "Quá trình tạo thêm H⁺ ở anode (H₂SO₄) và vẫn còn dư 0,05 mol Cu²⁺.",
+        "explanation": "Đúng. Dung dịch sau điện phân chứa 0,05 mol CuSO₄ còn dư (màu xanh lam nhạt hơn ban đầu) và 0,05 mol H₂SO₄ mới tạo thành nên pH < 7."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_40",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Phương pháp tách kim loại và tái chế kim loại",
+    "context": "Trong luyện kim, tùy thuộc vào mức độ hoạt động hóa học của kim loại trong quặng mà lựa chọn phương pháp thủy luyện, nhiệt luyện hay điện phân.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Các kim loại hoạt động mạnh như Na, Mg, Al được điều chế trong công nghiệp bằng phương pháp điện phân nóng chảy.",
+        "answer": "T",
+        "hint": "Các ion Na⁺, Mg²⁺, Al³⁺ rất bền nhiệt và không bị khử bởi CO, H₂ hay điện phân dung dịch.",
+        "explanation": "Đúng. Kim loại nhóm IA, IIA và Al chỉ tách được bằng phương pháp điện phân nóng chảy hợp chất (muối halide hoặc oxide)."
+      },
+      {
+        "id": "b",
+        "text": "Trong phương pháp nhiệt luyện, có thể dùng CO để khử hoàn toàn Fe₂O₃, CuO và MgO ở nhiệt độ cao.",
+        "answer": "F",
+        "hint": "CO hoặc H₂ chỉ khử được oxide của các kim loại đứng sau Al trong dãy hoạt động.",
+        "explanation": "Sai. CO khử được Fe₂O₃ và CuO thành Fe và Cu, nhưng không khử được MgO (vì Mg hoạt động mạnh, đứng trước Al)."
+      },
+      {
+        "id": "c",
+        "text": "Trong phương pháp thủy luyện tách đồng từ quặng nghèo, người ta hòa tan hợp chất Cu bằng dung dịch H₂SO₄ loãng rồi dùng bột Fe khử ion Cu²⁺ thành Cu.",
+        "answer": "T",
+        "hint": "Fe + Cu²⁺ → Fe²⁺ + Cu↓.",
+        "explanation": "Đúng. Đây là quy trình thủy luyện phổ biến để thu hồi đồng từ dung dịch muối Cu²⁺."
+      },
+      {
+        "id": "d",
+        "text": "Tái chế nhôm phế liệu tiêu tốn ít năng lượng hơn rất nhiều so với sản xuất nhôm mới từ quặng bauxite.",
+        "answer": "T",
+        "hint": "Điện phân nóng chảy Al₂O₃ tiêu tốn lượng điện năng khổng lồ (~14000 kWh/tấn Al).",
+        "explanation": "Đúng. Tái chế nhôm chỉ cần nấu chảy lại ở ~660 °C, tiết kiệm tới ~95% năng lượng so với quy trình điện phân quặng bauxite."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_41",
+    "source": "Biên soạn mới",
+    "topic": "dien-hoa",
+    "title": "Ăn mòn điện hóa và phương pháp bảo vệ kim loại",
+    "context": "Để bảo vệ phần vỏ tàu biển bằng thép (hợp kim Fe–C) ngâm trong nước biển khỏi bị gỉ sét, người ta thường gắn các tấm kẽm (Zn) lên bề mặt ngoài của vỏ tàu ở phần chìm dưới nước.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khi không gắn kẽm, vỏ tàu thép tiếp xúc với nước biển chứa muối hòa tan bị ăn mòn điện hóa rất nhanh do hình thành vô số pin điện hóa Fe – C.",
+        "answer": "T",
+        "hint": "Thép chứa Fe (anode) và C (cathode) tiếp xúc nhau trong dung dịch điện li nước biển.",
+        "explanation": "Đúng. Trong thép có hai điện cực Fe và C tiếp xúc trực tiếp và nhúng trong nước biển (chất điện li), dẫn đến Fe bị oxi hóa nhanh chóng thành gỉ sắt."
+      },
+      {
+        "id": "b",
+        "text": "Khi gắn các tấm kẽm lên vỏ tàu thép, kẽm đóng vai trò là cathode và được bảo vệ còn vỏ thép bị ăn mòn thay.",
+        "answer": "F",
+        "hint": "So sánh tính khử của Zn và Fe: E°(Zn²⁺/Zn) = −0,76 V < E°(Fe²⁺/Fe) = −0,44 V.",
+        "explanation": "Sai. Vì Zn hoạt động mạnh hơn Fe nên Zn đóng vai trò ANODE (cực âm hy sinh), bị oxi hóa mòn dần thay cho vỏ thép; vỏ thép đóng vai trò cathode được bảo vệ."
+      },
+      {
+        "id": "c",
+        "text": "Phương pháp gắn tấm kẽm vào vỏ tàu thép gọi là phương pháp bảo vệ điện hóa (bảo vệ catot bằng điện cực hy sinh).",
+        "answer": "T",
+        "hint": "Kim loại hoạt động mạnh hơn hy sinh làm anode để bảo vệ kết cấu thép làm cathode.",
+        "explanation": "Đúng. Đây là phương pháp bảo vệ điện hóa rất hiệu quả cho tàu biển và đường ống ngầm."
+      },
+      {
+        "id": "d",
+        "text": "Bôi dầu mỡ, sơn phủ hoặc mạ thiếc lên bề mặt sắt thép thuộc phương pháp bảo vệ bề mặt (cách li kim loại khỏi môi trường).",
+        "answer": "T",
+        "hint": "Lớp sơn hoặc dầu mỡ ngăn O₂ và hơi ẩm tiếp xúc với bề mặt Fe.",
+        "explanation": "Đúng. Sơn phủ, bôi dầu mỡ, mạ kim loại bền là phương pháp bảo vệ bề mặt giúp ngăn cách trực tiếp kim loại với không khí ẩm."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_42",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Hợp kim phổ biến và tính chất của hợp kim",
+    "context": "Hợp kim là vật liệu chủ lực trong xây dựng và chế tạo máy móc nhờ các tính chất vượt trội so với kim loại nguyên chất.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hợp kim thường có độ cứng cao hơn và nhiệt độ nóng chảy thấp hơn so với các kim loại thành phần nguyên chất.",
+        "answer": "T",
+        "hint": "Các nguyên tử kích thước khác nhau làm biến dạng mạng tinh thể, cản trở sự trượt của các lớp nguyên tử.",
+        "explanation": "Đúng. Sự pha tạp làm mạng tinh thể kém trật tự hơn nên hợp kim cứng hơn, khó trượt hơn và thường có nhiệt độ nóng chảy thấp hơn kim loại chính."
+      },
+      {
+        "id": "b",
+        "text": "Gang là hợp kim của sắt với carbon (chứa từ 2% đến 5% khối lượng carbon) cùng một lượng nhỏ Si, Mn, P, S.",
+        "answer": "T",
+        "hint": "Thép chứa ít carbon hơn (< 2%), còn gang chứa 2% – 5% C.",
+        "explanation": "Đúng. Theo định nghĩa chuẩn, gang chứa 2–5% C (cứng và giòn), còn thép chứa dưới 2% C."
+      },
+      {
+        "id": "c",
+        "text": "Thép không gỉ (inox) là hợp kim của sắt có pha thêm các nguyên tố như chromium (Cr) và nickel (Ni) để tăng khả năng chống ăn mòn.",
+        "answer": "T",
+        "hint": "Inox thường chứa ít nhất 10,5% Cr tạo lớp màng oxide Cr₂O₃ thụ động bền vững.",
+        "explanation": "Đúng. Thép không gỉ (inox) chứa Cr, Ni giúp bề mặt có lớp màng oxide mỏng bền chắc chống gỉ tuyệt vời."
+      },
+      {
+        "id": "d",
+        "text": "Hợp kim duralumin có thành phần chính là đồng và thiếc, được dùng chế tạo vỏ máy bay.",
+        "answer": "F",
+        "hint": "Chữ 'alumin' trong duralumin gắn với kim loại nhẹ nào?",
+        "explanation": "Sai. Duralumin có thành phần chính là nhôm (Al, trên 90%) pha thêm Cu, Mg, Mn nên rất nhẹ và bền; còn hợp kim Cu–Sn là đồng thanh (bronze)."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_43",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Tính chất chung và ngọn lửa của kim loại kiềm (Nhóm IA)",
+    "context": "Các kim loại kiềm nhóm IA gồm Li, Na, K, Rb, Cs đều là những kim loại nhẹ, mềm và có tính khử rất mạnh.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Các kim loại kiềm có nhiệt độ nóng chảy thấp và khối lượng riêng nhỏ do mạng tinh thể tương đối rỗng và liên kết kim loại yếu.",
+        "answer": "T",
+        "hint": "Mỗi nguyên tử nhóm IA chỉ đóng góp 1 electron tự do và có bán kính nguyên tử lớn nhất chu kì.",
+        "explanation": "Đúng. Mạng tinh thể lập phương tâm khối (độ đặc khít 68%) cùng lực liên kết kim loại yếu làm kim loại kiềm rất mềm (cắt được bằng dao), nhẹ và dễ nóng chảy."
+      },
+      {
+        "id": "b",
+        "text": "Trong phòng thí nghiệm, kim loại sodium thường được bảo quản bằng cách ngâm chìm trong dầu hỏa.",
+        "answer": "T",
+        "hint": "Dầu hỏa ngăn Na tiếp xúc với H₂O và O₂ trong không khí.",
+        "explanation": "Đúng. Na nặng hơn dầu hỏa (D(Na) ≈ 0,97 > D(dầu) ≈ 0,8 g/cm³) và không phản ứng với hydrocarbon nên được ngâm trong dầu hỏa."
+      },
+      {
+        "id": "c",
+        "text": "Khi đốt nóng hợp chất của kim loại kiềm trên ngọn lửa đèn khí không màu, muối của Na cho màu vàng, còn muối của K cho màu tím nhạt.",
+        "answer": "T",
+        "hint": "Thử nghiệm màu ngọn lửa là phương pháp nhận biết nhanh ion Li⁺ (đỏ tía), Na⁺ (vàng), K⁺ (tím).",
+        "explanation": "Đúng. Ion Na⁺ nhuộm ngọn lửa màu vàng tươi đặc trưng, còn ion K⁺ nhuộm ngọn lửa màu tím."
+      },
+      {
+        "id": "d",
+        "text": "Khi cho một mẩu potassium vào dung dịch CuSO₄ thu được kết tủa kim loại Cu màu đỏ.",
+        "answer": "F",
+        "hint": "K phản ứng rất mạnh với nước trước hay đẩy trực tiếp Cu²⁺ trong dung dịch?",
+        "explanation": "Sai. Kali phản ứng mãnh liệt với nước tạo dung dịch KOH và khí H₂; sau đó KOH phản ứng với CuSO₄ tạo kết tủa xanh lam Cu(OH)₂ chứ không tạo kim loại Cu."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_44",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Hợp chất kim loại kiềm thổ (Nhóm IIA) và thạch cao",
+    "context": "Các nguyên tố nhóm IIA (Be, Mg, Ca, Sr, Ba) tạo nhiều hợp chất quan trọng trong tự nhiên, xây dựng và y học.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Độ tan của các hydroxide M(OH)₂ tăng dần từ Be(OH)₂ đến Ba(OH)₂.",
+        "answer": "T",
+        "hint": "Be(OH)₂ và Mg(OH)₂ hầu như không tan; Ca(OH)₂ ít tan; Ba(OH)₂ tan tốt.",
+        "explanation": "Đúng. Từ Be đến Ba, bán kính ion M²⁺ tăng dần làm năng lượng mạng tinh thể giảm nhanh hơn năng lượng hydrate hóa, nên độ tan M(OH)₂ tăng dần."
+      },
+      {
+        "id": "b",
+        "text": "Nước vôi trong (dung dịch Ca(OH)₂) khi để lâu ngoài không khí sẽ xuất hiện lớp váng trắng mỏng trên bề mặt do hấp thụ khí CO₂ tạo CaCO₃.",
+        "answer": "T",
+        "hint": "CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O.",
+        "explanation": "Đúng. CO₂ trong không khí phản ứng với Ca(OH)₂ tạo kết tủa trắng CaCO₃ nổi thành váng trên bề mặt."
+      },
+      {
+        "id": "c",
+        "text": "Thạch cao nung có công thức CaSO₄·2H₂O được dùng để bó bột, đúc tượng.",
+        "answer": "F",
+        "hint": "Phân biệt công thức thạch cao sống (ngậm 2H₂O), thạch cao nung và thạch cao khan.",
+        "explanation": "Sai. CaSO₄·2H₂O là thạch cao sống; thạch cao nung dùng để bó bột và nặn tượng có công thức là CaSO₄·H₂O (hoặc CaSO₄·0,5H₂O)."
+      },
+      {
+        "id": "d",
+        "text": "Hỗn hợp gồm BaCl₂ và H₂SO₄ loãng tạo kết tủa trắng BaSO₄ không tan trong cả dung dịch acid mạnh và kiềm mạnh.",
+        "answer": "T",
+        "hint": "Phản ứng Ba²⁺ + SO₄²⁻ → BaSO₄↓ dùng để nhận biết ion Ba²⁺ hoặc SO₄²⁻.",
+        "explanation": "Đúng. BaSO₄ rất bền và không tan trong nước, acid loãng (HCl, HNO₃) hay kiềm."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_45",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Độ bền nhiệt muối carbonate và phân loại nước cứng",
+    "context": "Cho mẫu nước tự nhiên X có chứa các ion: Ca²⁺, Mg²⁺, Cl⁻, SO₄²⁻ và HCO₃⁻.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Mẫu nước X thuộc loại nước có tính cứng toàn phần.",
+        "answer": "T",
+        "hint": "Nước vừa chứa anion HCO₃⁻ (cứng tạm thời), vừa chứa Cl⁻, SO₄²⁻ (cứng vĩnh cửu).",
+        "explanation": "Đúng. Vì chứa đồng thời HCO₃⁻ và Cl⁻, SO₄²⁻ nên mẫu nước X có tính cứng toàn phần."
+      },
+      {
+        "id": "b",
+        "text": "Chỉ cần đun sôi kĩ mẫu nước X là có thể làm mềm hoàn toàn mẫu nước này.",
+        "answer": "F",
+        "hint": "Đun sôi có loại bỏ được các ion Ca²⁺, Mg²⁺ đi kèm với Cl⁻ và SO₄²⁻ không?",
+        "explanation": "Sai. Đun sôi chỉ loại bỏ được phần cứng tạm thời (tạo CaCO₃, MgCO₃ từ HCO₃⁻); các ion Ca²⁺, Mg²⁺ còn lại với Cl⁻, SO₄²⁻ vẫn nằm trong dung dịch."
+      },
+      {
+        "id": "c",
+        "text": "Dùng dung dịch Na₂CO₃ hoặc Na₃PO₄ với lượng thích hợp có thể làm mềm hoàn toàn mẫu nước X.",
+        "answer": "T",
+        "hint": "Ion CO₃²⁻ và PO₄³⁻ tạo kết tủa với cả Ca²⁺ và Mg²⁺ mà không phụ thuộc vào Cl⁻, SO₄²⁻ hay HCO₃⁻.",
+        "explanation": "Đúng. Na₂CO₃ và Na₃PO₄ làm kết tủa toàn bộ Ca²⁺, Mg²⁺ nên làm mềm được cả nước cứng tạm thời, vĩnh cửu và toàn phần."
+      },
+      {
+        "id": "d",
+        "text": "Khi nhiệt phân muối carbonate của các kim loại nhóm IIA (MCO₃), độ bền nhiệt tăng dần từ MgCO₃ đến BaCO₃.",
+        "answer": "T",
+        "hint": "Cation bán kính nhỏ (Mg²⁺) hút O²⁻ mạnh nên làm muối MgCO₃ dễ bị phân hủy hơn BaCO₃.",
+        "explanation": "Đúng. Nhiệt độ bắt đầu phân hủy tăng dần từ MgCO₃ (~540 °C) < CaCO₃ (~900 °C) < SrCO₃ < BaCO₃ (~1360 °C)."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_46",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Tính chất đặc trưng của Kim loại chuyển tiếp dãy thứ nhất",
+    "context": "Các kim loại chuyển tiếp dãy thứ nhất (từ Sc đến Cu) có cấu hình electron lớp ngoài cùng và sát ngoài cùng dạng [Ar]3d¹⁻¹⁰4s¹⁻².",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Các kim loại chuyển tiếp dãy thứ nhất thường có nhiều trạng thái oxi hóa khác nhau trong hợp chất (ví dụ Fe có +2, +3; Mn có +2, +4, +7; Cr có +2, +3, +6).",
+        "answer": "T",
+        "hint": "Năng lượng các phân lớp 3d và 4s gần nhau nên các electron ở cả 4s và 3d đều có thể tham gia liên kết.",
+        "explanation": "Đúng. Vì electron ở cả 4s và 3d đều có thể tham gia tạo liên kết nên kim loại chuyển tiếp có nhiều số oxi hóa dương."
+      },
+      {
+        "id": "b",
+        "text": "Hầu hết kim loại chuyển tiếp dãy thứ nhất có nhiệt độ nóng chảy cao, độ cứng lớn và khối lượng riêng lớn hơn kim loại kiềm cùng chu kì.",
+        "answer": "T",
+        "hint": "Số electron tham gia liên kết kim loại nhiều và bán kính nguyên tử nhỏ hơn.",
+        "explanation": "Đúng. Nhờ có nhiều electron hóa trị (4s và 3d chưa bão hòa) tạo liên kết kim loại bền vững nên Cr, Fe, Ti, V đều cứng và khó nóng chảy."
+      },
+      {
+        "id": "c",
+        "text": "Ion Cu²⁺ trong dung dịch nước có màu vàng nhạt, còn ion Fe³⁺ trong dung dịch nước có màu xanh lam.",
+        "answer": "F",
+        "hint": "Kiểm tra lại màu sắc đặc trưng của phức aqua [Cu(OH₂)₆]²⁺ và [Fe(OH₂)₆]³⁺.",
+        "explanation": "Sai ngược màu. Trong dung dịch nước loãng, phức aqua của Cu²⁺ có màu xanh lam, còn phức aqua của Fe³⁺ có màu vàng nâu (hoặc tím nhạt khi chưa thủy phân)."
+      },
+      {
+        "id": "d",
+        "text": "Có thể xác định nồng độ ion Fe²⁺ trong dung dịch acid bằng phép chuẩn độ với dung dịch chuẩn KMnO₄ mà không cần thêm chất chỉ thị màu riêng.",
+        "answer": "T",
+        "hint": "Bản thân ion MnO₄⁻ có màu tím đậm rất dễ quan sát khi dư 1 giọt.",
+        "explanation": "Đúng. KMnO₄ vừa là chất chuẩn vừa tự làm chất chỉ thị: điểm cuối nhận ra khi dung dịch xuất hiện màu hồng nhạt bền của MnO₄⁻ dư."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_47",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Dạng hình học và đồng phân của phức chất",
+    "context": "Trong chương trình Hóa học 12, phức chất thường gặp với các dạng hình học cơ bản: tứ diện, vuông phẳng (số phối trí 4) và bát diện (số phối trí 6).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phức chất [Pt(NH₃)₂Cl₂] (cisplatin dùng trong điều trị ung thư) có cấu trúc hình học vuông phẳng và tồn tại hai đồng phân hình học cis – trans.",
+        "answer": "T",
+        "hint": "Với phức vuông phẳng dạng [MA₂B₂], hai phối tử giống nhau có thể nằm kề nhau (cis) hoặc đối diện nhau (trans).",
+        "explanation": "Đúng. [Pt(NH₃)₂Cl₂] có cấu trúc vuông phẳng với đồng phân cis (hai nhóm NH₃ kề nhau, làm thuốc trị ung thư) và đồng phân trans."
+      },
+      {
+        "id": "b",
+        "text": "Phức chất [Co(NH₃)₆]³⁺ có dạng hình học tứ diện đều.",
+        "answer": "F",
+        "hint": "Đếm số phối tử đơn càng NH₃ gắn vào ion Co³⁺.",
+        "explanation": "Sai. Ion trung tâm Co³⁺ liên kết với 6 phối tử NH₃ nên phức chất [Co(NH₃)₆]³⁺ có số phối trí 6 và dạng hình học bát diện."
+      },
+      {
+        "id": "c",
+        "text": "Trong phức chất [Ag(NH₃)₂]⁺ (thuốc thử Tollens), nguyên tử trung tâm là Ag⁺ và phối tử là phân tử NH₃.",
+        "answer": "T",
+        "hint": "NH₃ là phối tử trung hòa nên điện tích của phức bằng điện tích của ion trung tâm.",
+        "explanation": "Đúng. Nguyên tử trung tâm là Ag⁺ liên kết với 2 phối tử trung hòa NH₃ tạo phức đường thẳng [H₃N–Ag–NH₃]⁺."
+      },
+      {
+        "id": "d",
+        "text": "Phức chất [Ni(CO)₄] có cấu trúc tứ diện và ion trung tâm nickel có số oxi hóa bằng 0.",
+        "answer": "T",
+        "hint": "Phối tử CO trung hòa điện và cả phân tử phức không mang điện tích.",
+        "explanation": "Đúng. Tổng điện tích bằng 0 và phối tử CO trung hòa nên Ni có số oxi hóa 0; phức có 4 phối tử dạng tứ diện."
+      }
+    ]
+  },
+  {
+    "id": "p1_new_48",
+    "source": "Biên soạn mới",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Xác định công thức và phản ứng kết tủa của phức chất",
+    "context": "Cho hai phức chất có công thức lần lượt là K₄[Fe(CN)₆] (muối potassium hexacyanoferrate(II)) và [Fe(OH₂)₅(SCN)]²⁺.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong phức chất K₄[Fe(CN)₆], cầu nội là ion phức [Fe(CN)₆]⁴⁻ và cầu ngoại gồm 4 ion K⁺.",
+        "answer": "T",
+        "hint": "Phần nằm trong dấu ngoặc vuông là cầu nội phức chất.",
+        "explanation": "Đúng. Khi tan trong nước, K₄[Fe(CN)₆] phân li thành 4K⁺ (cầu ngoại) và ion phức bền [Fe(CN)₆]⁴⁻ (cầu nội)."
+      },
+      {
+        "id": "b",
+        "text": "Số oxi hóa của nguyên tử trung tâm sắt trong phức K₄[Fe(CN)₆] là +2.",
+        "answer": "T",
+        "hint": "Mỗi phối tử CN⁻ mang điện tích −1; tổng điện tích ion phức là −4.",
+        "explanation": "Đúng. Gọi số oxi hóa của Fe là x: x + 6 × (−1) = −4 → x = +2."
+      },
+      {
+        "id": "c",
+        "text": "Phức chất [Fe(OH₂)₅(SCN)]²⁺ tạo thành khi nhỏ dung dịch KSCN vào dung dịch muối Fe³⁺, làm dung dịch có màu đỏ máu đặc trưng.",
+        "answer": "T",
+        "hint": "Phản ứng nhạy dùng để nhận biết ion Fe³⁺ trong phòng thí nghiệm.",
+        "explanation": "Đúng. Ion SCN⁻ thế một phối tử H₂O trong [Fe(OH₂)₆]³⁺ tạo phức [Fe(OH₂)₅(SCN)]²⁺ có màu đỏ máu rất đậm."
+      },
+      {
+        "id": "d",
+        "text": "Khi hòa tan K₄[Fe(CN)₆] vào nước rồi nhỏ dung dịch NaOH vào sẽ thu được kết tủa trắng xanh Fe(OH)₂.",
+        "answer": "F",
+        "hint": "Phối tử CN⁻ liên kết rất bền với Fe²⁺ trong cầu nội [Fe(CN)₆]⁴⁻.",
+        "explanation": "Sai. Ion phức [Fe(CN)₆]⁴⁻ rất bền (hằng số bền cực lớn), không phân li ra ion Fe²⁺ tự do đáng kể nên không tạo kết tủa Fe(OH)₂ với NaOH."
+      }
+    ]
+  }
+]

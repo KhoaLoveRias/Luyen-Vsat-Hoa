@@ -1,0 +1,472 @@
+[
+  {
+    "id": "p3_new_11",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Hằng số cân bằng Kc và chuyển dịch cân bằng",
+    "instruction": "Ghép mỗi cân bằng hóa học hoặc phát biểu ở Cột A (1–4) với đáp án phù hợp ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Kc = [NH₃]² / ([N₂]·[H₂]³).",
+      "B": "Cân bằng chuyển dịch theo chiều thuận (tạo thêm sản phẩm).",
+      "C": "Áp suất không làm chuyển dịch cân bằng vì số mol khí hai vế bằng nhau.",
+      "D": "Cân bằng chuyển dịch theo chiều nghịch (chiều thu nhiệt).",
+      "E": "Kc phụ thuộc mạnh vào nồng độ ban đầu của chất tham gia.",
+      "F": "Chất rắn nguyên chất xuất hiện ở mẫu số trong biểu thức Kc."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Biểu thức hằng số cân bằng Kc của phản ứng N₂(g) + 3H₂(g) ⇌ 2NH₃(g)",
+        "answer": "A",
+        "hint": "Nồng độ sản phẩm ở tử số, nồng độ chất đầu ở mẫu số với số mũ bằng hệ số cân bằng.",
+        "explanation": "Kc = [NH₃]² / ([N₂]·[H₂]³)."
+      },
+      {
+        "id": 2,
+        "text": "Ảnh hưởng của áp suất đến cân bằng H₂(g) + I₂(g) ⇌ 2HI(g)",
+        "answer": "C",
+        "hint": "Đếm tổng số mol khí ở vế trái (1 + 1 = 2) và vế phải (2).",
+        "explanation": "Do số mol khí hai vế bằng nhau (Δn = 0) nên thay đổi áp suất không làm chuyển dịch cân bằng này."
+      },
+      {
+        "id": 3,
+        "text": "Cho phản ứng thu nhiệt CaCO₃(s) ⇌ CaO(s) + CO₂(g) (ΔᵣH° > 0). Khi tăng nhiệt độ của hệ, cân bằng dịch chuyển thế nào?",
+        "answer": "B",
+        "hint": "Tăng nhiệt độ làm cân bằng chuyển dịch theo chiều thu nhiệt.",
+        "explanation": "Phản ứng thuận thu nhiệt nên tăng nhiệt độ thúc đẩy cân bằng dịch chuyển theo chiều thuận (tạo thêm CaO và CO₂)."
+      },
+      {
+        "id": 4,
+        "text": "Cho phản ứng tỏa nhiệt 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) (ΔᵣH° < 0). Khi tăng nhiệt độ của hệ, cân bằng dịch chuyển thế nào?",
+        "answer": "D",
+        "hint": "Chiều thuận tỏa nhiệt thì chiều nghịch thu nhiệt.",
+        "explanation": "Tăng nhiệt độ làm cân bằng dịch chuyển theo chiều thu nhiệt, tức chiều nghịch (phân hủy bớt SO₃)."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (Kc chỉ phụ thuộc nhiệt độ) và F (chất rắn nguyên chất không viết vào biểu thức Kc) là các lỗi sai thường gặp."
+  },
+  {
+    "id": "p3_new_12",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Thuyết Brønsted – Lowry, sự thủy phân muối và pH",
+    "instruction": "Ghép mỗi dung dịch hoặc phát biểu ở Cột A (1–4) với kết luận đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "pH = 1,0 (môi trường acid mạnh).",
+      "B": "pH = 13,0 (môi trường base mạnh).",
+      "C": "Môi trường kiềm (pH > 7) do ion CO₃²⁻ nhận proton H⁺ của nước.",
+      "D": "Môi trường acid (pH < 7) do ion Al³⁺ thủy phân giải phóng H⁺.",
+      "E": "pH = 7,0 (môi trường trung tính).",
+      "F": "pH = 2,0."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Dung dịch HCl 0,1 M ở 25 °C",
+        "answer": "A",
+        "hint": "HCl điện li hoàn toàn cho [H⁺] = 10⁻¹ M.",
+        "explanation": "pH = −log(0,1) = 1,0."
+      },
+      {
+        "id": 2,
+        "text": "Dung dịch NaOH 0,1 M ở 25 °C",
+        "answer": "B",
+        "hint": "[OH⁻] = 0,1 M → pOH = 1 → pH = 14 − 1.",
+        "explanation": "NaOH phân li hoàn toàn cho [OH⁻] = 10⁻¹ M nên pOH = 1,0 và pH = 13,0."
+      },
+      {
+        "id": 3,
+        "text": "Dung dịch muối sodium carbonate (Na₂CO₃)",
+        "answer": "C",
+        "hint": "CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻.",
+        "explanation": "Na⁺ không thủy phân, còn anion gốc acid yếu CO₃²⁻ thủy phân sinh OH⁻ làm dung dịch có pH > 7."
+      },
+      {
+        "id": 4,
+        "text": "Dung dịch muối aluminium chloride (AlCl₃)",
+        "answer": "D",
+        "hint": "Cl⁻ không thủy phân, còn [Al(OH₂)₆]³⁺ cho H⁺ ra dung dịch.",
+        "explanation": "Cation Al³⁺ thủy phân tạo H⁺ làm dung dịch có môi trường acid (pH < 7, làm quỳ tím hóa đỏ)."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (pH = 7,0 là của NaCl, KNO₃) và F (pH = 2,0 ứng với HCl 0,01 M)."
+  },
+  {
+    "id": "p3_new_13",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Tính chất hóa học của Nitrogen, NH₃ và muối Ammonium",
+    "instruction": "Ghép mỗi chất hoặc phản ứng ở Cột A (1–4) với nhận định đúng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Thể hiện tính khử khi tác dụng với O₂ ở ~3000 °C hoặc tia lửa điện tạo NO.",
+      "B": "Phản ứng với HCl tạo khói trắng NH₄Cl.",
+      "C": "Nhiệt phân cho khí gây cười N₂O và hơi nước.",
+      "D": "Nhiệt phân tạo khí NH₃ và khí HCl (tái hợp khi nguội).",
+      "E": "Làm quỳ tím hóa đỏ.",
+      "F": "Không tan trong nước ở điều kiện thường."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Đơn chất khí Nitrogen (N₂)",
+        "answer": "A",
+        "hint": "Trong tự nhiên, sấm sét cung cấp năng lượng cho phản ứng N₂ + O₂ ⇌ 2NO.",
+        "explanation": "Ở nhiệt độ rất cao hoặc có tia lửa điện, N₂ phản ứng thuận nghịch với O₂ tạo NO (N từ 0 lên +2)."
+      },
+      {
+        "id": 2,
+        "text": "Khí Ammonia (NH₃)",
+        "answer": "B",
+        "hint": "NH₃(g) + HCl(g) → NH₄Cl(s).",
+        "explanation": "NH₃ có tính base, kết hợp ngay với hơi HCl tạo tinh thể muối NH₄Cl mịn màu trắng giống khói."
+      },
+      {
+        "id": 3,
+        "text": "Nhiệt phân muối Ammonium chloride (NH₄Cl)",
+        "answer": "D",
+        "hint": "NH₄Cl(s) —(t°)→ NH₃(g) + HCl(g).",
+        "explanation": "Khi đun nóng, NH₄Cl phân hủy thành khí NH₃ và HCl; khi gặp lạnh ở miệng ống nghiệm lại kết hợp thành tinh thể trắng NH₄Cl."
+      },
+      {
+        "id": 4,
+        "text": "Nhiệt phân muối Ammonium nitrate (NH₄NO₃) ở ~200–250 °C",
+        "answer": "C",
+        "hint": "NH₄NO₃ —(t°)→ N₂O↑ + 2H₂O.",
+        "explanation": "NH₄NO₃ bị nhiệt phân tạo dinitrogen monoxide (N₂O) và hơi nước."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (NH₃ làm quỳ tím hóa xanh) và F (NH₃ tan cực tốt trong nước) đều trái với tính chất của ammonia."
+  },
+  {
+    "id": "p3_new_14",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Nitric acid (HNO₃), Mưa acid và Hiện tượng phú dưỡng",
+    "instruction": "Ghép mỗi đối tượng ở Cột A (1–4) với nội dung phù hợp ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Al, Fe, Cr không phản ứng do bị thụ động hóa bề mặt.",
+      "B": "Nước mưa có pH < 5,6 do chứa H₂SO₄ và HNO₃ từ khí thải SO₂, NOₓ.",
+      "C": "Tảo phát triển bùng nổ làm suy giảm oxygen hòa tan, gây chết cá.",
+      "D": "Tạo dung dịch xanh lam và giải phóng khí NO₂ màu nâu đỏ.",
+      "E": "Giải phóng khí H₂ không màu khi Fe tan trong HNO₃ loãng.",
+      "F": "Có tính khử mạnh, dễ bị O₂ oxi hóa."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Kim loại Cu tác dụng với dung dịch HNO₃ đặc",
+        "answer": "D",
+        "hint": "Cu + 4HNO₃(đặc) → Cu(NO₃)₂ + 2NO₂↑ + 2H₂O.",
+        "explanation": "Cu bị oxi hóa tạo dung dịch Cu(NO₃)₂ màu xanh lam và giải phóng khí NO₂ màu nâu đỏ."
+      },
+      {
+        "id": 2,
+        "text": "Hiện tượng khi cho kim loại Al, Fe hoặc Cr vào dung dịch HNO₃ đặc, nguội",
+        "answer": "A",
+        "hint": "Tạo lớp màng oxide mỏng bền chắc bảo vệ kim loại không bị hòa tan tiếp.",
+        "explanation": "Al, Fe, Cr bị thụ động hóa trong dung dịch HNO₃ đặc, nguội (và H₂SO₄ đặc, nguội)."
+      },
+      {
+        "id": 3,
+        "text": "Khái niệm mưa acid",
+        "answer": "B",
+        "hint": "Nước mưa tự nhiên có pH ≈ 5,6 do CO₂ hòa tan; khi ô nhiễm SO₂/NOₓ thì pH giảm dưới 5,6.",
+        "explanation": "Mưa acid có pH < 5,6 chủ yếu do khí thải SO₂ và NOₓ bị oxi hóa và hòa tan thành H₂SO₄, HNO₃."
+      },
+      {
+        "id": 4,
+        "text": "Hệ quả của hiện tượng phú dưỡng (eutrophication) trong ao hồ",
+        "answer": "C",
+        "hint": "Dư thừa đạm và lân kích thích tảo nở hoa, khi tảo chết bị phân hủy tiêu tốn hết O₂ trong nước.",
+        "explanation": "Phú dưỡng làm tảo phát triển dày đặc che ánh sáng và làm cạn kiệt O₂ hòa tan khiến sinh vật thủy sinh chết hàng loạt."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (HNO₃ không tạo H₂ khi tác dụng với kim loại) và F (HNO₃ có số oxi hóa N cực đại +5 nên chỉ có tính oxi hóa)."
+  },
+  {
+    "id": "p3_new_15",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Tính chất của Sulfur, SO₂ và H₂SO₄",
+    "instruction": "Ghép mỗi hóa chất hoặc thuốc thử ở Cột A (1–4) với hiện tượng/tính chất tương ứng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Làm mất màu tím của dung dịch KMnO₄ hoặc màu nâu đỏ của nước Br₂.",
+      "B": "Kết tủa trắng BaSO₄ không tan trong acid dư.",
+      "C": "Tạo khí H₂ không màu và dung dịch muối FeSO₄.",
+      "D": "Oxi hóa Fe lên Fe³⁺ và giải phóng khí SO₂ mùi hắc (khi đun nóng).",
+      "E": "Tạo kết tủa vàng lưu huỳnh khi cho H₂SO₄ loãng vào dung dịch BaCl₂.",
+      "F": "Không phản ứng với bột đồng dù đun nóng."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Tính khử của khí SO₂",
+        "answer": "A",
+        "hint": "SO₂ khử MnO₄⁻ (tím) thành Mn²⁺ (không màu) và khử Br₂ thành Br⁻.",
+        "explanation": "S⁺⁴ trong SO₂ bị oxi hóa lên S⁺⁶ (SO₄²⁻), làm mất màu dung dịch thuốc tím và nước bromine."
+      },
+      {
+        "id": 2,
+        "text": "Nhận biết ion SO₄²⁻ trong dung dịch H₂SO₄ hoặc muối sulfate bằng dung dịch BaCl₂",
+        "answer": "B",
+        "hint": "Ba²⁺ + SO₄²⁻ → BaSO₄↓.",
+        "explanation": "Ion Ba²⁺ tạo với SO₄²⁻ kết tủa trắng BaSO₄ bền vững, không tan trong acid."
+      },
+      {
+        "id": 3,
+        "text": "Cho bột Fe tác dụng với dung dịch H₂SO₄ loãng",
+        "answer": "C",
+        "hint": "H⁺ trong H₂SO₄ loãng chỉ oxi hóa Fe lên mức +2.",
+        "explanation": "Fe + H₂SO₄(loãng) → FeSO₄ + H₂↑."
+      },
+      {
+        "id": 4,
+        "text": "Cho bột Fe tác dụng với lượng dư dung dịch H₂SO₄ đặc, nóng",
+        "answer": "D",
+        "hint": "H₂SO₄ đặc, nóng có tính oxi hóa rất mạnh đưa Fe lên số oxi hóa cao nhất +3.",
+        "explanation": "2Fe + 6H₂SO₄(đặc, nóng) → Fe₂(SO₄)₃ + 3SO₂↑ + 6H₂O."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (H₂SO₄ loãng + BaCl₂ tạo BaSO₄ trắng, không phải S vàng) và F (Cu tan được trong H₂SO₄ đặc nóng)."
+  },
+  {
+    "id": "p3_new_16",
+    "source": "Biên soạn mới",
+    "topic": "dai-cuong-huu-co",
+    "title": "Phương pháp tách biệt và tinh chế hợp chất hữu cơ",
+    "instruction": "Ghép mỗi hỗn hợp/mục tiêu ở Cột A (1–4) với phương pháp tách phù hợp nhất ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Phương pháp chiết lỏng – lỏng (dùng phễu chiết).",
+      "B": "Phương pháp chưng cất phân đoạn.",
+      "C": "Phương pháp kết tinh lại.",
+      "D": "Phương pháp sắc kí cột.",
+      "E": "Lọc qua giấy lọc thông thường.",
+      "F": "Nung nóng đến 500 °C ngoài không khí."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Tách hai chất lỏng không hòa tan vào nhau (ví dụ hỗn hợp dầu ăn và nước, hoặc benzene và nước)",
+        "answer": "A",
+        "hint": "Hai chất lỏng phân thành hai lớp riêng biệt theo khối lượng riêng.",
+        "explanation": "Dùng phễu chiết để tháo riêng lớp dưới và lớp trên là phương pháp chiết lỏng – lỏng."
+      },
+      {
+        "id": 2,
+        "text": "Tách hỗn hợp các chất lỏng hòa tan hoàn toàn vào nhau có nhiệt độ sôi khác nhau (ví dụ ethanol và nước, hoặc các phân đoạn dầu mỏ)",
+        "answer": "B",
+        "hint": "Dựa vào sự khác biệt về nhiệt độ sôi.",
+        "explanation": "Chưng cất phân đoạn tách hiệu quả các chất lỏng tan lẫn nhờ nhiệt độ sôi khác nhau."
+      },
+      {
+        "id": 3,
+        "text": "Tinh chế chất rắn (như đường mía, benzoic acid, aspirin) dựa trên độ tan thay đổi theo nhiệt độ",
+        "answer": "C",
+        "hint": "Hòa tan ở nhiệt độ cao rồi làm lạnh chậm để tinh thể sạch kết tinh.",
+        "explanation": "Kết tinh lại là phương pháp chuẩn để làm sạch chất rắn hữu cơ."
+      },
+      {
+        "id": 4,
+        "text": "Tách các sắc tố thực vật (chlorophyll, carotene) trong dịch chiết lá xanh dựa trên khả năng hấp phụ khác nhau lên chất hấp phụ rắn",
+        "answer": "D",
+        "hint": "Sử dụng cột nhồi silicagel hoặc Al₂O₃ và dung môi rửa giải.",
+        "explanation": "Sắc kí cột tách riêng các thành phần có độ phân cực và khả năng hấp phụ khác nhau qua pha tĩnh."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (chỉ tách được chất rắn không tan khỏi chất lỏng) và F (đốt cháy làm phân hủy hoàn toàn chất hữu cơ)."
+  },
+  {
+    "id": "p3_new_17",
+    "source": "Biên soạn mới",
+    "topic": "dai-cuong-huu-co",
+    "title": "Nhận diện nhóm chức trên Phổ hồng ngoại (IR)",
+    "instruction": "Ghép mỗi vùng hấp thụ phổ hồng ngoại (IR) đặc trưng ở Cột A (1–4) với loại liên kết/nhóm chức ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Liên kết O–H của alcohol (mũi bầu rộng).",
+      "B": "Liên kết O–H của carboxylic acid (dải rất rộng).",
+      "C": "Liên kết C=O của nhóm carbonyl (aldehyde, ketone, ester, acid).",
+      "D": "Liên kết C–H của nhóm chức aldehyde (–CHO).",
+      "E": "Liên kết đơn C–C mạch no.",
+      "F": "Nhân thơm vòng benzene có đỉnh nhọn tại 3500 cm⁻¹."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Dải hấp thụ tù, rộng ở vùng 3650 – 3200 cm⁻¹",
+        "answer": "A",
+        "hint": "Đặc trưng cho liên kết O–H có tạo liên kết hydrogen của alcohol (như ethanol).",
+        "explanation": "Vùng 3650 – 3200 cm⁻¹ dạng bầu rộng là dấu hiệu nhận biết nhóm –OH của alcohol (hoặc phenol)."
+      },
+      {
+        "id": 2,
+        "text": "Dải hấp thụ rất rộng kéo dài từ 3300 – 2500 cm⁻¹",
+        "answer": "B",
+        "hint": "Trùm lên cả vùng C–H do liên kết hydrogen dạng dimer rất mạnh của nhóm –COOH.",
+        "explanation": "Dải hấp thụ rộng 3300 – 2500 cm⁻¹ kết hợp với mũi C=O (~1710 cm⁻¹) khẳng định sự có mặt của nhóm –COOH."
+      },
+      {
+        "id": 3,
+        "text": "Mũi hấp thụ nhọn, cường độ mạnh ở vùng 1760 – 1666 cm⁻¹",
+        "answer": "C",
+        "hint": "Mọi hợp chất chứa nhóm C=O đều hấp thụ mạnh ở vùng này.",
+        "explanation": "Vùng ~1700 cm⁻¹ (1760 – 1666 cm⁻¹) là dao động hóa trị đặc trưng của liên kết đôi C=O."
+      },
+      {
+        "id": 4,
+        "text": "Cặp mũi hấp thụ đặc trưng ở khoảng 2900 – 2700 cm⁻¹ đi kèm mũi C=O (1740 – 1720 cm⁻¹)",
+        "answer": "D",
+        "hint": "Giúp phân biệt aldehyde với ketone trên phổ IR.",
+        "explanation": "Liên kết C–H gắn trực tiếp với nhóm C=O của aldehyde tạo hai đỉnh yếu/trung bình đặc trưng quanh 2820 và 2720 cm⁻¹."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E và F không đúng với quy luật số sóng phổ IR chuẩn."
+  },
+  {
+    "id": "p3_new_18",
+    "source": "Biên soạn mới",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Nhận biết và tính chất của Hydrocarbon (Alkane, Alkene, Alkyne, Arene)",
+    "instruction": "Ghép mỗi hydrocarbon ở Cột A (1–4) với tính chất hóa học đặc trưng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Làm mất màu nước bromine ở nhiệt độ thường và có đồng phân hình học cis – trans.",
+      "B": "Tạo kết tủa vàng nhạt khi sục vào dung dịch AgNO₃ trong NH₃.",
+      "C": "Không làm mất màu nước bromine và KMnO₄ ở điều kiện thường; tham gia phản ứng thế Cl₂ khi chiếu sáng.",
+      "D": "Không làm mất màu nước bromine ở nhiệt độ thường nhưng làm mất màu dung dịch KMnO₄ khi đun nóng.",
+      "E": "Phản ứng cộng nước (hydrate hóa) trực tiếp tạo acetic acid.",
+      "F": "Tan vô hạn trong nước ở điều kiện thường."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Butane (CH₃–CH₂–CH₂–CH₃)",
+        "answer": "C",
+        "hint": "Alkane chỉ có liên kết đơn σ bền vững.",
+        "explanation": "Butane là hydrocarbon no, trơ với nước Br₂ và KMnO₄, chỉ tham gia phản ứng thế gốc tự do với Cl₂/Br₂ khi chiếu sáng hoặc đun nóng."
+      },
+      {
+        "id": 2,
+        "text": "But-2-ene (CH₃–CH=CH–CH₃)",
+        "answer": "A",
+        "hint": "Mỗi carbon nối đôi gắn hai nhóm khác nhau (H và CH₃).",
+        "explanation": "But-2-ene vừa làm mất màu nước Br₂ (cộng vào C=C) vừa có 2 đồng phân hình học cis-but-2-ene và trans-but-2-ene."
+      },
+      {
+        "id": 3,
+        "text": "Ethyne / Acetylene (CH≡CH)",
+        "answer": "B",
+        "hint": "Phân tử có liên kết ba đầu mạch (≡C–H linh động).",
+        "explanation": "Ethyne phản ứng thế nguyên tử H linh động với [Ag(NH₃)₂]OH tạo kết tủa vàng nhạt AgC≡CAg↓."
+      },
+      {
+        "id": 4,
+        "text": "Toluene (C₆H₅–CH₃)",
+        "answer": "D",
+        "hint": "Vòng benzene bền với nước Br₂, nhưng nhánh –CH₃ bị oxi hóa bởi KMnO₄ đun nóng.",
+        "explanation": "Toluene không làm mất màu nước Br₂ ở điều kiện thường, nhưng khi đun nóng với KMnO₄ bị oxi hóa nhánh methyl tạo C₆H₅COOK."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (cộng nước tạo aldehyde/ketone chứ không phải acid) và F (hydrocarbon đều không tan trong nước)."
+  },
+  {
+    "id": "p3_new_19",
+    "source": "Biên soạn mới",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Tính chất hóa học của Alcohol và Phenol",
+    "instruction": "Ghép mỗi chất/hỗn hợp ở Cột A (1–4) với hiện tượng hoặc sản phẩm tương ứng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Hòa tan Cu(OH)₂ ở nhiệt độ thường tạo dung dịch màu xanh lam.",
+      "B": "Tạo kết tủa trắng 2,4,6-tribromophenol khi nhỏ nước Br₂.",
+      "C": "Tạo alkene (ethene) và hơi nước khi đun với H₂SO₄ đặc ở 170 °C.",
+      "D": "Tạo ketone (acetone, CH₃COCH₃) khi bị oxi hóa bởi CuO nung nóng.",
+      "E": "Làm quỳ tím chuyển sang màu đỏ tươi.",
+      "F": "Không tác dụng với kim loại Na."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Glycerol (C₃H₅(OH)₃) hoặc Ethylene glycol (C₂H₄(OH)₂)",
+        "answer": "A",
+        "hint": "Polyalcohol có các nhóm –OH gắn ở các nguyên tử carbon kề nhau.",
+        "explanation": "Các alcohol đa chức có ít nhất 2 nhóm –OH liền kề đều hòa tan Cu(OH)₂ tạo dung dịch phức màu xanh lam."
+      },
+      {
+        "id": 2,
+        "text": "Dung dịch Phenol (C₆H₅OH)",
+        "answer": "B",
+        "hint": "Phản ứng thế brom nhanh vào 3 vị trí 2, 4, 6 của vòng thơm.",
+        "explanation": "Phenol phản ứng với nước bromine ngay ở điều kiện thường tạo kết tủa trắng 2,4,6-tribromophenol."
+      },
+      {
+        "id": 3,
+        "text": "Đun nóng Ethanol (C₂H₅OH) với H₂SO₄ đặc ở 170 °C",
+        "answer": "C",
+        "hint": "Phản ứng tách nước nội phân tử của alcohol ở 170 °C (ở 140 °C tạo ether).",
+        "explanation": "C₂H₅OH —(H₂SO₄ đặc, 170 °C)→ CH₂=CH₂↑ + H₂O."
+      },
+      {
+        "id": 4,
+        "text": "Oxi hóa Propan-2-ol (CH₃–CH(OH)–CH₃) bằng CuO, t°",
+        "answer": "D",
+        "hint": "Alcohol bậc I bị oxi hóa cho aldehyde; alcohol bậc II bị oxi hóa cho ketone.",
+        "explanation": "Propan-2-ol là alcohol bậc II nên bị CuO nung nóng oxi hóa thành propanone (acetone)."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (phenol có tính acid rất yếu, không làm đổi màu quỳ tím) và F (cả alcohol và phenol đều tác dụng với Na)."
+  },
+  {
+    "id": "p3_new_20",
+    "source": "Biên soạn mới",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Aldehyde, Ketone và Carboxylic acid",
+    "instruction": "Ghép mỗi chất ở Cột A (1–4) với phản ứng/tính chất đặc trưng ở Cột B (A–F).",
+    "table": null,
+    "options": {
+      "A": "Tham gia phản ứng tráng bạc (thuốc thử Tollens) tạo lớp Ag và khử Cu(OH)₂/OH⁻ (t°) tạo kết tủa đỏ gạch Cu₂O.",
+      "B": "Không tham gia phản ứng tráng bạc nhưng cho kết tủa vàng CHI₃ với dung dịch I₂/NaOH.",
+      "C": "Sủi bọt khí CO₂ khi tác dụng với dung dịch NaHCO₃.",
+      "D": "Là chất lỏng không màu, mùi xốc, tan vô hạn trong nước, dùng để sản xuất formalin (formol).",
+      "E": "Phản ứng thủy phân trong dung dịch NaOH tạo muối và alcohol.",
+      "F": "Làm quỳ tím hóa xanh."
+    },
+    "prompts": [
+      {
+        "id": 1,
+        "text": "Ethanal (Acetaldehyde, CH₃CHO)",
+        "answer": "A",
+        "hint": "Aldehyde bị oxi hóa dễ dàng bởi [Ag(NH₃)₂]⁺ và Cu(OH)₂/NaOH đun nóng.",
+        "explanation": "CH₃CHO là aldehyde điển hình vừa tráng bạc tạo Ag vừa khử Cu(OH)₂ đun nóng tạo Cu₂O đỏ gạch."
+      },
+      {
+        "id": 2,
+        "text": "Propanone (Acetone, CH₃COCH₃)",
+        "answer": "B",
+        "hint": "Ketone không có H gắn trên C=O nên không tráng bạc, nhưng có nhóm CH₃–CO–.",
+        "explanation": "Acetone không tráng bạc nhưng tham gia phản ứng iodoform (I₂/NaOH) tạo kết tủa vàng CHI₃."
+      },
+      {
+        "id": 3,
+        "text": "Acetic acid (CH₃COOH)",
+        "answer": "C",
+        "hint": "Tính acid của carboxylic acid mạnh hơn H₂CO₃.",
+        "explanation": "CH₃COOH đẩy được khí CO₂ ra khỏi muối NaHCO₃ (CH₃COOH + NaHCO₃ → CH₃COONa + CO₂↑ + H₂O)."
+      },
+      {
+        "id": 4,
+        "text": "Dung dịch bão hòa của Methanal (Formaldehyde, HCHO) 37–40% trong nước",
+        "answer": "D",
+        "hint": "Formalin dùng để ngâm mẫu sinh vật và tẩy uế.",
+        "explanation": "Dung dịch nước của formaldehyde (37–40%) gọi là formalin (formol)."
+      }
+    ],
+    "distractors": "Hai phương án nhiễu E (phản ứng xà phòng hóa của ester) và F (không chất nào trong nhóm carbonyl – acid làm xanh quỳ)."
+  }
+]

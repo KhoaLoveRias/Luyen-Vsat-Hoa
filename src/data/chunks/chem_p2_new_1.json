@@ -1,0 +1,500 @@
+[
+  {
+    "id": "p2_new_01",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Năng lượng đốt cháy khí gas hóa lỏng (LPG)",
+    "context": "Khí gas hóa lỏng (LPG) dùng trong hộ gia đình thường là hỗn hợp của propane (C₃H₈) và butane (C₄H₁₀). Xét một loại bình gas X chứa propane và butane với tỉ lệ mol tương ứng là 2 : 3.\nCho biết phương trình nhiệt hóa học đốt cháy hoàn toàn từng khí ở điều kiện chuẩn:\n• C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l)    ΔᵣH°₂₉₈ = −2220 kJ\n• C₄H₁₀(g) + 6,5O₂(g) → 4CO₂(g) + 5H₂O(l)    ΔᵣH°₂₉₈ = −2878 kJ\nCho nhiệt dung riêng của nước là c = 4,184 J/(g·°C).",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Nhận định nào sau đây đúng về hai phản ứng đốt cháy trên?",
+        "options": {
+          "A": "Cả hai phản ứng đều thu nhiệt vì có giá trị ΔᵣH°₂₉₈ âm.",
+          "B": "Nhiệt đốt cháy chuẩn của 1 mol butane lớn hơn 1 mol propane.",
+          "C": "Trong thực tế, để gas cháy hoàn toàn và tỏa nhiều nhiệt, cần hạn chế tối đa nguồn oxygen.",
+          "D": "Đốt cháy 1 mol propane giải phóng 2220 J nhiệt lượng."
+        },
+        "answer": "B",
+        "hint": "So sánh giá trị tuyệt đối của ΔᵣH°₂₉₈ theo đơn vị kJ/mol.",
+        "explanation": "Đốt cháy 1 mol C₄H₁₀ tỏa 2878 kJ, lớn hơn đốt cháy 1 mol C₃H₈ (tỏa 2220 kJ). Phản ứng đốt cháy có ΔᵣH° < 0 là tỏa nhiệt và đơn vị trong đề là kJ (không phải J)."
+      },
+      {
+        "id": 2,
+        "question": "Trong công nghiệp, người ta thường pha thêm một lượng rất nhỏ hợp chất chứa sulfur có mùi hắc (như ethanethiol C₂H₅SH) vào bình gas nhằm mục đích chính nào sau đây?",
+        "options": {
+          "A": "Làm tăng chỉ số octane của khí gas khi đốt.",
+          "B": "Hạ nhiệt độ sôi của hỗn hợp để dễ hóa lỏng hơn.",
+          "C": "Tạo mùi đặc trưng giúp dễ dàng phát hiện kịp thời khi khí gas bị rò rỉ.",
+          "D": "Giảm lượng khí CO₂ sinh ra trong quá trình đun nấu."
+        },
+        "answer": "C",
+        "hint": "Propane và butane tinh khiết đều là các khí không màu, không mùi.",
+        "explanation": "Propane và butane vốn không mùi; thêm chất tạo mùi ethanethiol giúp người dùng phát hiện ngay sự cố rò rỉ gas để phòng tránh cháy nổ."
+      },
+      {
+        "id": 3,
+        "question": "Đốt cháy hoàn toàn 104,8 gam khí gas X ở trên để đun nước từ 25 °C lên 100 °C. Biết hiệu suất truyền nhiệt cho nước đạt 60%. Khối lượng nước tối đa có thể đun sôi (lên 100 °C) là bao nhiêu kg?",
+        "options": {
+          "A": "8,0 kg.",
+          "B": "10,0 kg.",
+          "C": "12,5 kg.",
+          "D": "16,7 kg."
+        },
+        "answer": "B",
+        "hint": "Tính M trung bình của X (tỉ lệ mol 2:3) → tìm số mol C₃H₈ và C₄H₁₀ trong 104,8 g → Q_ích = 0,6 × Q_tỏa → m(nước) = Q_ích / (c × Δt).",
+        "explanation": "M_tb(X) = 0,4 × 44 + 0,6 × 58 = 52,4 g/mol → n(X) = 104,8 / 52,4 = 2,0 mol (gồm 0,8 mol C₃H₈ và 1,2 mol C₄H₁₀).\nTổng nhiệt tỏa = 0,8 × 2220 + 1,2 × 2878 = 5229,6 kJ.\nNhiệt lượng hữu ích truyền cho nước = 5229,6 × 60% = 3137,76 kJ.\nĐể đun 1 kg nước từ 25 °C lên 100 °C cần 4,184 × (100 − 25) = 313,8 kJ.\nVậy khối lượng nước đun sôi = 3137,76 / 313,8 ≈ 10,0 kg."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_02",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Khảo sát tốc độ phản ứng giữa Na₂S₂O₃ và H₂SO₄",
+    "context": "Một nhóm học sinh nghiên cứu ảnh hưởng của nhiệt độ đến tốc độ phản ứng giữa dung dịch sodium thiosulfate (Na₂S₂O₃) và dung dịch sulfuric acid loãng:\nNa₂S₂O₃(aq) + H₂SO₄(aq) → Na₂SO₄(aq) + SO₂(g) + S(s)↓ + H₂O(l)\nĐặt bình nón chứa 25 mL Na₂S₂O₃ 0,1 M lên tờ giấy có vẽ chữ X màu đen, rót nhanh 25 mL H₂SO₄ 0,1 M vào và bấm đồng hồ đo thời gian t từ lúc trộn đến khi kết tủa lưu huỳnh làm mờ hoàn toàn chữ X. Kết quả lặp lại ở 3 nhiệt độ được ghi trong bảng sau:",
+    "table": {
+      "caption": "Thời gian xuất hiện kết tủa che mờ chữ X ở các nhiệt độ khác nhau",
+      "headers": ["Thí nghiệm", "Nhiệt độ (°C)", "Thời gian t (giây)"],
+      "rows": [
+        ["1", "25", "40"],
+        ["2", "35", "20"],
+        ["3", "45", "10"]
+      ]
+    },
+    "questions": [
+      {
+        "id": 1,
+        "question": "Hiện tượng quan sát được làm căn cứ đo tốc độ phản ứng trong thí nghiệm trên là",
+        "options": {
+          "A": "dung dịch chuyển sang màu xanh lam.",
+          "B": "xuất hiện kết tủa vàng nhạt của S làm đục dung dịch và che mờ chữ X.",
+          "C": "sủi bọt khí không màu H₂ thoát ra mạnh.",
+          "D": "xuất hiện kết tủa trắng của BaSO₄."
+        },
+        "answer": "B",
+        "hint": "Quan sát sản phẩm rắn S(s) trong phương trình hóa học.",
+        "explanation": "Phản ứng sinh ra các hạt lưu huỳnh (S) kết tủa màu vàng nhạt lơ lửng làm đục dung dịch và che khuất dấu chữ X bên dưới đáy bình."
+      },
+      {
+        "id": 2,
+        "question": "Hệ số nhiệt độ Van't Hoff (γ) của phản ứng trên theo kết quả thực nghiệm bằng",
+        "options": {
+          "A": "1,5.",
+          "B": "2,0.",
+          "C": "3,0.",
+          "D": "4,0."
+        },
+        "answer": "B",
+        "hint": "Thời gian t tỉ lệ nghịch với tốc độ phản ứng (v₂ / v₁ = t₁ / t₂) khi nhiệt độ tăng thêm 10 °C.",
+        "explanation": "Khi tăng từ 25 °C lên 35 °C (ΔT = 10 °C), thời gian giảm từ 40 s xuống 20 s → tốc độ tăng 40 / 20 = 2,0 lần. Tương tự từ 35 °C lên 45 °C, tốc độ tăng 20 / 10 = 2,0 lần. Vậy γ = 2,0."
+      },
+      {
+        "id": 3,
+        "question": "Nếu thực hiện thí nghiệm tương tự với cùng nồng độ các chất nhưng ở nhiệt độ 55 °C thì thời gian để chữ X bị che mờ là bao nhiêu giây?",
+        "options": {
+          "A": "2,5 giây.",
+          "B": "5,0 giây.",
+          "C": "7,5 giây.",
+          "D": "8,0 giây."
+        },
+        "answer": "B",
+        "hint": "Từ 45 °C lên 55 °C tăng thêm 10 °C nên tốc độ tăng thêm γ = 2 lần (thời gian giảm 2 lần).",
+        "explanation": "Ở 45 °C mất 10 giây; tăng thêm 10 °C lên 55 °C thì tốc độ tăng 2 lần nên thời gian chỉ còn 10 / 2 = 5,0 giây."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_03",
+    "source": "Biên soạn mới",
+    "topic": "nang-luong-toc-do",
+    "title": "Chuẩn độ xác định nồng độ acetic acid trong giấm ăn",
+    "context": "Để kiểm tra hàm lượng acetic acid (CH₃COOH) trong một mẫu giấm ăn thương mại (có khối lượng riêng D = 1,00 g/mL), một học sinh hút chính xác 10,0 mL giấm ăn vào bình định mức 100 mL và thêm nước cất tới vạch định mức, lắc đều được dung dịch X.\nSau đó, lấy chính xác 20,0 mL dung dịch X cho vào bình tam giác, thêm 2 giọt chất chỉ thị phenolphthalein rồi chuẩn độ bằng dung dịch chuẩn NaOH 0,10 M từ burette. Thể tích dung dịch NaOH tiêu tốn trung bình qua 3 lần chuẩn độ là 16,0 mL.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Tại thời điểm kết thúc chuẩn độ trong bình tam giác, hiện tượng quan sát được là",
+        "options": {
+          "A": "dung dịch chuyển từ màu hồng sang không màu.",
+          "B": "dung dịch chuyển từ không màu sang màu hồng nhạt bền trong khoảng 30 giây.",
+          "C": "xuất hiện kết tủa trắng không tan.",
+          "D": "dung dịch chuyển từ không màu sang màu vàng."
+        },
+        "answer": "B",
+        "hint": "Phenolphthalein không màu trong môi trường acid/trung tính và chuyển hồng khi dư nhẹ kiềm (pH > 8,2).",
+        "explanation": "Ban đầu bình tam giác chứa acid nên không màu; khi dư 1 giọt NaOH sau điểm tương đương, pH tăng vượt ngưỡng đổi màu làm dung dịch chuyển màu hồng nhạt bền."
+      },
+      {
+        "id": 2,
+        "question": "Nồng độ mol của acetic acid trong mẫu giấm ăn ban đầu (trước khi pha loãng) là",
+        "options": {
+          "A": "0,08 M.",
+          "B": "0,16 M.",
+          "C": "0,80 M.",
+          "D": "1,60 M."
+        },
+        "answer": "C",
+        "hint": "Tính mol CH₃COOH trong 20 mL dung dịch X, nhân 5 để ra mol trong 100 mL X (tương ứng 10 mL giấm gốc).",
+        "explanation": "n(NaOH) = 0,016 × 0,10 = 0,0016 mol = n(CH₃COOH trong 20 mL X).\nSuy ra trong 100 mL dung dịch X (= 10 mL giấm gốc) có n(CH₃COOH) = 0,0016 × 5 = 0,008 mol.\nNồng độ mol giấm ăn gốc = 0,008 / 0,010 = 0,80 M."
+      },
+      {
+        "id": 3,
+        "question": "Nồng độ phần trăm theo khối lượng (C%) của acetic acid trong mẫu giấm ăn trên là",
+        "options": {
+          "A": "2,4%.",
+          "B": "3,6%.",
+          "C": "4,8%.",
+          "D": "6,0%."
+        },
+        "answer": "C",
+        "hint": "10 mL giấm có khối lượng 10 g (D = 1,00 g/mL); tính khối lượng CH₃COOH (M = 60) trong 10 mL.",
+        "explanation": "Trong 10 mL (10 gam) giấm ăn có 0,008 mol CH₃COOH → m(CH₃COOH) = 0,008 × 60 = 0,48 gam.\nNồng độ phần trăm C% = (0,48 / 10) × 100% = 4,8%."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_04",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Tổng hợp ammonia theo quy trình Haber – Bosch",
+    "context": "Trong công nghiệp, ammonia được tổng hợp từ nitrogen và hydrogen theo phương trình thuận nghịch:\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g)    ΔᵣH°₂₉₈ = −91,8 kJ\nTrong thực tế sản xuất, người ta thường thực hiện phản ứng ở nhiệt độ khoảng 400 – 450 °C, áp suất khoảng 200 bar và có xúc tác sắt (Fe) hoạt hóa.\n\nXét một bình kín có dung tích 2 lít giữ ở nhiệt độ không đổi, người ta nạp vào bình 2 mol N₂ và 6 mol H₂. Sau một thời gian, hệ đạt trạng thái cân bằng và thu được 2 mol khí NH₃.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Vì sao trong công nghiệp người ta không thực hiện phản ứng tổng hợp NH₃ ở nhiệt độ phòng (25 °C) mặc dù nhiệt độ thấp làm cân bằng chuyển dịch theo chiều thuận?",
+        "options": {
+          "A": "Ở nhiệt độ phòng, NH₃ sinh ra sẽ bị phân hủy ngay lập tức.",
+          "B": "Ở nhiệt độ thấp, tốc độ phản ứng quá chậm nên không hiệu quả về mặt kinh tế.",
+          "C": "Ở nhiệt độ phòng, khí H₂ không tồn tại ở trạng thái khí.",
+          "D": "Nhiệt độ cao làm xúc tác sắt bị nóng chảy."
+        },
+        "answer": "B",
+        "hint": "Phân tử N₂ có liên kết ba rất bền cần năng lượng hoạt hóa lớn.",
+        "explanation": "Dù nhiệt độ thấp thuận lợi về mặt cân bằng (phản ứng thuận tỏa nhiệt), nhưng tốc độ phản ứng ở nhiệt độ thấp quá nhỏ nên phải chọn 400–450 °C để xúc tác Fe hoạt động hiệu quả và đạt năng suất cao."
+      },
+      {
+        "id": 2,
+        "question": "Hiệu suất của phản ứng tổng hợp NH₃ trong bình kín ở thí nghiệm trên bằng bao nhiêu?",
+        "options": {
+          "A": "25%.",
+          "B": "50%.",
+          "C": "60%.",
+          "D": "75%."
+        },
+        "answer": "B",
+        "hint": "Tỉ lệ mol ban đầu N₂ : H₂ = 2 : 6 = 1 : 3 (đúng tỉ lệ hệ số); từ 2 mol NH₃ suy ra mol N₂ đã phản ứng.",
+        "explanation": "n(N₂ phản ứng) = n(NH₃) / 2 = 2 / 2 = 1 mol.\nHiệu suất phản ứng H = (1 / 2) × 100% = 50%."
+      },
+      {
+        "id": 3,
+        "question": "Giá trị hằng số cân bằng Kc của phản ứng ở nhiệt độ thí nghiệm gần nhất với giá trị nào sau đây?",
+        "options": {
+          "A": "0,59.",
+          "B": "1,19.",
+          "C": "1,33.",
+          "D": "2,67."
+        },
+        "answer": "A",
+        "hint": "Tìm số mol mỗi khí ở trạng thái cân bằng rồi chia cho thể tích 2 lít để được nồng độ mol.",
+        "explanation": "Ở cân bằng (bình V = 2 L):\n• n(N₂) = 2 − 1 = 1 mol → [N₂] = 0,5 M.\n• n(H₂) = 6 − 3 = 3 mol → [H₂] = 1,5 M.\n• n(NH₃) = 2 mol → [NH₃] = 1,0 M.\nKc = [NH₃]² / ([N₂]·[H₂]³) = 1,0² / (0,5 × 1,5³) = 1 / 1,6875 ≈ 0,593."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_05",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Quy trình tiếp xúc sản xuất sulfuric acid từ quặng pyrite",
+    "context": "Sulfuric acid (H₂SO₄) được sản xuất trong công nghiệp bằng phương pháp tiếp xúc gồm 3 giai đoạn chính từ nguyên liệu quặng pyrite sắt (FeS₂):\n• Giai đoạn 1: Đốt cháy quặng pyrite trong lò đốt thu được khí SO₂ và Fe₂O₃.\n• Giai đoạn 2: Oxi hóa SO₂ bằng không khí dư ở 450 °C, xúc tác V₂O₅ tạo khí SO₃.\n• Giai đoạn 3: Hấp thụ khí SO₃ bằng dung dịch H₂SO₄ đặc 98% tạo thành oleum (H₂SO₄·nSO₃), sau đó pha loãng oleum bằng lượng nước thích hợp để thu được H₂SO₄ nồng độ mong muốn.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Phương trình hóa học ở Giai đoạn 1 (đốt cháy FeS₂) là",
+        "options": {
+          "A": "2FeS₂ + 5O₂ —(t°)→ 2FeO + 4SO₂.",
+          "B": "4FeS₂ + 11O₂ —(t°)→ 2Fe₂O₃ + 8SO₂.",
+          "C": "4FeS₂ + 15O₂ —(t°)→ 2Fe₂O₃ + 8SO₃.",
+          "D": "FeS₂ + 3O₂ —(t°)→ FeSO₄ + SO₂."
+        },
+        "answer": "B",
+        "hint": "Đốt pyrite trong không khí dư tạo iron(III) oxide và sulfur dioxide.",
+        "explanation": "Phản ứng đốt quặng pyrite cân bằng đúng là: 4FeS₂(s) + 11O₂(g) —(t°)→ 2Fe₂O₃(s) + 8SO₂(g)."
+      },
+      {
+        "id": 2,
+        "question": "Một mẫu oleum có công thức H₂SO₄·3SO₃. Hòa tan hoàn toàn 33,8 gam mẫu oleum này vào lượng nước dư để được dung dịch H₂SO₄. Tổng số mol H₂SO₄ thu được là",
+        "options": {
+          "A": "0,10 mol.",
+          "B": "0,30 mol.",
+          "C": "0,40 mol.",
+          "D": "0,60 mol."
+        },
+        "answer": "C",
+        "hint": "Tính M(H₂SO₄·3SO₃) = 98 + 3 × 80 = 338 g/mol; mỗi mol oleum thủy phân tạo 4 mol H₂SO₄.",
+        "explanation": "n(H₂SO₄·3SO₃) = 33,8 / 338 = 0,10 mol.\nPhương trình: H₂SO₄·3SO₃ + 3H₂O → 4H₂SO₄.\nVậy tổng n(H₂SO₄) = 4 × 0,10 = 0,40 mol."
+      },
+      {
+        "id": 3,
+        "question": "Từ 1 tấn quặng pyrite chứa 60% FeS₂ (còn lại là tạp chất trơ không chứa sulfur), với hiệu suất cả quá trình sản xuất đạt 80%, khối lượng dung dịch H₂SO₄ 98% thu được bằng",
+        "options": {
+          "A": "640 kg.",
+          "B": "784 kg.",
+          "C": "800 kg.",
+          "D": "980 kg."
+        },
+        "answer": "C",
+        "hint": "Bảo toàn nguyên tố sulfur: 1 mol FeS₂ (120 g) tạo tối đa 2 mol H₂SO₄ (2 × 98 g).",
+        "explanation": "m(FeS₂) = 1000 × 60% = 600 kg → n(FeS₂) = 600 / 120 = 5 kmol.\nTheo bảo toàn S với H = 80%: n(H₂SO₄) = 2 × 5 × 0,80 = 8 kmol → m(H₂SO₄) = 8 × 98 = 784 kg.\nKhối lượng dung dịch H₂SO₄ 98% = 784 / 0,98 = 800 kg."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_06",
+    "source": "Biên soạn mới",
+    "topic": "dai-cuong-huu-co",
+    "title": "Phân tích phổ IR, MS và phản ứng thủy phân ester E",
+    "context": "Hợp chất hữu cơ E là một chất lỏng không màu, có mùi thơm dễ chịu, thường dùng làm dung môi trong công nghiệp sơn móng tay và tách chiết hữu cơ. Kết quả phân tích E cho dữ kiện sau:\n• Phổ khối lượng (MS) của E cho pic ion phân tử [M⁺] ở m/z = 88 và một pic mảnh mạnh ở m/z = 43 (ứng với mảnh CH₃CO⁺).\n• Phổ hồng ngoại (IR) của E không có dải hấp thụ ở vùng 3650 – 3200 cm⁻¹, nhưng xuất hiện mũi hấp thụ rất mạnh ở 1742 cm⁻¹ (C=O) và 1240 cm⁻¹ (C–O).",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Công thức cấu tạo và tên gọi của hợp chất hữu cơ E là",
+        "options": {
+          "A": "CH₃CH₂COOCH₃ (methyl propionate).",
+          "B": "CH₃COOC₂H₅ (ethyl acetate).",
+          "C": "HCOOCH(CH₃)₂ (isopropyl formate).",
+          "D": "CH₃CH₂CH₂COOH (butyric acid)."
+        },
+        "answer": "B",
+        "hint": "Phổ IR có đỉnh C=O ở 1742 cm⁻¹ (ester) và không có O–H; mảnh m/z = 43 là CH₃CO⁺.",
+        "explanation": "M = 88 ứng với C₄H₈O₂. Vì không có đỉnh O–H nên loại butyric acid; có mảnh CH₃CO⁺ (m/z = 43) chứng tỏ phần acid là gốc CH₃CO–. Vậy E là ethyl acetate (CH₃COOC₂H₅)."
+      },
+      {
+        "id": 2,
+        "question": "Khi đun nóng 8,8 gam E với 150 mL dung dịch NaOH 1,0 M đến phản ứng hoàn toàn, cô cạn dung dịch sau phản ứng thì thu được bao nhiêu gam chất rắn khan?",
+        "options": {
+          "A": "8,2 gam.",
+          "B": "9,4 gam.",
+          "C": "10,2 gam.",
+          "D": "12,2 gam."
+        },
+        "answer": "C",
+        "hint": "Tính số mol E và số mol NaOH để xác định NaOH còn dư sau phản ứng; chất rắn khan gồm CH₃COONa và NaOH dư.",
+        "explanation": "n(E) = 8,8 / 88 = 0,10 mol; n(NaOH ban đầu) = 0,15 × 1,0 = 0,15 mol.\nPhản ứng: CH₃COOC₂H₅ + NaOH —(t°)→ CH₃COONa + C₂H₅OH.\nChất rắn khan gồm 0,10 mol CH₃COONa (M = 82) và 0,05 mol NaOH dư (M = 40).\nm(chất rắn) = 0,10 × 82 + 0,05 × 40 = 8,2 + 2,0 = 10,2 gam."
+      },
+      {
+        "id": 3,
+        "question": "Có bao nhiêu đồng phân ester có cùng công thức phân tử với E (C₄H₈O₂)?",
+        "options": {
+          "A": "2.",
+          "B": "3.",
+          "C": "4.",
+          "D": "5."
+        },
+        "answer": "C",
+        "hint": "Liệt kê lần lượt theo gốc acid HCOO–, CH₃COO– và C₂H₅COO–.",
+        "explanation": "Có 4 đồng phân ester C₄H₈O₂: HCOOCH₂CH₂CH₃, HCOOCH(CH₃)₂, CH₃COOCH₂CH₃ và CH₃CH₂COOCH₃."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_07",
+    "source": "Biên soạn mới",
+    "topic": "dai-cuong-huu-co",
+    "title": "Chưng cất lôi cuốn hơi nước tách tinh dầu sả",
+    "context": "Trong phòng thí nghiệm và sản xuất thủ công, để tách tinh dầu sả (chứa thành phần chính là citral có nhiệt độ sôi khoảng 229 °C, hầu như không tan trong nước và nhẹ hơn nước) ra khỏi lá sả tươi, người ta sử dụng phương pháp chưng cất lôi cuốn hơi nước.\nLá sả cắt nhỏ được cho vào bình cầu cùng nước, đun sôi. Hỗn hợp hơi nước và hơi tinh dầu đi qua ống sinh hàn làm lạnh, ngưng tụ thành chất lỏng chảy vào bình hứng hoặc phễu chiết.",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Vì sao tinh dầu sả có nhiệt độ sôi cao (229 °C) nhưng lại bay hơi cùng hơi nước ở nhiệt độ dưới 100 °C?",
+        "options": {
+          "A": "Vì nước phản ứng hóa học biến citral thành chất dễ bay hơi.",
+          "B": "Vì hỗn hợp hai chất lỏng không trộn lẫn sôi khi tổng áp suất hơi bão hòa bằng áp suất khí quyển, nên nhiệt độ sôi của hỗn hợp thấp hơn 100 °C.",
+          "C": "Vì tinh dầu sả hòa tan hoàn toàn vào nước làm giảm nhiệt độ sôi của nước.",
+          "D": "Vì ống sinh hàn hút chân không kéo hơi tinh dầu ra ngoài."
+        },
+        "answer": "B",
+        "hint": "Áp suất hơi chung của hỗn hợp không tan lẫn bằng tổng áp suất hơi riêng phần P_chung = P_nước + P_tinh_dầu.",
+        "explanation": "Với hai chất lỏng không hòa tan lẫn vào nhau, hỗn hợp bắt đầu sôi khi P_nước + P_tinh_dầu = P_khí_quyển, do đó nhiệt độ sôi hỗn hợp hơi luôn thấp hơn 100 °C, giúp tinh dầu không bị phân hủy nhiệt."
+      },
+      {
+        "id": 2,
+        "question": "Sau khi ngưng tụ hỗn hợp chất lỏng vào phễu chiết, để tách lấy lớp tinh dầu sả tinh khiết hơn, người thao tác cần thực hiện bước nào?",
+        "options": {
+          "A": "Mở khóa phễu chiết tháo bỏ lớp tinh dầu ở phía dưới trước, thu lớp nước ở trên.",
+          "B": "Mở khóa phễu chiết tháo bỏ lớp nước ở phía dưới, giữ lại lớp tinh dầu nhẹ hơn nổi ở phía trên.",
+          "C": "Đun nóng trực tiếp hỗn hợp lỏng trong phễu chiết để nước bay hơi hết.",
+          "D": "Lọc hỗn hợp qua giấy lọc thông thường để giữ tinh dầu trên giấy lọc."
+        },
+        "answer": "B",
+        "hint": "Tinh dầu sả hầu như không tan trong nước và nhẹ hơn nước.",
+        "explanation": "Tinh dầu sả nhẹ hơn nước nên nổi ở lớp trên; ta mở khóa phễu chiết để xả bỏ lớp nước ở dưới rồi thu lấy lớp tinh dầu ở trên."
+      },
+      {
+        "id": 3,
+        "question": "Để làm khan lượng nước vết còn lẫn trong lớp tinh dầu sả vừa tách từ phễu chiết, người ta thường cho thêm chất rắn nào sau đây vào tinh dầu rồi gạn lọc?",
+        "options": {
+          "A": "Na₂SO₄ khan.",
+          "B": "NaOH rắn.",
+          "C": "H₂SO₄ đặc.",
+          "D": "KMnO₄ rắn."
+        },
+        "answer": "A",
+        "hint": "Chọn chất hút ẩm trung tính, không phản ứng với aldehyde citral trong tinh dầu.",
+        "explanation": "Na₂SO₄ khan (hoặc MgSO₄ khan) là chất hút ẩm trung tính, trơ với tinh dầu nên dùng để hút sạch lượng nước vết mà không làm biến đổi thành phần tinh dầu."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_08",
+    "source": "Biên soạn mới",
+    "topic": "hydrocarbon-dan-xuat",
+    "title": "Chế biến dầu mỏ, chỉ số octane và xăng sinh học E5",
+    "context": "Dầu thô sau khi chưng cất phân đoạn thu được nhiều phân đoạn như khí đốt, xăng, dầu hỏa, diesel,… Để nâng cao chất lượng xăng (tăng chỉ số octane, giảm hiện tượng kích nổ trong động cơ), ngành lọc hóa dầu áp dụng các quá trình cracking và reforming.\nNgoài ra, Việt Nam khuyến khích sử dụng xăng sinh học E5 RON 92 (gồm 5% thể tích ethanol sinh học C₂H₅OH và 95% thể tích xăng khoáng RON 92).",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Hai hydrocarbon chuẩn được quy ước để xác định thang chỉ số octane (lần lượt ứng với mốc 0 và mốc 100) là",
+        "options": {
+          "A": "hexane và benzene.",
+          "B": "heptane (mạch thẳng) và isooctane (2,2,4-trimethylpentane).",
+          "C": "methane và octane (mạch thẳng).",
+          "D": "pentane và toluene."
+        },
+        "answer": "B",
+        "hint": "Heptane rất dễ kích nổ (chỉ số octane = 0), còn isooctane chịu nén rất tốt (chỉ số octane = 100).",
+        "explanation": "Theo quy ước quốc tế, chỉ số octane của n-heptane bằng 0 và của 2,2,4-trimethylpentane (isooctane) bằng 100."
+      },
+      {
+        "id": 2,
+        "question": "Quá trình nào sau đây chuyển hóa các alkane mạch không nhánh (như heptane, octane) thành hydrocarbon mạch nhánh và hydrocarbon thơm để làm tăng chỉ số octane của xăng?",
+        "options": {
+          "A": "Quá trình chưng cất chân không.",
+          "B": "Quá trình cracking nhiệt.",
+          "C": "Quá trình reforming xúc tác.",
+          "D": "Quá trình hydrogen hóa."
+        },
+        "answer": "C",
+        "hint": "Reforming là 'tái cấu trúc' mạch carbon nhưng giữ nguyên số nguyên tử C.",
+        "explanation": "Reforming xúc tác biến đổi cấu trúc alkane mạch thẳng thành alkane phân nhánh, cycloalkane và arene nhằm nâng cao chỉ số octane của xăng."
+      },
+      {
+        "id": 3,
+        "question": "Một trong những lợi ích môi trường của việc sử dụng xăng sinh học E5 so với xăng khoáng truyền thống là",
+        "options": {
+          "A": "xăng E5 không hề sinh ra khí CO₂ khi cháy trong động cơ.",
+          "B": "ethanol chứa nguyên tử oxygen giúp quá trình cháy triệt để hơn, giảm phát thải CO và hydrocarbon chưa cháy hết.",
+          "C": "xăng E5 có nhiệt độ sôi cao gấp đôi xăng khoáng nên không bay hơi.",
+          "D": "ethanol được sản xuất trực tiếp từ than đá nên giảm phụ thuộc dầu mỏ."
+        },
+        "answer": "B",
+        "hint": "Ethanol được sản xuất từ lên men tinh bột/sinh khối và có chứa sẵn nguyên tử O trong phân tử.",
+        "explanation": "Nhờ chứa 5% ethanol (tạo từ nguồn sinh khối tái tạo và có sẵn oxygen giúp cháy sạch hơn), xăng E5 giúp giảm lượng khí độc CO, HC chưa cháy hết và giảm phát thải ròng CO₂ hóa thạch."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_09",
+    "source": "Biên soạn mới",
+    "topic": "phi-kim",
+    "title": "Xử lí khí thải động cơ bằng bộ chuyển đổi xúc tác ba chiều",
+    "context": "Khí thải từ động cơ đốt trong sử dụng nhiên liệu hóa thạch thường chứa các khí gây ô nhiễm nghiêm trọng như carbon monoxide (CO), các oxide của nitrogen (NO, NO₂ gọi chung là NOₓ) và các hydrocarbon chưa cháy hết (CₓHᵧ). Để giảm thiểu ô nhiễm, ô tô hiện đại được lắp bộ chuyển đổi xúc tác ba chiều (chứa kim loại quý Pt, Pd, Rh phủ trên khung gốm tổ ong).",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Vai trò chính của bộ chuyển đổi xúc tác ba chiều trên ống xả ô tô là chuyển hóa CO, NOₓ và CₓHᵧ thành hỗn hợp khí ít độc hại nào sau đây?",
+        "options": {
+          "A": "CH₄, NH₃ và H₂O.",
+          "B": "CO₂, N₂ và H₂O.",
+          "C": "SO₂, N₂O và CO₂.",
+          "D": "H₂, O₂ và NO."
+        },
+        "answer": "B",
+        "hint": "CO và hydrocarbon bị oxi hóa hoàn toàn, còn NOₓ bị khử thành khí trơ chiếm 78% không khí.",
+        "explanation": "Trong bộ xúc tác ba chiều: NOₓ bị khử thành N₂ (ví dụ 2CO + 2NO → 2CO₂ + N₂); đồng thời CO và CₓHᵧ bị oxi hóa hoàn toàn thành CO₂ và H₂O."
+      },
+      {
+        "id": 2,
+        "question": "Vì sao không được sử dụng xăng pha chì (chứa tetraethyllead Pb(C₂H₅)₄) cho xe có gắn bộ chuyển đổi xúc tác ba chiều?",
+        "options": {
+          "A": "Vì chì làm đóng băng đường ống dẫn nhiên liệu.",
+          "B": "Vì chì bám phủ lên bề mặt các kim loại Pt, Pd, Rh làm mất hoạt tính xúc tác (ngộ độc xúc tác).",
+          "C": "Vì xăng pha chì không cháy được trong động cơ.",
+          "D": "Vì chì phản ứng trực tiếp với N₂ tạo hợp chất nổ."
+        },
+        "answer": "B",
+        "hint": "Kim loại nặng như Pb hấp phụ chặt lên các tâm hoạt động của xúc tác.",
+        "explanation": "Chì sinh ra khi đốt xăng pha chì sẽ bám chặt vào bề mặt kim loại quý Pt, Pd, Rh gây đầu độc xúc tác, khiến bộ chuyển đổi mất tác dụng xử lí khí thải."
+      },
+      {
+        "id": 3,
+        "question": "Khí NO thải vào bầu khí quyển gây tác hại trực tiếp nào sau đây?",
+        "options": {
+          "A": "Làm tăng độ pH của nước mưa tạo mưa kiềm.",
+          "B": "Dễ bị oxi hóa thành NO₂, góp phần gây mưa acid và sương mù quang hóa.",
+          "C": "Hấp thụ hoàn toàn CO₂ giúp làm mát Trái Đất.",
+          "D": "Tăng nồng độ tầng ozone có lợi ở tầng bình lưu."
+        },
+        "answer": "B",
+        "hint": "2NO + O₂ → 2NO₂; sau đó NO₂ + O₂ + H₂O → HNO₃.",
+        "explanation": "NO dễ dàng kết hợp với O₂ tạo khí NO₂ màu nâu đỏ độc hại, chuyển hóa tiếp thành HNO₃ gây mưa acid và tham gia tạo sương mù quang hóa."
+      }
+    ]
+  },
+  {
+    "id": "p2_new_10",
+    "source": "Biên soạn mới",
+    "topic": "ester-lipid-carb",
+    "title": "Thí nghiệm điều chế ethyl acetate trong phòng thí nghiệm",
+    "context": "Một học sinh tiến hành điều chế ethyl acetate bằng cách cho 12,0 gam acetic acid, 13,8 gam ethanol và 3 mL dung dịch H₂SO₄ đặc vào bình cầu có gắn ống sinh hàn hồi lưu (hoặc chưng cất thu sản phẩm vào ống nghiệm làm lạnh bằng nước đá). Sau khi kết thúc phản ứng, tách chiết và tinh chế thu được 11,44 gam ethyl acetate tinh khiết.\nPhương trình hóa học: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (xúc tác H₂SO₄ đặc, t°).",
+    "table": null,
+    "questions": [
+      {
+        "id": 1,
+        "question": "Sau khi chưng cất thu sản phẩm thô, để trung hòa lượng acid dư còn lẫn và tách lớp ethyl acetate dễ dàng hơn, người ta thường rửa sản phẩm bằng dung dịch nào sau đây?",
+        "options": {
+          "A": "Dung dịch HCl đặc.",
+          "B": "Dung dịch Na₂CO₃ (hoặc NaHCO₃) bão hòa và NaCl bão hòa.",
+          "C": "Dung dịch NaOH đặc đun sôi.",
+          "D": "Nước bromine bão hòa."
+        },
+        "answer": "B",
+        "hint": "Cần dung dịch kiềm yếu nguội để trung hòa acid dư mà không gây thủy phân mạnh ester.",
+        "explanation": "Dung dịch Na₂CO₃ (hoặc NaHCO₃) trung hòa hết CH₃COOH dư và dung dịch NaCl bão hòa làm giảm độ tan của ethyl acetate, giúp lớp ester nổi lên rõ rệt để tách bằng phễu chiết."
+      },
+      {
+        "id": 2,
+        "question": "Biện pháp nào dưới đây KHÔNG làm tăng hiệu suất chuyển hóa acetic acid thành ethyl acetate?",
+        "options": {
+          "A": "Lấy dư ethanol so với tỉ lệ mol 1 : 1.",
+          "B": "Dùng H₂SO₄ đặc vừa xúc tác vừa hút nước.",
+          "C": "Chưng cất liên tục tách bớt ethyl acetate ra khỏi hỗn hợp phản ứng.",
+          "D": "Thêm nhiều nước cất vào bình phản ứng ngay từ đầu."
+        },
+        "answer": "D",
+        "hint": "Áp dụng nguyên lí chuyển dịch cân bằng Le Chatelier cho phản ứng thuận nghịch tạo H₂O.",
+        "explanation": "Thêm nước làm tăng nồng độ sản phẩm H₂O nên cân bằng chuyển dịch theo chiều nghịch (thủy phân ester), làm GIẢM hiệu suất."
+      },
+      {
+        "id": 3,
+        "question": "Hiệu suất của phản ứng điều chế ethyl acetate trong thí nghiệm trên đạt bao nhiêu phần trăm?",
+        "options": {
+          "A": "43,3%.",
+          "B": "55,0%.",
+          "C": "65,0%.",
+          "D": "75,0%."
+        },
+        "answer": "C",
+        "hint": "Tính số mol CH₃COOH (M = 60) và C₂H₅OH (M = 46) để biết hiệu suất tính theo chất thiếu.",
+        "explanation": "n(CH₃COOH) = 12,0 / 60 = 0,20 mol; n(C₂H₅OH) = 13,8 / 46 = 0,30 mol → hiệu suất tính theo CH₃COOH (0,20 mol).\nn(CH₃COOC₂H₅ thu được) = 11,44 / 88 = 0,13 mol.\nHiệu suất H = (0,13 / 0,20) × 100% = 65,0%."
+      }
+    ]
+  }
+]

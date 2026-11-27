@@ -1,0 +1,344 @@
+[
+  {
+    "id": "p1_d07_01",
+    "source": "Đề 07 – Câu 1",
+    "topic": "amine-protein-polymer",
+    "title": "Vật liệu polymer: PE, PVC và PPF",
+    "context": "Với những ưu điểm vượt trội trong tính chất cơ lí và hóa học, vật liệu polymer đã và đang được sử dụng rộng rãi trong rất nhiều lĩnh vực. Một số polymer được sản xuất nhiều nhất trên thế giới hằng năm bao gồm polyethylene (PE), poly(vinyl chloride) (PVC), poly(phenol formaldehyde) (PPF)…",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "PVC có tính đàn hồi tương tự cao su thiên nhiên.",
+        "answer": "F",
+        "hint": "Phân biệt nhóm vật liệu chất dẻo (PE, PVC, PPF) với vật liệu cao su.",
+        "explanation": "Sai. PVC thuộc loại chất dẻo (tính dẻo, cứng, bền cơ học), không có tính đàn hồi đặc trưng như cao su thiên nhiên (polyisoprene)."
+      },
+      {
+        "id": "b",
+        "text": "PE, PVC, PPF đều được sử dụng làm chất dẻo.",
+        "answer": "T",
+        "hint": "Xem lại các polymer tiêu biểu dùng làm chất dẻo trong chương trình Hóa 12.",
+        "explanation": "Đúng. PE, PVC và PPF (nhựa bakelite) đều là các polymer điển hình dùng để sản xuất chất dẻo."
+      },
+      {
+        "id": "c",
+        "text": "PPF sử dụng để sản xuất bột ép, chất kết dính được điều chế hầu hết từ phản ứng trùng ngưng.",
+        "answer": "T",
+        "hint": "PPF được tổng hợp từ phenol và formaldehyde kèm tách nước.",
+        "explanation": "Đúng. Nhựa poly(phenol formaldehyde) (PPF) được điều chế từ phản ứng trùng ngưng giữa phenol và formaldehyde (giải phóng H₂O)."
+      },
+      {
+        "id": "d",
+        "text": "PE chủ yếu dùng để chế tạo chai đựng đồ uống, có thể tồn tại hàng trăm năm. Để hạn chế gây ô nhiễm môi trường, người sử dụng nên tự thu gom và đốt các vỏ chai PE sau khi dùng.",
+        "answer": "F",
+        "hint": "Đốt rác thải nhựa tự phát ngoài môi trường gây hệ lụy gì?",
+        "explanation": "Sai. Tự ý đốt rác thải nhựa sinh ra nhiều khí độc, khói bụi và khí CO₂ gây ô nhiễm không khí; biện pháp đúng là phân loại, tái chế và xử lí theo quy trình."
+      }
+    ]
+  },
+  {
+    "id": "p1_d07_02",
+    "source": "Đề 07 – Câu 2",
+    "topic": "amine-protein-polymer",
+    "title": "Cấu tạo và phản ứng thủy phân peptide A",
+    "context": "Cho peptide A có công thức cấu tạo thu gọn (từ đầu N đến đầu C):\nH₂N–CH₂–CH₂–CH₂–CH₂–CH(NH₂)–CO–NH–CH₂–CO–NH–CH(COOH)–CH₂–CH₂–COOH\n(gồm 3 mắt xích α-amino acid: Lys – Gly – Glu).",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong phân tử A có 3 liên kết peptide.",
+        "answer": "F",
+        "hint": "Đếm số nhóm –CO–NH– nối giữa các đơn vị α-amino acid.",
+        "explanation": "Sai. A là tripeptide (3 gốc α-amino acid) nên chỉ có 3 − 1 = 2 liên kết peptide (–CO–NH–)."
+      },
+      {
+        "id": "b",
+        "text": "Công thức phân tử của A là C₁₃H₂₄N₄O₆.",
+        "answer": "T",
+        "hint": "Cộng nguyên tử của Lys (C₆H₁₄N₂O₂), Gly (C₂H₅NO₂), Glu (C₅H₉NO₄) rồi trừ đi 2 phân tử H₂O.",
+        "explanation": "Đúng. CTPT của A = C₆H₁₄N₂O₂ + C₂H₅NO₂ + C₅H₉NO₄ − 2H₂O = C₁₃H₂₄N₄O₆ (M = 332)."
+      },
+      {
+        "id": "c",
+        "text": "Thủy phân hoàn toàn 66,4 gam A trong dung dịch NaOH dư thu được 86,8 gam hỗn hợp muối.",
+        "answer": "F",
+        "hint": "Lưu ý gốc Glu có thêm 1 nhóm –COOH tự do ở mạch nhánh, nên 1 mol A phản ứng với mấy mol NaOH và sinh mấy mol H₂O?",
+        "explanation": "Sai. n(A) = 66,4 / 332 = 0,2 mol. Phân tử Lys–Gly–Glu có 2 liên kết peptide và 2 nhóm –COOH nên phản ứng tối đa với 4 mol NaOH tạo muối và 2 mol H₂O. Bảo toàn khối lượng: m(muối) = 66,4 + 0,2 × 4 × 40 − 0,2 × 2 × 18 = 91,2 gam (không phải 86,8 gam)."
+      },
+      {
+        "id": "d",
+        "text": "Peptide A có khả năng hòa tan Cu(OH)₂ trong môi trường kiềm tạo ra dung dịch có màu tím đặc trưng.",
+        "answer": "T",
+        "hint": "Điều kiện để peptide có phản ứng màu biuret là gì?",
+        "explanation": "Đúng. Peptide có từ 2 liên kết peptide trở lên (tripeptide trở lên) cho phản ứng màu biuret tạo phức màu tím đặc trưng với Cu(OH)₂/OH⁻."
+      }
+    ]
+  },
+  {
+    "id": "p1_d07_03",
+    "source": "Đề 07 – Câu 3",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Quy trình Solvay sản xuất soda và baking soda",
+    "context": "Trong công nghiệp, sodium hydrogencarbonate (baking soda) và sodium carbonate (soda) được sản xuất bằng phương pháp Solvay từ nguyên liệu chính là đá vôi, muối ăn, ammonia và nước. Sơ đồ các công đoạn như sau:\n• Giai đoạn 1: Nước muối bão hòa hấp thụ khí NH₃ (từ dưới lên) rồi đưa vào Tháp carbonate hóa sục khí CO₂ (từ trên xuống).\n• Giai đoạn 2: Làm lạnh và lọc tách tinh thể sản phẩm NaHCO₃(s); phần nước lọc chứa NH₄Cl(aq) được hoàn lưu để tái sinh NH₃.\n• Giai đoạn 3: Nhiệt phân (t°) sản phẩm NaHCO₃(s) thu được sản phẩm Na₂CO₃(s) và khí CO₂ tuần hoàn về tháp.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "CaO thu được từ nhiệt phân đá vôi dùng để chuyển NH₄Cl thành NH₃.",
+        "answer": "T",
+        "hint": "CaO tác dụng với nước tạo dung dịch kiềm giải phóng NH₃ từ muối ammonium.",
+        "explanation": "Đúng. CaO + H₂O → Ca(OH)₂; sau đó Ca(OH)₂ + 2NH₄Cl → CaCl₂ + 2NH₃↑ + 2H₂O giúp thu hồi NH₃."
+      },
+      {
+        "id": "b",
+        "text": "Phản ứng xảy ra trong tháp carbonate hóa là: 2NaCl(aq) + 2NH₃(aq) + H₂O(l) + CO₂(g) ⇌ Na₂CO₃(s) + 2NH₄Cl(aq).",
+        "answer": "F",
+        "hint": "Sản phẩm kết tủa tách ra trực tiếp từ tháp carbonate hóa trong sơ đồ là muối nào?",
+        "explanation": "Sai. Trong tháp carbonate hóa tạo NaHCO₃ ít tan kết tinh chứ không phải Na₂CO₃: NaCl(aq) + NH₃(aq) + H₂O(l) + CO₂(g) ⇌ NaHCO₃(s) + NH₄Cl(aq)."
+      },
+      {
+        "id": "c",
+        "text": "NaHCO₃ là chất có độ tan kém nên dễ bị kết tinh. Độ tan của NaHCO₃ trong 100 gam nước ở 20 °C và ở 40 °C lần lượt là 9,6 gam và 12,7 gam. Làm lạnh 90,16 tấn dung dịch NaHCO₃ bão hòa ở 40 °C về 20 °C thì khối lượng muối NaHCO₃ kết tinh là 2,48 tấn (giả thiết không có sự bay hơi của nước).",
+        "answer": "T",
+        "hint": "Tính khối lượng nước không đổi trong 90,16 tấn dung dịch bão hòa ở 40 °C theo tỉ lệ 100 / (100 + 12,7).",
+        "explanation": "Đúng. Ở 40 °C: m(H₂O) = 90,16 × 100 / 112,7 = 80 tấn; m(NaHCO₃ tan) = 90,16 − 80 = 10,16 tấn. Ở 20 °C: lượng NaHCO₃ tối đa tan trong 80 tấn H₂O là 80 × 9,6 / 100 = 7,68 tấn. Vậy khối lượng kết tinh = 10,16 − 7,68 = 2,48 tấn."
+      },
+      {
+        "id": "d",
+        "text": "Phương pháp Solvay đã tái sử dụng các sản phẩm trung gian như NH₃, CO₂ qua đó giảm thiểu được giá thành sản xuất.",
+        "answer": "T",
+        "hint": "Quan sát chu trình tuần hoàn NH₃ từ NH₄Cl và CO₂ từ nhiệt phân NaHCO₃.",
+        "explanation": "Đúng. NH₃ được tái sinh từ NH₄Cl nhờ vôi tôi, còn CO₂ sinh ra khi nung NaHCO₃ được dẫn quay lại tháp carbonate hóa."
+      }
+    ]
+  },
+  {
+    "id": "p1_d07_04",
+    "source": "Đề 07 – Câu 4",
+    "topic": "dien-hoa",
+    "title": "Pin Volta và nguyên lí pin điện hóa",
+    "context": "Pin Volta được nhà vật lí, hóa học Volta phát minh năm 1800 dựa trên khám phá của Galvani. Volta đã xếp những tấm kẽm (zinc) và đồng (copper) thành từng cặp xen kẽ với nhau, mỗi cặp ngăn cách nhau bởi những tấm bìa da xốp thấm đẫm dung dịch điện li H₂SO₄ loãng (trên cùng là tấm kẽm nối cực âm (−), dưới cùng là tấm đồng nối cực dương (+)). Cuối cùng, Volta nối điểm đầu với điểm cuối bằng một sợi dây dẫn và nhận thấy có một dòng điện chạy qua.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Các tấm kẽm đóng vai trò là điện cực anode (cực âm).",
+        "answer": "T",
+        "hint": "So sánh tính khử và thế điện cực chuẩn của cặp Zn²⁺/Zn và Cu²⁺/Cu.",
+        "explanation": "Đúng. Vì E°(Zn²⁺/Zn) = −0,76 V < E°(Cu²⁺/Cu) = +0,34 V nên Zn dễ nhường electron hơn, đóng vai trò là anode (cực âm)."
+      },
+      {
+        "id": "b",
+        "text": "Tại các tấm đồng xảy ra quá trình oxi hóa.",
+        "answer": "F",
+        "hint": "Tấm đồng là cathode (cực dương) trong pin điện hóa.",
+        "explanation": "Sai. Tại cathode (tấm đồng) xảy ra quá trình khử ion H⁺ của dung dịch acid: 2H⁺ + 2e → H₂↑."
+      },
+      {
+        "id": "c",
+        "text": "Nếu thay các tấm kẽm bằng các tấm sắt, giữ nguyên điều kiện khác thì sức điện động của pin sẽ tăng lên.",
+        "answer": "F",
+        "hint": "So sánh E°(Fe²⁺/Fe) = −0,44 V với E°(Zn²⁺/Zn) = −0,76 V.",
+        "explanation": "Sai. E°(Fe²⁺/Fe) = −0,44 V lớn hơn E°(Zn²⁺/Zn) = −0,76 V nên độ chênh lệch thế điện cực với cathode giảm, làm sức điện động của pin giảm."
+      },
+      {
+        "id": "d",
+        "text": "Pin Volta là một loại pin nhiên liệu.",
+        "answer": "F",
+        "hint": "Pin nhiên liệu sử dụng nguồn nhiên liệu cấp liên tục từ bên ngoài (như H₂, CH₃OH).",
+        "explanation": "Sai. Pin Volta là pin điện hóa sơ cấp (pin Galvani cổ điển) sử dụng trực tiếp các điện cực kim loại tiêu hao khi hoạt động, không phải pin nhiên liệu."
+      }
+    ]
+  },
+  {
+    "id": "p1_d07_05",
+    "source": "Đề 07 – Câu 5",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Tính chất kim loại, hợp kim, phức chất và nước cứng",
+    "context": "Cho các phát biểu tổng hợp về kim loại, hợp kim, phức chất và xử lí nước cứng trong chương trình Hóa học 12.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tính chất vật lí chung của kim loại gồm tính cứng, tính dẫn điện, dẫn nhiệt và ánh kim.",
+        "answer": "F",
+        "hint": "4 tính chất vật lí chung do electron tự do gây ra gồm những tính chất nào?",
+        "explanation": "Sai. Tính chất vật lí chung của kim loại gồm: tính dẻo, tính dẫn điện, tính dẫn nhiệt và ánh kim (không bao gồm tính cứng)."
+      },
+      {
+        "id": "b",
+        "text": "Hợp kim là vật liệu kim loại có chứa một kim loại cơ bản và một số kim loại hoặc phi kim khác.",
+        "answer": "T",
+        "hint": "Nhớ lại khái niệm hợp kim (ví dụ gang, thép chứa Fe và C).",
+        "explanation": "Đúng. Theo định nghĩa chuẩn, hợp kim chứa một kim loại cơ bản và một hay nhiều nguyên tố kim loại hoặc phi kim khác."
+      },
+      {
+        "id": "c",
+        "text": "Liên kết giữa phối tử và nguyên tử trung tâm là liên kết cho – nhận, trong đó phối tử cho cặp electron chưa liên kết vào orbital trống của nguyên tử trung tâm.",
+        "answer": "T",
+        "hint": "Phối tử đóng vai trò chất cho cặp electron (base Lewis).",
+        "explanation": "Đúng. Trong phức chất, phối tử sử dụng cặp electron hóa trị chưa liên kết cho vào các orbital trống của nguyên tử/ion trung tâm."
+      },
+      {
+        "id": "d",
+        "text": "Nguyên tắc làm mềm nước cứng là làm giảm nồng độ của các cation Ca²⁺ và Mg²⁺. Người ta chỉ dùng phương pháp kết tủa để làm giảm nồng độ của các cation Ca²⁺ và Mg²⁺ trong nước cứng.",
+        "answer": "F",
+        "hint": "Ngoài phương pháp kết tủa còn có phương pháp nào khác để làm mềm nước cứng?",
+        "explanation": "Sai. Ngoài phương pháp kết tủa (đun sôi, dùng Na₂CO₃, Na₃PO₄), còn có phương pháp trao đổi ion (dùng nhựa trao đổi cation hoặc zeolite)."
+      }
+    ]
+  },
+  {
+    "id": "p1_d07_06",
+    "source": "Đề 07 – Câu 6",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Thí nghiệm sodium tác dụng với nước",
+    "context": "Cho một mẩu sodium (Na) nhỏ vào cốc nước có chứa vài giọt dung dịch phenolphthalein.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Sodium bị hòa tan nhanh là do hiện tượng ăn mòn điện hóa.",
+        "answer": "F",
+        "hint": "Điều kiện xảy ra ăn mòn điện hóa đòi hỏi hai điện cực khác nhau tiếp xúc và cùng nhúng trong dung dịch điện li.",
+        "explanation": "Sai. Sodium tan nhanh do phản ứng hóa học mãnh liệt với nước (2Na + 2H₂O → 2NaOH + H₂↑) tỏa nhiều nhiệt làm Na nóng chảy, đây không phải ăn mòn điện hóa."
+      },
+      {
+        "id": "b",
+        "text": "Cốc nước chuyển từ không màu sang màu hồng.",
+        "answer": "T",
+        "hint": "Sản phẩm NaOH tạo môi trường kiềm với phenolphthalein.",
+        "explanation": "Đúng. Dung dịch thu được chứa NaOH có môi trường kiềm (pH > 7) làm phenolphthalein hóa hồng."
+      },
+      {
+        "id": "c",
+        "text": "Khí thoát ra trong thí nghiệm là một khí dễ cháy.",
+        "answer": "T",
+        "hint": "Khí sinh ra là H₂.",
+        "explanation": "Đúng. Phản ứng giải phóng khí hydrogen (H₂), là chất khí nhẹ và rất dễ cháy."
+      },
+      {
+        "id": "d",
+        "text": "Nếu thay mẫu sodium bằng mẫu lithium cùng kích thước thì phản ứng diễn ra chậm hơn.",
+        "answer": "T",
+        "hint": "So sánh mức độ hoạt động hóa học của Li và Na trong nhóm IA.",
+        "explanation": "Đúng. Trong nhóm IA từ trên xuống dưới, bán kính nguyên tử tăng và năng lượng ion hóa giảm nên tính khử tăng dần (Li < Na < K); do đó Li phản ứng với nước êm dịu hơn Na."
+      }
+    ]
+  },
+  {
+    "id": "p1_d07_07",
+    "source": "Đề 07 – Câu 7",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Khái niệm nguyên tố chuyển tiếp theo IUPAC",
+    "context": "Theo IUPAC, nguyên tố chuyển tiếp là những nguyên tố có phân lớp d chưa được sắp xếp đầy electron ở trạng thái nguyên tử hoặc ở trạng thái ion.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Calcium không phải là nguyên tố chuyển tiếp do không có phân lớp d trong cấu hình electron của nguyên tử.",
+        "answer": "T",
+        "hint": "Viết cấu hình electron của Ca (Z = 20).",
+        "explanation": "Đúng. Cấu hình electron của Ca (Z = 20) là 1s²2s²2p⁶3s²3p⁶4s² ([Ar]4s²), không có electron trên phân lớp d nên Ca thuộc nhóm IIA (nguyên tố s)."
+      },
+      {
+        "id": "b",
+        "text": "Nguyên tố có Z = 30 là nguyên tố kim loại chuyển tiếp dãy thứ nhất.",
+        "answer": "F",
+        "hint": "Kiểm tra cấu hình electron của Zn (Z = 30) và ion bền duy nhất Zn²⁺.",
+        "explanation": "Sai. Nguyên tố Z = 30 (Zn) có cấu hình [Ar]3d¹⁰4s² và ion Zn²⁺ có cấu hình [Ar]3d¹⁰. Phân lớp 3d đều đã bão hòa 10 electron nên theo IUPAC không phải nguyên tố chuyển tiếp."
+      },
+      {
+        "id": "c",
+        "text": "Nguyên tố có Z = 29 không phải là kim loại chuyển tiếp dãy thứ nhất.",
+        "answer": "F",
+        "hint": "Viết cấu hình của Cu (Z = 29) và ion Cu²⁺.",
+        "explanation": "Sai. Nguyên tố Z = 29 (Cu) có ion Cu²⁺ mang cấu hình [Ar]3d⁹ (phân lớp 3d chưa đầy electron), do đó Cu là nguyên tố kim loại chuyển tiếp dãy thứ nhất."
+      },
+      {
+        "id": "d",
+        "text": "Nguyên tố chuyển tiếp có tính kim loại nên còn được gọi là nguyên tố kim loại chuyển tiếp.",
+        "answer": "T",
+        "hint": "Nhận xét tính chất hóa học đặc trưng của các nguyên tố d.",
+        "explanation": "Đúng. Tất cả các nguyên tố chuyển tiếp đều là kim loại nên thường được gọi là kim loại chuyển tiếp."
+      }
+    ]
+  },
+  {
+    "id": "p1_d07_08",
+    "source": "Đề 07 – Câu 8",
+    "topic": "kim-loai-phuc-chat",
+    "title": "Phức chất aqua của cation kim loại",
+    "context": "Trong dung dịch nước, nhiều cation kim loại Mⁿ⁺ tương tác với các phân tử dung môi H₂O tạo thành phức chất aqua có dạng tổng quát [M(H₂O)ₘ]ⁿ⁺.",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong nước, cation của kim loại M (có hóa trị n) thường tồn tại ở dạng phức chất aqua [M(H₂O)ₘ]ⁿ⁺.",
+        "answer": "T",
+        "hint": "Phân tử H₂O là phối tử đơn càng phân cực giàu electron trên nguyên tử O.",
+        "explanation": "Đúng. Cation kim loại trong dung dịch nước bị hydrate hóa tạo phức chất aqua [M(H₂O)ₘ]ⁿ⁺."
+      },
+      {
+        "id": "b",
+        "text": "Các phức chất aqua [M(H₂O)ₘ]ⁿ⁺ luôn có màu.",
+        "answer": "F",
+        "hint": "Xét các ion kim loại không chuyển tiếp như Al³⁺, Zn²⁺, Mg²⁺.",
+        "explanation": "Sai. Nhiều phức chất aqua không có màu (ví dụ [Al(OH₂)₆]³⁺, [Zn(OH₂)₆]²⁺, [Mg(OH₂)₆]²⁺ không màu)."
+      },
+      {
+        "id": "c",
+        "text": "Trong nhiều phức chất aqua [M(H₂O)ₘ]ⁿ⁺, số phối tử thường là 6.",
+        "answer": "T",
+        "hint": "Dạng hình học phổ biến nhất của phức aqua là bát diện.",
+        "explanation": "Đúng. Phần lớn phức chất aqua (như [Cu(OH₂)₆]²⁺, [Fe(OH₂)₆]³⁺, [Cr(OH₂)₆]³⁺) có số phối trí là 6 (cấu trúc bát diện)."
+      },
+      {
+        "id": "d",
+        "text": "Phức chất aqua [M(H₂O)ₘ]ⁿ⁺ có thể tan hoặc không tan trong nước.",
+        "answer": "F",
+        "hint": "Các phức chất aqua đều là ion mang điện tích và có các phân tử nước bao quanh.",
+        "explanation": "Sai. Các phức chất aqua [M(H₂O)ₘ]ⁿ⁺ là các ion phức tích điện dương, có lớp vỏ phối tử nước tạo liên kết hydrogen mạnh với dung môi nên đều tan trong nước."
+      }
+    ]
+  },
+  {
+    "id": "p1_d07_09",
+    "source": "Đề 07 – Câu 9",
+    "topic": "amine-protein-polymer",
+    "title": "Điều chế và tính chất của hai amine K và L từ toluene",
+    "context": "Hai amine K và L được điều chế từ methylbenzene (C₆H₅–CH₃) theo hai nhánh phản ứng:\n• Nhánh 1: C₆H₅–CH₃ —(1)→ p-CH₃–C₆H₄–NO₂ —(3)→ p-CH₃–C₆H₄–NH₂ (chất K)\n• Nhánh 2: C₆H₅–CH₃ —(2)→ C₆H₅–CH₂Cl —(4)→ C₆H₅–CH₂NH₂ (chất L)",
+    "table": null,
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tính base của K lớn hơn L.",
+        "answer": "F",
+        "hint": "So sánh vị trí nhóm –NH₂: gắn trực tiếp vào vòng thơm (K) hay gắn qua cầu –CH₂– (L)?",
+        "explanation": "Sai. Ở K (p-methylaniline), cặp electron tự do trên N liên hợp với vòng benzene làm giảm mật độ electron trên N nên tính base yếu. Ở L (benzylamine), nhóm –NH₂ gắn vào carbon no –CH₂– không liên hợp với vòng nên tính base của L lớn hơn K."
+      },
+      {
+        "id": "b",
+        "text": "K có phản ứng tạo kết tủa với nước Br₂.",
+        "answer": "T",
+        "hint": "Nhóm –NH₂ gắn trực tiếp vòng thơm hoạt hóa mạnh các vị trí ortho, para.",
+        "explanation": "Đúng. Chất K là arylamine (p-toluidine) có nhóm –NH₂ gắn trực tiếp vào vòng benzene, làm giàu mật độ electron ở 2 vị trí ortho (còn trống) nên phản ứng dễ dàng với nước Br₂ tạo kết tủa trắng."
+      },
+      {
+        "id": "c",
+        "text": "Chất K thuộc loại arylamine.",
+        "answer": "T",
+        "hint": "Arylamine là amine có nguyên tử N của nhóm amine liên kết trực tiếp với nguyên tử carbon của vòng benzene.",
+        "explanation": "Đúng. Nhóm –NH₂ trong K liên kết trực tiếp với vòng thơm nên K thuộc loại arylamine."
+      },
+      {
+        "id": "d",
+        "text": "Chất vô cơ cần cho phản ứng (3) là HNO₃/H₂SO₄ đặc.",
+        "answer": "F",
+        "hint": "Phản ứng (3) chuyển nhóm –NO₂ thành nhóm –NH₂.",
+        "explanation": "Sai. HNO₃/H₂SO₄ đặc là tác nhân nitro hóa dùng cho phản ứng (1); còn phản ứng (3) là phản ứng khử nhóm –NO₂ thành –NH₂ nên cần chất khử (như Fe + HCl hoặc H₂/xt)."
+      }
+    ]
+  }
+]
